@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Mapa strony</title>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8"/>
+<style>
+      
+      .f__map {
+        display: block;
+        width: 100%;
+        max-width: 1010px;
+        padding: 10px;
+        margin: 10px auto;
+        background-color: #fff;
+      }
+      .f__map__breadcrumbs {
+        display: block;
+        margin: 10px 0;
+      }
+      .f__map__breadcrumbs ul.breadcrumbs__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__breadcrumbs li {
+        display: inline-block;
+      }
+      .f__map__breadcrumbs li a {
+        font-size: 12px;
+        text-decoration: none;
+        color: #000;
+      }
+      .f__map__breadcrumbs li.active a {
+        font-weight: bold;
+      }
+
+      .f__map__header {
+        display: block;
+      }
+      .f__map__header .f__map__title {
+        display: block;
+        font-size: 28px;
+        margin: 5px 0;
+      }
+      .f__map__header .f__map__title a {
+	  	text-decoration: none
+      }
+      .f__map__header .f__map__subtitle {      
+        display: block;
+        font-size: 16px;
+        margin: 5px 0;        
+      }
+      .f__map__pagination {
+        display: block;
+        margin: 10px 0;        
+      }
+      .f__map__pagination ul.pagination__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__pagination li {
+        display: inline-block;
+        margin: 5px 3px;
+
+      }
+      .f__map__pagination li .pagination__info {
+        display: block;
+        font-weight: bold;
+        font-size: 13px;
+
+      }
+      .f__map__pagination li a {
+        display: block;
+        padding: 5px;
+        text-decoration: none;
+        color: #000;
+        font-size: 13px;
+      }
+      .f__map__pagination li.active a {
+        background-color: #000;
+        color: #fff;
+        padding: 3px 8px;
+      }
+
+      .f__map__table {
+        display: block;
+      }
+      .f__map__table table {
+        width: 100%;
+      }
+      .f__map__table thead {
+        background-color: #000;
+      }
+      .f__map__table tr th {
+        color: #fff;
+        font-weight: 400;
+        text-align: left;
+        padding: 5px 10px;
+      }
+      .f__map__table tr td {
+        text-align: left;
+        padding: 10px 10px;
+        border-bottom: 1px solid whitesmoke;
+      }
+      .f__map__table tr th:first-child, .f__map__table tr td:first-child {
+        width: 180px;
+      }
+      .f__map__table tr td span {
+        display: block;
+      }
+      .f__map__table tr td a {
+        text-decoration: none;
+        font-size: 16px;
+      }
+      .f__map__table .table-pagination {
+        display: block;
+        padding: 0;
+        margin: 0;
+        margin-top: 5px;
+        max-width: 600px;
+      }
+      .f__map__table .table-pagination li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__table .table-pagination li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+
+      .f__map__categories__list {
+        display: block;
+        margin: 20px 20px;
+      }
+      .f__map__categories__list .categories__group {
+        display: block;
+        border-bottom: 1px solid whitesmoke;   
+        margin: 10px 0;   
+        padding: 10px 0;
+      }
+      .f__map__categories__list .categories__group .categories__title {
+        display: block;
+        margin-bottom: 10px;
+      }
+      .f__map__categories__list .categories__group .categories__title a {
+        text-decoration: none;
+        font-size: 24px;
+        color: #000;
+
+      }
+      .f__map__categories__list .categories__group .categories__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__categories__list .categories__group .categories__list li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__categories__list .categories__group .categories__list li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+    </style>
+</head>
+<body>
+<div class="f__map">
+<div class="f__map__breadcrumbs">
+<ul class="breadcrumbs__list">
+<li>
+<a href="index.html">Strona główna forum</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,c,6.html">Ogólne</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,f,16.html">Dyskusje</a>
+</li>
+</ul>
+</div>
+<div class="f__map__header">
+<span class="f__map__title">
+<a href="\dyskusje,16\index.html">Dyskusje</a>
+</span>
+</div>
+<div class="f__map__pagination">
+<ul class="pagination__list">
+<li>
+<span class="pagination__info">Strona 1 z 2</span>
+</li>
+<li class="active">
+<a href="/mapa-strony,f,16.html">1</a>
+</li>
+<li class="">
+<a href="/mapa-strony,f,16,2.html">2</a>
+</li>
+</ul>
+</div>
+<div class="f__map__table">
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Temat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span>2022-10-01 13:24</span></td>
+<td>
+<a href="/dyskusje,16/kontakt-po-latach-watek-2022,5825.html">Kontakt po latach, wątek 2022</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2021-11-06 14:42</span></td>
+<td>
+<a href="/dyskusje,16/tzar-na-steam,5819.html">Tzar na steam</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2021-04-27 08:45</span></td>
+<td>
+<a href="/dyskusje,16/tzar,5815.html">tzar</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2019-09-15 13:14</span></td>
+<td>
+<a href="/dyskusje,16/modyfikacja-gry-tzar,5769.html">Modyfikacja gry TZAR</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2018-12-31 14:24</span></td>
+<td>
+<a href="/dyskusje,16/tzar-na-macos,5741.html">Tzar na MacOS  ?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2018-10-20 17:38</span></td>
+<td>
+<a href="/dyskusje,16/witam-wszystkich,5729.html">Witam wszystkich!</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2017-08-14 11:39</span></td>
+<td>
+<a href="/dyskusje,16/tzar-sierpien-2017,5699.html">TZAR SIERPIEŃ 2017</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2017-07-02 02:09</span></td>
+<td>
+<a href="/dyskusje,16/wielke-ozywienie-spolecznosci-tzara,5693.html">Wielke ożywienie społeczności tzara.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2016-11-15 21:48</span></td>
+<td>
+<a href="/dyskusje,16/tzar-edition-2017,5657.html">- TZAR - [Edition 2017]</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/tzar-edition-2017,5657-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2016-05-26 18:11</span></td>
+<td>
+<a href="/dyskusje,16/problem-z-hamachi-problem-vpn,5616.html">Problem z hamachi problem vpn</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2016-04-02 13:47</span></td>
+<td>
+<a href="/dyskusje,16/tzarjs-i-tzarean,5610.html">TzarJS i Tzarean</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/tzarjs-i-tzarean,5610-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2015-06-05 15:13</span></td>
+<td>
+<a href="/dyskusje,16/wspominki-tzara,5546.html">Wspominki Tzara</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-10-12 08:27</span></td>
+<td>
+<a href="/dyskusje,16/tzar-chat,5496.html">Tzar Chat</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/tzar-chat,5496-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-06-26 20:01</span></td>
+<td>
+<a href="/dyskusje,16/jak-zaczela-sie-wasza-historia-z-ciezarem-korony,5346.html">Jak zaczeła się Wasza historia z Ciężarem Korony</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/jak-zaczela-sie-wasza-historia-z-ciezarem-korony,5346-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-06-23 18:23</span></td>
+<td>
+<a href="/dyskusje,16/shout-box,5342.html">Shout Box</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-06-05 06:42</span></td>
+<td>
+<a href="/dyskusje,16/historia-tzara,5332.html">Historia tzara</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-02-27 19:18</span></td>
+<td>
+<a href="/dyskusje,16/nowy-patch-1-14,5260.html">Nowy patch 1.14</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/nowy-patch-1-14,5260-15.html">2</a>
+</li>
+<li>
+<a href="/dyskusje,16/nowy-patch-1-14,5260-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-02-19 04:58</span></td>
+<td>
+<a href="/dyskusje,16/tzar-2014-edition-retro-gaming,5248.html">Tzar 2014 Edition (Retro Gaming)</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/tzar-2014-edition-retro-gaming,5248-15.html">2</a>
+</li>
+<li>
+<a href="/dyskusje,16/tzar-2014-edition-retro-gaming,5248-30.html">3</a>
+</li>
+<li>
+<a href="/dyskusje,16/tzar-2014-edition-retro-gaming,5248-45.html">4</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-05-23 15:56</span></td>
+<td>
+<a href="/dyskusje,16/windows8,5119.html">Windows8</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-02-26 19:41</span></td>
+<td>
+<a href="/dyskusje,16/komp-cheater-p,5097.html">Komp cheater :P</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-12-10 19:57</span></td>
+<td>
+<a href="/dyskusje,16/turniej-swiateczny,5039.html">Turniej Świąteczny</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/turniej-swiateczny,5039-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-11-23 19:03</span></td>
+<td>
+<a href="/dyskusje,16/odnowa-tzar-chat,4980.html">Odnowa Tzar Chat.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-08-15 16:34</span></td>
+<td>
+<a href="/dyskusje,16/edytacja-tzara-dla-wlasnej-osoby,4809.html">Edytacja tzara dla własnej osoby.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-08-13 22:20</span></td>
+<td>
+<a href="/dyskusje,16/ankiety-w-powtorkach,4804.html">ANKIETY W POWTORKACH</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-03-25 15:40</span></td>
+<td>
+<a href="/dyskusje,16/problem-z-gra,4744.html">Problem z grą.</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/problem-z-gra,4744-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-03-16 10:24</span></td>
+<td>
+<a href="/dyskusje,16/tzar-chat,4727.html">Tzar Chat</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-03-04 17:55</span></td>
+<td>
+<a href="/dyskusje,16/pomysl-na-projekt,4713.html">Pomysł na projekt</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/pomysl-na-projekt,4713-15.html">2</a>
+</li>
+<li>
+<a href="/dyskusje,16/pomysl-na-projekt,4713-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-02-15 20:15</span></td>
+<td>
+<a href="/dyskusje,16/azjatyckie-wieze,4693.html">azjatyckie wieże</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-08-05 18:09</span></td>
+<td>
+<a href="/dyskusje,16/projekt-odnowy-tzara-2011,4515.html">Projekt odnowy tzara 2011</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/projekt-odnowy-tzara-2011,4515-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-06-04 05:38</span></td>
+<td>
+<a href="/dyskusje,16/reklama-tzara,4421.html">Reklama Tzara</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-04-28 11:05</span></td>
+<td>
+<a href="/dyskusje,16/nowe-zasady-i-wyrownanie-gildii,4398.html">Nowe zasady i wyrównanie gildii</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-04-19 13:25</span></td>
+<td>
+<a href="/dyskusje,16/skaut,4382.html">skaut</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-04-17 17:20</span></td>
+<td>
+<a href="/dyskusje,16/problemy-z-programem-ccleaner,4370.html">Problemy z programem CCleaner</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-03-19 16:50</span></td>
+<td>
+<a href="/dyskusje,16/folder-infinite-loop,4321.html">Folder - Infinite Loop</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-03-14 18:22</span></td>
+<td>
+<a href="/dyskusje,16/sonudtrack-tzara-na-gitarze,4313.html">Sonudtrack Tzara na Gitarze</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-03-12 19:41</span></td>
+<td>
+<a href="/dyskusje,16/bledy-edytora-od-czego-zaleza,4307.html">Błędy edytora, od czego zależą</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-03-07 15:41</span></td>
+<td>
+<a href="/dyskusje,16/tzar-nowe-okno,4284.html">Tzar - nowe okno</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-03-01 18:09</span></td>
+<td>
+<a href="/dyskusje,16/dziwna-kamera,4251.html">Dziwna kamera</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-02-09 05:15</span></td>
+<td>
+<a href="/dyskusje,16/lista-bugow-dotyczy-wylacznie-bugow-przynoszacych-korzysci,4202.html">Lista bugów (dotyczy wyłącznie bugów przynoszących korzyści)</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/lista-bugow-dotyczy-wylacznie-bugow-przynoszacych-korzysci,4202-15.html">2</a>
+</li>
+<li>
+<a href="/dyskusje,16/lista-bugow-dotyczy-wylacznie-bugow-przynoszacych-korzysci,4202-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-02-08 09:22</span></td>
+<td>
+<a href="/dyskusje,16/nowe-forum-change-to-game-ranger,4200.html">Nowe forum + change to game ranger?</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/nowe-forum-change-to-game-ranger,4200-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-02-06 21:53</span></td>
+<td>
+<a href="/dyskusje,16/dzwieki,4196.html">dźwięki</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-01-29 20:48</span></td>
+<td>
+<a href="/dyskusje,16/1-14,4174.html">1.14</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-11-25 10:09</span></td>
+<td>
+<a href="/dyskusje,16/emulator-exe-na-s60v5,4049.html">Emulator exe na s60v5</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-11-09 16:30</span></td>
+<td>
+<a href="/dyskusje,16/posmysl-turniej-2v2,3948.html">Posmysł "Turniej 2v2"</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/posmysl-turniej-2v2,3948-15.html">2</a>
+</li>
+<li>
+<a href="/dyskusje,16/posmysl-turniej-2v2,3948-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-11-06 08:29</span></td>
+<td>
+<a href="/dyskusje,16/czesi-i-www-tzar-tk,3935.html">Czesi i www.tzar.tk</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-10-14 11:10</span></td>
+<td>
+<a href="/dyskusje,16/europiejczycy-arabowie-czy-azjaci,3859.html">Europiejczycy, Arabowie czy Azjaci???</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-07-31 15:11</span></td>
+<td>
+<a href="/dyskusje,16/turniej-no-rules,2962.html">Turniej no rules</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/turniej-no-rules,2962-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-07-04 11:12</span></td>
+<td>
+<a href="/dyskusje,16/tutorial-jak-znacznie-poprawic-jakosc-muzyki-w-tzar-ze,2880.html">[Tutorial] Jak znacznie poprawić jakość muzyki w Tzar'ze</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-12-05 17:51</span></td>
+<td>
+<a href="/dyskusje,16/reformy-wielkiego-kzw,2212.html">Reformy Wielkiego KZW</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-11-11 09:04</span></td>
+<td>
+<a href="/dyskusje,16/tzarowe-mity,2144.html">tzarowe mity</a>
+<ul class="table-pagination">
+<li>
+<a href="/dyskusje,16/tzarowe-mity,2144-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</body>
+</html>

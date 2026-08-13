@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Mapa strony</title>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8"/>
+<style>
+      
+      .f__map {
+        display: block;
+        width: 100%;
+        max-width: 1010px;
+        padding: 10px;
+        margin: 10px auto;
+        background-color: #fff;
+      }
+      .f__map__breadcrumbs {
+        display: block;
+        margin: 10px 0;
+      }
+      .f__map__breadcrumbs ul.breadcrumbs__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__breadcrumbs li {
+        display: inline-block;
+      }
+      .f__map__breadcrumbs li a {
+        font-size: 12px;
+        text-decoration: none;
+        color: #000;
+      }
+      .f__map__breadcrumbs li.active a {
+        font-weight: bold;
+      }
+
+      .f__map__header {
+        display: block;
+      }
+      .f__map__header .f__map__title {
+        display: block;
+        font-size: 28px;
+        margin: 5px 0;
+      }
+      .f__map__header .f__map__title a {
+	  	text-decoration: none
+      }
+      .f__map__header .f__map__subtitle {      
+        display: block;
+        font-size: 16px;
+        margin: 5px 0;        
+      }
+      .f__map__pagination {
+        display: block;
+        margin: 10px 0;        
+      }
+      .f__map__pagination ul.pagination__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__pagination li {
+        display: inline-block;
+        margin: 5px 3px;
+
+      }
+      .f__map__pagination li .pagination__info {
+        display: block;
+        font-weight: bold;
+        font-size: 13px;
+
+      }
+      .f__map__pagination li a {
+        display: block;
+        padding: 5px;
+        text-decoration: none;
+        color: #000;
+        font-size: 13px;
+      }
+      .f__map__pagination li.active a {
+        background-color: #000;
+        color: #fff;
+        padding: 3px 8px;
+      }
+
+      .f__map__table {
+        display: block;
+      }
+      .f__map__table table {
+        width: 100%;
+      }
+      .f__map__table thead {
+        background-color: #000;
+      }
+      .f__map__table tr th {
+        color: #fff;
+        font-weight: 400;
+        text-align: left;
+        padding: 5px 10px;
+      }
+      .f__map__table tr td {
+        text-align: left;
+        padding: 10px 10px;
+        border-bottom: 1px solid whitesmoke;
+      }
+      .f__map__table tr th:first-child, .f__map__table tr td:first-child {
+        width: 180px;
+      }
+      .f__map__table tr td span {
+        display: block;
+      }
+      .f__map__table tr td a {
+        text-decoration: none;
+        font-size: 16px;
+      }
+      .f__map__table .table-pagination {
+        display: block;
+        padding: 0;
+        margin: 0;
+        margin-top: 5px;
+        max-width: 600px;
+      }
+      .f__map__table .table-pagination li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__table .table-pagination li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+
+      .f__map__categories__list {
+        display: block;
+        margin: 20px 20px;
+      }
+      .f__map__categories__list .categories__group {
+        display: block;
+        border-bottom: 1px solid whitesmoke;   
+        margin: 10px 0;   
+        padding: 10px 0;
+      }
+      .f__map__categories__list .categories__group .categories__title {
+        display: block;
+        margin-bottom: 10px;
+      }
+      .f__map__categories__list .categories__group .categories__title a {
+        text-decoration: none;
+        font-size: 24px;
+        color: #000;
+
+      }
+      .f__map__categories__list .categories__group .categories__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__categories__list .categories__group .categories__list li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__categories__list .categories__group .categories__list li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+    </style>
+</head>
+<body>
+<div class="f__map">
+<div class="f__map__breadcrumbs">
+<ul class="breadcrumbs__list">
+<li>
+<a href="index.html">Strona główna forum</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,c,20.html">Wielu Graczy</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,f,132.html">Pytania (Wielu Graczy)</a>
+</li>
+</ul>
+</div>
+<div class="f__map__header">
+<span class="f__map__title">
+<a href="\pytania-wielu-graczy,132\index.html">Pytania (Wielu Graczy)</a>
+</span>
+</div>
+<div class="f__map__pagination">
+<ul class="pagination__list">
+<li>
+<span class="pagination__info">Strona 1 z 2</span>
+</li>
+<li class="active">
+<a href="/mapa-strony,f,132.html">1</a>
+</li>
+<li class="">
+<a href="/mapa-strony,f,132,2.html">2</a>
+</li>
+</ul>
+</div>
+<div class="f__map__table">
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Temat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span>2019-08-08 13:47</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/pytanie,5765.html">Pytanie</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2018-09-09 20:03</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/wywala-do-puplitu,5727.html">Wywala do puplitu</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2018-01-09 11:29</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/gdzie-zagrac-online,5711.html">GDZIE ZAGRAĆ ONLINE</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2017-11-20 14:37</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/discord-dla-aktywnych-graczy-tzar,5705.html">Discord dla aktywnych graczy Tzar</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2017-09-21 08:52</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/szukam-graczy-do-gry-przez-hamachi,5703.html">Szukam graczy do gry przez Hamachi.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2016-03-05 14:13</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/gra-multi,5600.html">Gra multi</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2016-02-18 21:02</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/initialization-podczas-proby-gry-przez-siec,5596.html">"Initialization" podczas próby gry przez sieć.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2015-12-19 11:46</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/gra-ktos-jeszcze,5588.html">Gra ktoś jeszcze?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2015-05-24 09:10</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/szukam-graczy,5544.html">Szukam graczy !</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2015-05-19 16:14</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/spar,5540.html">Spar</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2015-01-01 22:07</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/wyszukiwanie-gier,5518.html">wyszukiwanie gier</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-07-26 16:34</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/zapis-mapy-multi,5428.html">Zapis mapy multi</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-04-13 09:24</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/czy-ktos-jeszcze-gra,5288.html">Czy ktoś jeszcze gra?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-03-18 08:14</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/jest-ktos-chetny-do-gry,5278.html">Jest ktoś chętny do gry?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-01-04 13:40</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/skalowanie-tzar-na-nowszych-systemach,5216.html">Skalowanie- Tzar na nowszych systemach.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-10-05 14:00</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/tzar-na-windows8,5157.html">Tzar na windows8</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-02-22 12:23</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/tzar-problemy,5096.html">tzar- problemy</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-12-17 11:05</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/reguly-i-desynchro,5079.html">reguły i desynchro</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-12-15 22:44</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/krowki,5060.html">KROWKI</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-11-21 15:56</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/kompatybilnosc-miedzysystemowa,4975.html">Kompatybilność międzysystemowa</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-11-17 16:24</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/ser,4967.html">ser</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-07-07 09:02</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/populacja,4787.html">Populacja</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-07-01 10:27</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/dwoje-na-jednym-ip,4785.html">Dwoje na jednym IP</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-06-26 15:50</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/niesystematyczny-problem-z-laczeniem-gry,4781.html">Niesystematyczny problem z łączeniem gry</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-06-15 13:38</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/problem-z-wyszukiwaniem,4775.html">Problem z wyszukiwaniem</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-06-09 07:48</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/blad,4773.html">Błąd?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-05-31 19:03</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/problem-z-dolaczeniem-do-gry,4771.html">Problem z dołączeniem do gry</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-04-12 13:23</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/hamachi-problem,4752.html">Hamachi problem</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-03-06 17:05</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/tzar-1-13b-1-11-problem,4716.html">Tzar 1.13b-1.11 Problem</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-02-23 11:56</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/problem-z-doloczeniem-do-gry,4704.html">problem z doloczeniem do gry</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-02-10 10:19</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/gameranger-zastepca-hamachi,4688.html">Gameranger - Zastępca Hamachi</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-02-06 21:25</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/pelna-siec-hamachi,4684.html">Pełna sieć Hamachi</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-02-04 15:14</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/arch,4681.html">Arch</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-02-04 10:02</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/problem-z-gra-wieloosobowa-wiecej-niz-2,4678.html">Problem z grą wieloosobową (więcej niż 2)</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-02-01 22:14</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/irytujacy-problem-z-hamachi,4676.html">Irytujący problem z Hamachi</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-01-24 07:14</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/tzar-nie-znajduje-serwerow-lan,4667.html">Tzar nie znajduje serwerów/ LAN</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-01-08 16:58</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/tzar-online-pomoc,4640.html">Tzar Online - Pomoc</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-01-04 20:12</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/inteligencja-komputera-botow,4634.html">Inteligencja komputera - botów</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-12-03 09:34</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/glupia-sytuacja-z-hamachi-pomozcie,4619.html">Głupia sytuacja z Hamachi, pomóżcie!</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-10-31 09:14</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/prosze-o-pomoc,4597.html">Proszę o pomoc</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-10-30 18:47</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/pogra-ktos-ze-mna-w-tzara-1-10,4596.html">Pogra ktoś ze mną w tzara 1.10?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-10-30 16:52</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/problem-z-tzarem,4594.html">Problem z Tzarem</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-10-17 13:00</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/serwyry-hamahai,4576.html">Serwyry Hamahai</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-10-09 11:23</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/problem-z-routerem,4567.html">Problem z routerem?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-08-14 10:36</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/kanal-hamachi-jest-pelny,4535.html">Kanał hamachi jest pełny</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-08-05 06:37</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/problem-z-windows-7-i-tzar-online,4512.html">Problem z windows 7 i tzar  online :/</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-07-18 09:22</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/sojusze,4488.html">Sojusze</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-07-06 07:23</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/siema,4468.html">Siema</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-07-05 08:52</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/pomoc-z-taktyka,4464.html">Pomoc z taktyką.</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-wielu-graczy,132/pomoc-z-taktyka,4464-15.html">2</a>
+</li>
+<li>
+<a href="/pytania-wielu-graczy,132/pomoc-z-taktyka,4464-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-03-07 06:29</span></td>
+<td>
+<a href="/pytania-wielu-graczy,132/propozycja-zmian-w-radzie-klanowej,4281.html">Propozycja zmian w Radzie Klanowej</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</body>
+</html>

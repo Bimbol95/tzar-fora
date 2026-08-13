@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Mapa strony</title>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8"/>
+<style>
+      
+      .f__map {
+        display: block;
+        width: 100%;
+        max-width: 1010px;
+        padding: 10px;
+        margin: 10px auto;
+        background-color: #fff;
+      }
+      .f__map__breadcrumbs {
+        display: block;
+        margin: 10px 0;
+      }
+      .f__map__breadcrumbs ul.breadcrumbs__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__breadcrumbs li {
+        display: inline-block;
+      }
+      .f__map__breadcrumbs li a {
+        font-size: 12px;
+        text-decoration: none;
+        color: #000;
+      }
+      .f__map__breadcrumbs li.active a {
+        font-weight: bold;
+      }
+
+      .f__map__header {
+        display: block;
+      }
+      .f__map__header .f__map__title {
+        display: block;
+        font-size: 28px;
+        margin: 5px 0;
+      }
+      .f__map__header .f__map__title a {
+	  	text-decoration: none
+      }
+      .f__map__header .f__map__subtitle {      
+        display: block;
+        font-size: 16px;
+        margin: 5px 0;        
+      }
+      .f__map__pagination {
+        display: block;
+        margin: 10px 0;        
+      }
+      .f__map__pagination ul.pagination__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__pagination li {
+        display: inline-block;
+        margin: 5px 3px;
+
+      }
+      .f__map__pagination li .pagination__info {
+        display: block;
+        font-weight: bold;
+        font-size: 13px;
+
+      }
+      .f__map__pagination li a {
+        display: block;
+        padding: 5px;
+        text-decoration: none;
+        color: #000;
+        font-size: 13px;
+      }
+      .f__map__pagination li.active a {
+        background-color: #000;
+        color: #fff;
+        padding: 3px 8px;
+      }
+
+      .f__map__table {
+        display: block;
+      }
+      .f__map__table table {
+        width: 100%;
+      }
+      .f__map__table thead {
+        background-color: #000;
+      }
+      .f__map__table tr th {
+        color: #fff;
+        font-weight: 400;
+        text-align: left;
+        padding: 5px 10px;
+      }
+      .f__map__table tr td {
+        text-align: left;
+        padding: 10px 10px;
+        border-bottom: 1px solid whitesmoke;
+      }
+      .f__map__table tr th:first-child, .f__map__table tr td:first-child {
+        width: 180px;
+      }
+      .f__map__table tr td span {
+        display: block;
+      }
+      .f__map__table tr td a {
+        text-decoration: none;
+        font-size: 16px;
+      }
+      .f__map__table .table-pagination {
+        display: block;
+        padding: 0;
+        margin: 0;
+        margin-top: 5px;
+        max-width: 600px;
+      }
+      .f__map__table .table-pagination li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__table .table-pagination li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+
+      .f__map__categories__list {
+        display: block;
+        margin: 20px 20px;
+      }
+      .f__map__categories__list .categories__group {
+        display: block;
+        border-bottom: 1px solid whitesmoke;   
+        margin: 10px 0;   
+        padding: 10px 0;
+      }
+      .f__map__categories__list .categories__group .categories__title {
+        display: block;
+        margin-bottom: 10px;
+      }
+      .f__map__categories__list .categories__group .categories__title a {
+        text-decoration: none;
+        font-size: 24px;
+        color: #000;
+
+      }
+      .f__map__categories__list .categories__group .categories__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__categories__list .categories__group .categories__list li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__categories__list .categories__group .categories__list li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+    </style>
+</head>
+<body>
+<div class="f__map">
+<div class="f__map__breadcrumbs">
+<ul class="breadcrumbs__list">
+<li>
+<a href="index.html">Strona główna forum</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,c,18.html">Jeden Gracz</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a>
+</li>
+</ul>
+</div>
+<div class="f__map__header">
+<span class="f__map__title">
+<a href="\pytania-jeden-gracz,160\index.html">Pytania (Jeden Gracz)</a>
+</span>
+</div>
+<div class="f__map__pagination">
+<ul class="pagination__list">
+<li>
+<span class="pagination__info">Strona 1 z 3</span>
+</li>
+<li class="active">
+<a href="/mapa-strony,f,160.html">1</a>
+</li>
+<li class="">
+<a href="/mapa-strony,f,160,2.html">2</a>
+</li>
+<li class="">
+<a href="/mapa-strony,f,160,3.html">3</a>
+</li>
+</ul>
+</div>
+<div class="f__map__table">
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Temat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span>2017-01-06 10:35</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/pelen-ekran-win-10,5665.html">Pelen ekran win 10</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2016-11-25 13:05</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/problem-z-uruchomieniem,5661.html">Problem z uruchomieniem</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2016-11-25 11:30</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/odpowiedni-tzar,5659.html">Odpowiedni Tzar</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2015-06-09 20:25</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/misja-7-8,5548.html">Misja 7/8</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-08-19 22:14</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/tzar-wylaczanie-gry,5470.html">Tzar wyłączanie gry</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-08-16 18:53</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/pytanie-odnosnie-jednostek,5466.html">Pytanie odnośnie jednostek</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-03-09 13:55</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/limit-zaznaczonych-jednostek,5266.html">Limit zaznaczonych jednostek</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2014-01-03 21:30</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/blad-przy-instalacji,5212.html">Błąd przy instalacji ;///</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/blad-przy-instalacji,5212-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-12-29 07:04</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/gdzie-sa-save-y,5189.html">Gdzie są Save`y?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-06-15 18:35</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/zmiana-si,5133.html">Zmiana Si</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-06-15 13:20</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/moja-wlasna-kampania,5131.html">Moja własna kampania</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/moja-wlasna-kampania,5131-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-06-04 13:50</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/ikony-w-tzarze,5121.html">Ikony w tzarze</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-05-06 08:00</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/zacinka-gry-przy-dluzszych-rozgrywkach,5115.html">Zacinka gry przy dłuższych rozgrywkach</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-04-07 12:20</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/pierwsza-kampania-pomocy,5109.html">Pierwsza kampania - pomocy!</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-02-10 14:25</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/przeklenstwo,5093.html">Przekleństwo</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-12-20 21:23</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/pare-pytan-odnosnie-edytora,5082.html">Pare pytań odnośnie Edytora.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-09-08 23:16</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/arch-problem,4870.html">Arch problem</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-08-28 16:36</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/pomoc,4842.html">Pomoc</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-03-24 20:26</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/problem-z-tworzeniem-mapy,4741.html">Problem z tworzeniem mapy</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-12-05 14:27</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/problem,4621.html">Problem</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-11-29 15:23</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/populacja,4615.html">Populacja</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-11-26 18:41</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/ustawianie-wartosci-ataku,4612.html">Ustawianie wartości ataku</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-10-19 12:33</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/save,4577.html">Save</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-10-14 16:55</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/rozdzielczosc,4570.html">Rozdzielczość</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-08-13 15:21</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/rozmowa,4529.html">Rozmowa.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-08-12 09:09</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/nabijanie-doswiadczenia,4524.html">Nabijanie doświadczenia</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-08-12 08:50</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/kampania,4522.html">Kampania</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-06-30 14:18</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/edytor-nie-chce-przejac-jednostek-nie-chce-byc-przeciwko,4448.html">Edytor - nie chcę przejąć jednostek, nie chcę być przeciwko.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-04-18 10:44</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/kody-niszcza-gre-pomocy,4375.html">Kody niszczą gre. Pomocy!</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-04-02 09:24</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/rle-bmp,4345.html">RLE-&gt;BMP</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-03-07 07:38</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/pomocy,4283.html">Pomocy</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-03-05 16:49</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/tzar-zwariowal,4262.html">tzar...zwariował!</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-03-04 11:58</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/dwa-warunki,4258.html">dwa warunki</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-02-14 17:45</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/jak-krasc-krowy,4229.html">Jak kraść krowy?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-02-13 00:36</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/tzar-w-oknie,4226.html">Tzar w oknie</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-02-12 14:54</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/windows7,4224.html">Windows7</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-01-07 12:15</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/prosze-o-pomoc,4140.html">prosze o pomoc</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-01-02 17:29</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/ukryci,4126.html">Ukryci</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-12-28 16:10</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/problem-bardzo-prosze-o-szybka-odpowiedz,4111.html">Problem Bardzo proszę o szybką odpowiedź</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-12-23 22:14</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/moje-wlasne-muzyki,4100.html">Moje własne muzyki</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-12-23 15:22</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/prosze-o-pomoc,4096.html">Proszę o pomoc</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-12-12 14:20</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/jak-dobrze-sciagnac-mape,4067.html">Jak dobrze ściągnąć mapę</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-11-30 17:41</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/kilka-pytan-na-temat-edytora,4053.html">Kilka pytań na temat edytora.</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/kilka-pytan-na-temat-edytora,4053-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-10-31 16:07</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/edytor,3901.html">Edytor</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-10-28 08:32</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/komputer-jako-doswiadczony-gracz,3886.html">Komputer jako doświadczony gracz</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-10-21 08:46</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/problem-z-direx,3876.html">problem z direx</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-10-10 16:36</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/handel,3856.html">Handel</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/handel,3856-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-09-27 16:04</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/pytanie,3838.html">Pytanie</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-09-26 08:25</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/lokacje-specjalne,3836.html">Lokacje specjalne</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-09-25 09:19</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/dzwieki-do-tzara-midi,3834.html">Dzwięki do tzara (MIDI)</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</body>
+</html>

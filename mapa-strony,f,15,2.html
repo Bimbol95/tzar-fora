@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Mapa strony</title>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8"/>
+<style>
+      
+      .f__map {
+        display: block;
+        width: 100%;
+        max-width: 1010px;
+        padding: 10px;
+        margin: 10px auto;
+        background-color: #fff;
+      }
+      .f__map__breadcrumbs {
+        display: block;
+        margin: 10px 0;
+      }
+      .f__map__breadcrumbs ul.breadcrumbs__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__breadcrumbs li {
+        display: inline-block;
+      }
+      .f__map__breadcrumbs li a {
+        font-size: 12px;
+        text-decoration: none;
+        color: #000;
+      }
+      .f__map__breadcrumbs li.active a {
+        font-weight: bold;
+      }
+
+      .f__map__header {
+        display: block;
+      }
+      .f__map__header .f__map__title {
+        display: block;
+        font-size: 28px;
+        margin: 5px 0;
+      }
+      .f__map__header .f__map__title a {
+	  	text-decoration: none
+      }
+      .f__map__header .f__map__subtitle {      
+        display: block;
+        font-size: 16px;
+        margin: 5px 0;        
+      }
+      .f__map__pagination {
+        display: block;
+        margin: 10px 0;        
+      }
+      .f__map__pagination ul.pagination__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__pagination li {
+        display: inline-block;
+        margin: 5px 3px;
+
+      }
+      .f__map__pagination li .pagination__info {
+        display: block;
+        font-weight: bold;
+        font-size: 13px;
+
+      }
+      .f__map__pagination li a {
+        display: block;
+        padding: 5px;
+        text-decoration: none;
+        color: #000;
+        font-size: 13px;
+      }
+      .f__map__pagination li.active a {
+        background-color: #000;
+        color: #fff;
+        padding: 3px 8px;
+      }
+
+      .f__map__table {
+        display: block;
+      }
+      .f__map__table table {
+        width: 100%;
+      }
+      .f__map__table thead {
+        background-color: #000;
+      }
+      .f__map__table tr th {
+        color: #fff;
+        font-weight: 400;
+        text-align: left;
+        padding: 5px 10px;
+      }
+      .f__map__table tr td {
+        text-align: left;
+        padding: 10px 10px;
+        border-bottom: 1px solid whitesmoke;
+      }
+      .f__map__table tr th:first-child, .f__map__table tr td:first-child {
+        width: 180px;
+      }
+      .f__map__table tr td span {
+        display: block;
+      }
+      .f__map__table tr td a {
+        text-decoration: none;
+        font-size: 16px;
+      }
+      .f__map__table .table-pagination {
+        display: block;
+        padding: 0;
+        margin: 0;
+        margin-top: 5px;
+        max-width: 600px;
+      }
+      .f__map__table .table-pagination li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__table .table-pagination li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+
+      .f__map__categories__list {
+        display: block;
+        margin: 20px 20px;
+      }
+      .f__map__categories__list .categories__group {
+        display: block;
+        border-bottom: 1px solid whitesmoke;   
+        margin: 10px 0;   
+        padding: 10px 0;
+      }
+      .f__map__categories__list .categories__group .categories__title {
+        display: block;
+        margin-bottom: 10px;
+      }
+      .f__map__categories__list .categories__group .categories__title a {
+        text-decoration: none;
+        font-size: 24px;
+        color: #000;
+
+      }
+      .f__map__categories__list .categories__group .categories__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__categories__list .categories__group .categories__list li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__categories__list .categories__group .categories__list li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+    </style>
+</head>
+<body>
+<div class="f__map">
+<div class="f__map__breadcrumbs">
+<ul class="breadcrumbs__list">
+<li>
+<a href="index.html">Strona główna forum</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,c,18.html">Jeden Gracz</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a>
+</li>
+</ul>
+</div>
+<div class="f__map__header">
+<span class="f__map__title">
+<a href="\mapy-i-inne-do-sciagniecia,15\index.html">Mapy i inne do ściągnięcia</a>
+</span>
+</div>
+<div class="f__map__pagination">
+<ul class="pagination__list">
+<li>
+<span class="pagination__info">Strona 2 z 4</span>
+</li>
+<li class="">
+<a href="/mapa-strony,f,15.html">1</a>
+</li>
+<li class="active">
+<a href="/mapa-strony,f,15,2.html">2</a>
+</li>
+<li class="">
+<a href="/mapa-strony,f,15,3.html">3</a>
+</li>
+<li class="">
+<a href="/mapa-strony,f,15,4.html">4</a>
+</li>
+</ul>
+</div>
+<div class="f__map__table">
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Temat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span>2011-01-09 16:15</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/kraina-karicja-wyspy-smierci,4146.html">Kraina Karicja-Wyspy Śmierci</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-01-07 00:58</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/300-saga,4136.html">300 Saga</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-01-05 18:02</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/triki-w-edytorze-cyrek,4132.html">Triki w Edytorze - Cyrek</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-12-23 08:24</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/bitwa-o-zasoby,4092.html">Bitwa o zasoby</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-12-18 22:41</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy-do-tzara-by-quinn,4081.html">Mapy do Tzara by Quinn</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy-do-tzara-by-quinn,4081-15.html">2</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy-do-tzara-by-quinn,4081-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-12-17 18:21</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/3-mapka-mego-autorstwa,4078.html">3 mapka mego autorstwa</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/3-mapka-mego-autorstwa,4078-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-12-04 19:36</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/2-mapa-krucjata,4065.html">2 mapa "Krucjata"</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-12-03 10:49</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/moja-pierwsza-mapa-obal-tyrana,4059.html">Moja pierwsza mapa "Obal Tyrana"</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-11-23 17:29</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/300,4046.html">300</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-11-15 16:50</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/kolonizacja,4033.html">Kolonizacja</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-11-14 13:43</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/azja,4030.html">Azja</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-11-04 17:14</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapa-jiomixa,3913.html">Mapa Jiomixa</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-10-23 12:56</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/jak-sciagnac-edytor-map,3878.html">Jak ściągnąć  Edytor map</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/jak-sciagnac-edytor-map,3878-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-10-21 14:05</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/swiat,3877.html">Świat</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-10-20 17:23</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/nowy-swiat-moja-nowa-mysle-ze-warta-sprawdzenia,3875.html">Nowy Świat - moja/nowa/myślę że warta sprawdzenia</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/nowy-swiat-moja-nowa-mysle-ze-warta-sprawdzenia,3875-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-10-01 11:31</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/dla-maperow-i-spamerow,3846.html">Dla maperów i spamerów</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-09-28 17:40</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/pomysl-na-mape-mp,3842.html">Pomysł na mapę MP</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/pomysl-na-mape-mp,3842-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-29 13:17</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapka-ksiadz,3699.html">Mapka Ksiądz</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapka-ksiadz,3699-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-29 13:03</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/stermistrz-by-li-mu-bai,3698.html">Stermistrz by Li Mu Bai</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-16 19:37</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wpi-wpie-rdu-by-santor,3679.html">Wpi wpie rdu by Santor</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wpi-wpie-rdu-by-santor,3679-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-16 18:41</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/2-mapki-online-by-dxspoko,3676.html">2 mapki online by Dxspoko</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-15 17:06</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wpi-wpie-rdu-by-rekty,3674.html">wpi wpie rdu  by Rekty^</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wpi-wpie-rdu-by-rekty,3674-15.html">2</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wpi-wpie-rdu-by-rekty,3674-30.html">3</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wpi-wpie-rdu-by-rekty,3674-45.html">4</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wpi-wpie-rdu-by-rekty,3674-60.html">5</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wpi-wpie-rdu-by-rekty,3674-75.html">6</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-12 00:06</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/dzien-bitwy,3663.html">Dzień Bitwy</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/dzien-bitwy,3663-15.html">2</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/dzien-bitwy,3663-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-08 12:26</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/poszukuje-mapy-pustynny-gon-3,3638.html">Poszukuję mapy "pustynny gon 3"</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-06-29 22:36</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/cos-w-stylu-areny,3619.html">Coś w stylu areny</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/cos-w-stylu-areny,3619-15.html">2</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/cos-w-stylu-areny,3619-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-06-22 18:21</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapka-rpg-prosze-o-pomoc-p,3604.html">Mapka RPG - proszę o pomoc;p</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-06-15 19:03</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/dwie-bitwy,3587.html">Dwie Bitwy</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-06-13 22:30</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/trap,3582.html">Trap</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-06-13 15:25</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapka-europejczycy,3581.html">Mapka Europejczycy</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-06-13 08:21</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/zamek-zla,3580.html">Zamek Zła</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-06-03 19:24</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/zabicie-tylko-zaznaczonej-jednostki,3561.html">Zabicie tylko zaznaczonej jednostki</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-06-01 09:53</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/ty-vs-nieprzyjaicel,3556.html">Ty vs Nieprzyjaicel</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-05-29 18:05</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wiesniak-fight-mp,3548.html">Wieśniak Fight MP</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-04-01 11:43</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-2-0-hunting-enemies,3450.html">Wings Of Darkness 2.0 Hunting Enemies</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-2-0-hunting-enemies,3450-15.html">2</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-2-0-hunting-enemies,3450-30.html">3</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-2-0-hunting-enemies,3450-45.html">4</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-2-0-hunting-enemies,3450-60.html">5</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-03-20 14:32</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy-macka,3435.html">Mapy Maćka</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-03-14 16:49</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/uwaga-wings-of-darkness-hunting-enemies,3418.html">Uwaga - Wings Of Darkness: Hunting Enemies!</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/uwaga-wings-of-darkness-hunting-enemies,3418-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-03-09 16:27</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/morze-japonskie,3397.html">Morze Japońskie</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-03-06 07:56</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/bitwa-pod-grunwaldem,3392.html">Bitwa pod Grunwaldem</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/bitwa-pod-grunwaldem,3392-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-03-01 05:10</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/ums-use-map-settings-rpg,3384.html">UMS [Use Map Settings] RPG</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-27 19:29</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/projekt-europa,3378.html">Projekt Europa</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/projekt-europa,3378-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-23 15:04</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/bitwa-o-port,3368.html">Bitwa o Port</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/bitwa-o-port,3368-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-23 07:51</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/bitwa-morska,3366.html">Bitwa Morska</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-23 07:45</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/przerobeczka-o-jeden-most-za-blisko,3365.html">Przeróbeczka o jeden most za blisko</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-06 16:00</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/rozpierducha,3321.html">Rozpierducha</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-06 15:03</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/zapowiedz-troja-mp,3319.html">Zapowiedź: Troja MP</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-06 10:58</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/powrot-pack,3315.html">Powrót pack</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-02 23:15</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/nowa-mapka,3294.html">NOWA MAPKA !</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-02 19:11</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/obrona-katedry-z-efektami-specjalnymi,3292.html">"Obrona Katedry" z Efektami specjalnymi.</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/obrona-katedry-z-efektami-specjalnymi,3292-15.html">2</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/obrona-katedry-z-efektami-specjalnymi,3292-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-01-27 15:53</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wspolnota-pack-zapowiedz,3255.html">Wspólnota pack-zapowiedź.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-01-26 10:56</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/edytor-troche-porad-i-wskazowek,3252.html">Edytor - trochę porad i wskazówek</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/edytor-troche-porad-i-wskazowek,3252-15.html">2</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/edytor-troche-porad-i-wskazowek,3252-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</body>
+</html>

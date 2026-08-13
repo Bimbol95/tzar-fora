@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Mapa strony</title>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8"/>
+<style>
+      
+      .f__map {
+        display: block;
+        width: 100%;
+        max-width: 1010px;
+        padding: 10px;
+        margin: 10px auto;
+        background-color: #fff;
+      }
+      .f__map__breadcrumbs {
+        display: block;
+        margin: 10px 0;
+      }
+      .f__map__breadcrumbs ul.breadcrumbs__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__breadcrumbs li {
+        display: inline-block;
+      }
+      .f__map__breadcrumbs li a {
+        font-size: 12px;
+        text-decoration: none;
+        color: #000;
+      }
+      .f__map__breadcrumbs li.active a {
+        font-weight: bold;
+      }
+
+      .f__map__header {
+        display: block;
+      }
+      .f__map__header .f__map__title {
+        display: block;
+        font-size: 28px;
+        margin: 5px 0;
+      }
+      .f__map__header .f__map__title a {
+	  	text-decoration: none
+      }
+      .f__map__header .f__map__subtitle {      
+        display: block;
+        font-size: 16px;
+        margin: 5px 0;        
+      }
+      .f__map__pagination {
+        display: block;
+        margin: 10px 0;        
+      }
+      .f__map__pagination ul.pagination__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__pagination li {
+        display: inline-block;
+        margin: 5px 3px;
+
+      }
+      .f__map__pagination li .pagination__info {
+        display: block;
+        font-weight: bold;
+        font-size: 13px;
+
+      }
+      .f__map__pagination li a {
+        display: block;
+        padding: 5px;
+        text-decoration: none;
+        color: #000;
+        font-size: 13px;
+      }
+      .f__map__pagination li.active a {
+        background-color: #000;
+        color: #fff;
+        padding: 3px 8px;
+      }
+
+      .f__map__table {
+        display: block;
+      }
+      .f__map__table table {
+        width: 100%;
+      }
+      .f__map__table thead {
+        background-color: #000;
+      }
+      .f__map__table tr th {
+        color: #fff;
+        font-weight: 400;
+        text-align: left;
+        padding: 5px 10px;
+      }
+      .f__map__table tr td {
+        text-align: left;
+        padding: 10px 10px;
+        border-bottom: 1px solid whitesmoke;
+      }
+      .f__map__table tr th:first-child, .f__map__table tr td:first-child {
+        width: 180px;
+      }
+      .f__map__table tr td span {
+        display: block;
+      }
+      .f__map__table tr td a {
+        text-decoration: none;
+        font-size: 16px;
+      }
+      .f__map__table .table-pagination {
+        display: block;
+        padding: 0;
+        margin: 0;
+        margin-top: 5px;
+        max-width: 600px;
+      }
+      .f__map__table .table-pagination li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__table .table-pagination li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+
+      .f__map__categories__list {
+        display: block;
+        margin: 20px 20px;
+      }
+      .f__map__categories__list .categories__group {
+        display: block;
+        border-bottom: 1px solid whitesmoke;   
+        margin: 10px 0;   
+        padding: 10px 0;
+      }
+      .f__map__categories__list .categories__group .categories__title {
+        display: block;
+        margin-bottom: 10px;
+      }
+      .f__map__categories__list .categories__group .categories__title a {
+        text-decoration: none;
+        font-size: 24px;
+        color: #000;
+
+      }
+      .f__map__categories__list .categories__group .categories__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__categories__list .categories__group .categories__list li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__categories__list .categories__group .categories__list li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+    </style>
+</head>
+<body>
+<div class="f__map">
+<div class="f__map__breadcrumbs">
+<ul class="breadcrumbs__list">
+<li>
+<a href="index.html">Strona główna forum</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,c,18.html">Jeden Gracz</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a>
+</li>
+</ul>
+</div>
+<div class="f__map__header">
+<span class="f__map__title">
+<a href="\pytania-jeden-gracz,160\index.html">Pytania (Jeden Gracz)</a>
+</span>
+</div>
+<div class="f__map__pagination">
+<ul class="pagination__list">
+<li>
+<span class="pagination__info">Strona 2 z 3</span>
+</li>
+<li class="">
+<a href="/mapa-strony,f,160.html">1</a>
+</li>
+<li class="active">
+<a href="/mapa-strony,f,160,2.html">2</a>
+</li>
+<li class="">
+<a href="/mapa-strony,f,160,3.html">3</a>
+</li>
+</ul>
+</div>
+<div class="f__map__table">
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Temat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span>2010-09-23 17:19</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/edytor-full-1-10,3833.html">Edytor full 1.10</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-09-09 14:09</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/przeciwnik-ktorego-nie-ma,3818.html">Przeciwnik, którego nie ma</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-08-27 10:36</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/gdzie-tworzy-sie-herosow,3755.html">Gdzie tworzy się Herosów</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-08-25 07:21</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/wieze-jak-wylaczyc,3748.html">WIEŻE - JAK WYŁĄCZYĆ ?</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/wieze-jak-wylaczyc,3748-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-08-22 14:38</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/edycja-skryptu-si,3736.html">Edycja skryptu SI</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-08-02 07:31</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/pytania-odnosnie-gry-kampanii,3704.html">Pytania odnośnie gry/kampanii</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-27 20:03</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/konserwacje,3693.html">Konserwacje</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-13 10:55</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/inteligencja-botow,3669.html">Inteligencja botow</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/inteligencja-botow,3669-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-13 05:16</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/problem-z-wlaczaniem-muzyki,3668.html">Problem z włączaniem muzyki</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-12 18:09</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/tzarciezar-korony-tzarexcalibur,3667.html">Tzar"Ciężar Korony" = Tzar"Excalibur"??</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-07-07 19:15</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/midi,3635.html">MIDI</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-06-17 18:23</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/edytor-kupowanie,3592.html">Edytor Kupowanie</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-05-24 16:30</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/setup2-mfc-application-error,3533.html">Setup2 MFC Application Error</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-05-15 14:54</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/jak-to-dokonac,3524.html">Jak to dokonać?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-04-26 16:44</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/problem-z-gra-blad,3496.html">Problem z grą błąd</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-04-24 17:38</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/problem-z-tzarem,3490.html">Problem z Tzarem</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-12 17:16</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/edytor-sie-wylacza,3332.html">Edytor się wyłącza</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-07 19:49</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/formacje-itp,3324.html">Formacje itp...</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-05 13:08</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/edytor-ustaw-zegar-i-atak-p,3310.html">Edytor Ustaw zegar i atak ;p</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-02-01 17:16</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/dialogi,3284.html">Dialogi</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-01-30 09:36</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/irytujaca-losowa-mapa,3273.html">Irytująca "Losowa mapa"</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-01-27 15:46</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/manekiny-edytor,3254.html">manekiny (edytor)</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-01-24 14:21</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/czym-nagrywac-filmy,3246.html">Czym nagrywać filmy</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-01-21 15:33</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/tzar-excalibur,3238.html">Tzar excalibur</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/tzar-excalibur,3238-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-01-10 08:55</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/problem,3225.html">Problem</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-01-02 19:35</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/edytor-map,3207.html">edytor map</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-12-25 17:28</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/si,3182.html">SI</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-09-27 15:53</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/losowa-mapa,3076.html">Losowa Mapa</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-07-22 15:34</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/regula-help,2938.html">Regula help</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-07-15 21:04</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/calllkiem-dziiiwnnee-pytanie,2924.html">Całłłkiem dziiiwnnee pytanie.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-06-27 12:49</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/preobem-z-mapa,2862.html">Preobem z mapą :&gt;</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-06-04 11:00</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/edytor-ciekawa-regula,2832.html">edytor, ciekawa reguła</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-05-30 11:49</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/dodanie-dzwiekow-w-pliku-sounds-wdt,2821.html">Dodanie dzwiekow w pliku sounds.wdt</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-05-11 10:06</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/pytanko-na-sniadanko,2728.html">Pytanko na śniadanko :&gt;</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-04-26 11:10</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/problem-z-mapa,2675.html">Problem z mapa</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/problem-z-mapa,2675-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-03-09 12:58</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/turniej-w-szaolinie,2508.html">Turniej w Szaolinie</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-02-24 16:15</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/kody,2456.html">Kody!:(</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-02-06 20:57</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/skrypty,2422.html">Skrypty</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-02-04 09:18</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/addony,2410.html">Addony</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/addony,2410-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-02-02 20:58</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/gospoda,2396.html">Gospoda</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-02-02 12:07</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/wszelkie-pytania-odnosnie-konwersacji,2390.html">Wszelkie pytania odnośnie konwersacji</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-pytania-odnosnie-konwersacji,2390-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-28 11:19</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/jak-wrzucic-mapke-na-strone,2375.html">Jak wrzucić mapkę na strone??</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-26 05:36</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/reguly,2359.html">Reguły</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-23 17:20</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/muzyka,2326.html">Muzyka</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-23 15:51</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/pytanie-odnosnie-mapy,2324.html">Pytanie odnosnie mapy</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2006-04-16 07:00</span></td>
+<td>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297.html">Wszelkie problemy z regułami, edytorem itp.</a>
+<ul class="table-pagination">
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-15.html">2</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-30.html">3</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-45.html">4</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-60.html">5</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-75.html">6</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-90.html">7</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-105.html">8</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-120.html">9</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-135.html">10</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-150.html">11</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-165.html">12</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-180.html">13</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-195.html">14</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-210.html">15</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-225.html">16</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-240.html">17</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-255.html">18</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-270.html">19</a>
+</li>
+<li>
+<a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-285.html">20</a>
+</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</body>
+</html>

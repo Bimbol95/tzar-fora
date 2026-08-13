@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Mapa strony</title>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8"/>
+<style>
+      
+      .f__map {
+        display: block;
+        width: 100%;
+        max-width: 1010px;
+        padding: 10px;
+        margin: 10px auto;
+        background-color: #fff;
+      }
+      .f__map__breadcrumbs {
+        display: block;
+        margin: 10px 0;
+      }
+      .f__map__breadcrumbs ul.breadcrumbs__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__breadcrumbs li {
+        display: inline-block;
+      }
+      .f__map__breadcrumbs li a {
+        font-size: 12px;
+        text-decoration: none;
+        color: #000;
+      }
+      .f__map__breadcrumbs li.active a {
+        font-weight: bold;
+      }
+
+      .f__map__header {
+        display: block;
+      }
+      .f__map__header .f__map__title {
+        display: block;
+        font-size: 28px;
+        margin: 5px 0;
+      }
+      .f__map__header .f__map__title a {
+	  	text-decoration: none
+      }
+      .f__map__header .f__map__subtitle {      
+        display: block;
+        font-size: 16px;
+        margin: 5px 0;        
+      }
+      .f__map__pagination {
+        display: block;
+        margin: 10px 0;        
+      }
+      .f__map__pagination ul.pagination__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__pagination li {
+        display: inline-block;
+        margin: 5px 3px;
+
+      }
+      .f__map__pagination li .pagination__info {
+        display: block;
+        font-weight: bold;
+        font-size: 13px;
+
+      }
+      .f__map__pagination li a {
+        display: block;
+        padding: 5px;
+        text-decoration: none;
+        color: #000;
+        font-size: 13px;
+      }
+      .f__map__pagination li.active a {
+        background-color: #000;
+        color: #fff;
+        padding: 3px 8px;
+      }
+
+      .f__map__table {
+        display: block;
+      }
+      .f__map__table table {
+        width: 100%;
+      }
+      .f__map__table thead {
+        background-color: #000;
+      }
+      .f__map__table tr th {
+        color: #fff;
+        font-weight: 400;
+        text-align: left;
+        padding: 5px 10px;
+      }
+      .f__map__table tr td {
+        text-align: left;
+        padding: 10px 10px;
+        border-bottom: 1px solid whitesmoke;
+      }
+      .f__map__table tr th:first-child, .f__map__table tr td:first-child {
+        width: 180px;
+      }
+      .f__map__table tr td span {
+        display: block;
+      }
+      .f__map__table tr td a {
+        text-decoration: none;
+        font-size: 16px;
+      }
+      .f__map__table .table-pagination {
+        display: block;
+        padding: 0;
+        margin: 0;
+        margin-top: 5px;
+        max-width: 600px;
+      }
+      .f__map__table .table-pagination li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__table .table-pagination li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+
+      .f__map__categories__list {
+        display: block;
+        margin: 20px 20px;
+      }
+      .f__map__categories__list .categories__group {
+        display: block;
+        border-bottom: 1px solid whitesmoke;   
+        margin: 10px 0;   
+        padding: 10px 0;
+      }
+      .f__map__categories__list .categories__group .categories__title {
+        display: block;
+        margin-bottom: 10px;
+      }
+      .f__map__categories__list .categories__group .categories__title a {
+        text-decoration: none;
+        font-size: 24px;
+        color: #000;
+
+      }
+      .f__map__categories__list .categories__group .categories__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__categories__list .categories__group .categories__list li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__categories__list .categories__group .categories__list li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+    </style>
+</head>
+<body>
+<div class="f__map">
+<div class="f__map__breadcrumbs">
+<ul class="breadcrumbs__list">
+<li>
+<a href="index.html">Strona główna forum</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,c,18.html">Jeden Gracz</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a>
+</li>
+</ul>
+</div>
+<div class="f__map__header">
+<span class="f__map__title">
+<a href="\mapy-i-inne-do-sciagniecia,15\index.html">Mapy i inne do ściągnięcia</a>
+</span>
+</div>
+<div class="f__map__pagination">
+<ul class="pagination__list">
+<li>
+<span class="pagination__info">Strona 3 z 4</span>
+</li>
+<li class="">
+<a href="/mapa-strony,f,15.html">1</a>
+</li>
+<li class="">
+<a href="/mapa-strony,f,15,2.html">2</a>
+</li>
+<li class="active">
+<a href="/mapa-strony,f,15,3.html">3</a>
+</li>
+<li class="">
+<a href="/mapa-strony,f,15,4.html">4</a>
+</li>
+</ul>
+</div>
+<div class="f__map__table">
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Temat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span>2010-01-21 07:43</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-rpg-v-1-1,3234.html">Wings Of Darkness (RPG) v.1.1</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-rpg-v-1-1,3234-15.html">2</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-rpg-v-1-1,3234-30.html">3</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-rpg-v-1-1,3234-45.html">4</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-01-19 19:35</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/zaglada-trylogia,3232.html">Zagłada-trylogia.</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/zaglada-trylogia,3232-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-12-19 19:49</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-full-v1-0,3170.html">Wings Of Darkness - Full v1.0</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-11-07 06:21</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wazna-jest-tylko-taktka-bitwa,3126.html">Ważna jest tylko Taktka - Bitwa</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-11-05 17:16</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/przyjmuje-zamowienia-na-kampanie-xd,3118.html">Przyjmuje zamówienia na kampanie xD</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-11-04 15:12</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/problem-z-najnowszym-patchem,3116.html">Problem z najnowszym patchem</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-10-11 06:23</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy,3091.html">Mapy</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy,3091-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-09-17 09:26</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/szukam-mapy,3061.html">Szukam mapy</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-08-20 11:48</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-rpg,3019.html">Wings Of Darkness (RPG)</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-rpg,3019-15.html">2</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-rpg,3019-30.html">3</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/wings-of-darkness-rpg,3019-45.html">4</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-08-18 09:27</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wielki-las,3012.html">Wielki Las</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-08-12 17:20</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/wyspa-golemow,2994.html">Wyspa Golemów.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-08-01 09:30</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/o-jeden-most-za-blisko-remix-by-tajejek,2963.html">,,O jeden most za blisko''remix by Tajejek</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-05-16 10:32</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/bitwa-pod-issos-domin,2751.html">Bitwa pod Issos (doMiN)</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-05-11 17:16</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/stare-krainy-by-chidori,2732.html">Stare Krainy by Chidori</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-04-26 20:26</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapa-bunt-by-chidori,2678.html">mapa Bunt by CHidori</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapa-bunt-by-chidori,2678-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-04-24 21:30</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/prolog-mojej-1-kompani-narazie-brak-nazwy,2671.html">Prolog mojej 1 kompani (narazie brak nazwy)</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-04-15 17:42</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy-do-gry-on-line,2636.html">Mapy do gry on line</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-03-28 14:51</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/rzymianie-i-barbarzyncy,2616.html">Rzymianie i barbarzyńcy</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-03-17 16:03</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/pierwsza-mapa,2528.html">Pierwsza mapa</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-30 18:38</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/realny-swiat,2385.html">Realny Świat</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/realny-swiat,2385-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-26 16:46</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/pasowanie-na-rycerza-3-mapa,2363.html">Pasowanie na rycerza (3 mapa)</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/pasowanie-na-rycerza-3-mapa,2363-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-25 10:19</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/pustynne-szczury-moja-2-mapa,2348.html">Pustynne Szczury (moja 2 mapa)</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/pustynne-szczury-moja-2-mapa,2348-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-24 15:25</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/moja-pierwsza-mapa,2346.html">Moja pierwsza mapa</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-04 06:44</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/kraina-kadyjska-ocencie,2284.html">Kraina Kadyjska! Oceńcie!</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-01 08:39</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/trzy-mapki,2278.html">Trzy Mapki!</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-12-29 22:03</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapa-dla-edycji,2271.html">MAPA DLA EDYCJI ;]</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-12-23 16:47</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/drzewa-my-2nd-map,2254.html">Drzewa - My 2nd Map</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-12-22 10:33</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/globalne-zagrozenie,2247.html">Globalne zagrozenie</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-12-07 19:48</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapa-do-gry-online-points-for-fun,2219.html">Mapa do gry online: Points for fun!</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapa-do-gry-online-points-for-fun,2219-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-07-02 16:26</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/oblezenie-by-daniel_sk16,1776.html">Oblężenie by daniel_sk16</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-06-20 17:33</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/latka-sniezna,1676.html">Łatka Śnieżna</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/latka-sniezna,1676-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-06-04 21:39</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/tzar-spolszczenie-do-pobrania,1638.html">Tzar spolszczenie do pobrania.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-03-08 20:23</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapka-ksiazenice,1449.html">Mapka "Książenice"</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-03-07 11:15</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/grimgold,1445.html">GrimGold</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-03-06 17:12</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/arabowie-walcza,1444.html">Arabowie Walczą</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-01-12 12:03</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/skarb,1377.html">Skarb!!!</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-01-05 05:29</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/atakowanie-na-gadanie,1360.html">Atakowanie na Gadanie</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-01-04 14:52</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/ludzie-pustyni,1358.html">Ludzie Pustyni</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-12-31 08:35</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapka-anglia-vs-niemcy-ogolnie-moje-mapki,1345.html">Mapka(Anglia vs. Niemcy)(ogólnie moje mapki)</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapka-anglia-vs-niemcy-ogolnie-moje-mapki,1345-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-10-18 10:58</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapka-od-niechcenia,1252.html">Mapka od niechcenia</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapka-od-niechcenia,1252-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-09-13 13:07</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/pogranicza-polski,1185.html">Pogranicza Polski</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-08-09 08:53</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy-qartera,1143.html">Mapy Qartera</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy-qartera,1143-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-05-27 03:52</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy-radanata,1008.html">Mapy Radanata</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mapy-radanata,1008-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-05-18 13:02</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/loko-vs-mikiki,993.html">Loko vs Mikiki</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-05-15 14:22</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/deus-vs-useus,986.html">Deus vs Useus</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/deus-vs-useus,986-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-05-05 11:28</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/tzar-do-pobrania-tutaj-znajdziesz-gre-i-patche-do-niej,953.html">Tzar Do Pobrania (Tutaj znajdziesz  grę i patche do niej)</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/tzar-do-pobrania-tutaj-znajdziesz-gre-i-patche-do-niej,953-15.html">2</a>
+</li>
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/tzar-do-pobrania-tutaj-znajdziesz-gre-i-patche-do-niej,953-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-05-04 07:44</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/bitwa-o-afryke,950.html">Bitwa o Afryke</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/bitwa-o-afryke,950-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-05-02 05:07</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/dluuuga-bitwa,945.html">Dłuuuga bitwa</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/dluuuga-bitwa,945-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-04-12 18:28</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/mam-mapke,887.html">Mam mapke</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/mam-mapke,887-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2007-04-10 07:19</span></td>
+<td>
+<a href="/mapy-i-inne-do-sciagniecia,15/remix-diablo,873.html">Remix Diablo</a>
+<ul class="table-pagination">
+<li>
+<a href="/mapy-i-inne-do-sciagniecia,15/remix-diablo,873-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</body>
+</html>

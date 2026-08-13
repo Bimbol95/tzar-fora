@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Mapa strony</title>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8"/>
+<style>
+      
+      .f__map {
+        display: block;
+        width: 100%;
+        max-width: 1010px;
+        padding: 10px;
+        margin: 10px auto;
+        background-color: #fff;
+      }
+      .f__map__breadcrumbs {
+        display: block;
+        margin: 10px 0;
+      }
+      .f__map__breadcrumbs ul.breadcrumbs__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__breadcrumbs li {
+        display: inline-block;
+      }
+      .f__map__breadcrumbs li a {
+        font-size: 12px;
+        text-decoration: none;
+        color: #000;
+      }
+      .f__map__breadcrumbs li.active a {
+        font-weight: bold;
+      }
+
+      .f__map__header {
+        display: block;
+      }
+      .f__map__header .f__map__title {
+        display: block;
+        font-size: 28px;
+        margin: 5px 0;
+      }
+      .f__map__header .f__map__title a {
+	  	text-decoration: none
+      }
+      .f__map__header .f__map__subtitle {      
+        display: block;
+        font-size: 16px;
+        margin: 5px 0;        
+      }
+      .f__map__pagination {
+        display: block;
+        margin: 10px 0;        
+      }
+      .f__map__pagination ul.pagination__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__pagination li {
+        display: inline-block;
+        margin: 5px 3px;
+
+      }
+      .f__map__pagination li .pagination__info {
+        display: block;
+        font-weight: bold;
+        font-size: 13px;
+
+      }
+      .f__map__pagination li a {
+        display: block;
+        padding: 5px;
+        text-decoration: none;
+        color: #000;
+        font-size: 13px;
+      }
+      .f__map__pagination li.active a {
+        background-color: #000;
+        color: #fff;
+        padding: 3px 8px;
+      }
+
+      .f__map__table {
+        display: block;
+      }
+      .f__map__table table {
+        width: 100%;
+      }
+      .f__map__table thead {
+        background-color: #000;
+      }
+      .f__map__table tr th {
+        color: #fff;
+        font-weight: 400;
+        text-align: left;
+        padding: 5px 10px;
+      }
+      .f__map__table tr td {
+        text-align: left;
+        padding: 10px 10px;
+        border-bottom: 1px solid whitesmoke;
+      }
+      .f__map__table tr th:first-child, .f__map__table tr td:first-child {
+        width: 180px;
+      }
+      .f__map__table tr td span {
+        display: block;
+      }
+      .f__map__table tr td a {
+        text-decoration: none;
+        font-size: 16px;
+      }
+      .f__map__table .table-pagination {
+        display: block;
+        padding: 0;
+        margin: 0;
+        margin-top: 5px;
+        max-width: 600px;
+      }
+      .f__map__table .table-pagination li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__table .table-pagination li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+
+      .f__map__categories__list {
+        display: block;
+        margin: 20px 20px;
+      }
+      .f__map__categories__list .categories__group {
+        display: block;
+        border-bottom: 1px solid whitesmoke;   
+        margin: 10px 0;   
+        padding: 10px 0;
+      }
+      .f__map__categories__list .categories__group .categories__title {
+        display: block;
+        margin-bottom: 10px;
+      }
+      .f__map__categories__list .categories__group .categories__title a {
+        text-decoration: none;
+        font-size: 24px;
+        color: #000;
+
+      }
+      .f__map__categories__list .categories__group .categories__list {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      .f__map__categories__list .categories__group .categories__list li {
+        display: inline-block;
+        padding: 2px;
+      }
+      .f__map__categories__list .categories__group .categories__list li a {
+        display: block;
+        text-decoration: none;
+        background-color: #fff;
+        border: 1px solid whitesmoke;
+        padding: 2px 5px;
+        color: #525252;
+        font-size: 12px;
+      }
+    </style>
+</head>
+<body>
+<div class="f__map">
+<div class="f__map__breadcrumbs">
+<ul class="breadcrumbs__list">
+<li>
+<a href="index.html">Strona główna forum</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,c,20.html">Wielu Graczy</a>
+</li>
+<li>
+<span class="nav_sep"> » </span>
+</li>
+<li>
+<a href="/mapa-strony,f,81.html">Dla Początkujących</a>
+</li>
+</ul>
+</div>
+<div class="f__map__header">
+<span class="f__map__title">
+<a href="\dla-poczatkujacych,81\index.html">Dla Początkujących</a>
+</span>
+</div>
+<div class="f__map__pagination">
+<ul class="pagination__list">
+<li>
+<span class="pagination__info">Strona 1 z 2</span>
+</li>
+<li class="active">
+<a href="/mapa-strony,f,81.html">1</a>
+</li>
+<li class="">
+<a href="/mapa-strony,f,81,2.html">2</a>
+</li>
+</ul>
+</div>
+<div class="f__map__table">
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Temat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span>2018-12-30 20:35</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/pobieranie-sieci-hamachi,5739.html">Pobieranie sieci Hamachi.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2017-04-13 18:13</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/tunngle-zamiennik-hamachi,5677.html">Tunngle - zamiennik Hamachi</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2016-05-31 17:13</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/pomocy,5621.html">pomocy</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-07-01 08:28</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/2vs2,5142.html">2vs2</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2013-03-13 13:44</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/jak-wybudowac-most,5101.html">jak wybudować most</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-12-15 22:49</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/rs,5062.html">RS</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-12-08 22:34</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/taktyki-by-drain-poradnik-do-gry-online,5031.html">Taktyki by Drain - Poradnik do gry Online</a>
+<ul class="table-pagination">
+<li>
+<a href="/dla-poczatkujacych,81/taktyki-by-drain-poradnik-do-gry-online,5031-15.html">2</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/taktyki-by-drain-poradnik-do-gry-online,5031-30.html">3</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/taktyki-by-drain-poradnik-do-gry-online,5031-45.html">4</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/taktyki-by-drain-poradnik-do-gry-online,5031-60.html">5</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-10-10 15:07</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/kto-zagra-z-mna-w-tzar-przez-hamachi,4940.html">kto zagra z mną w tzar przez hamachi</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-08-18 08:33</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/propozycje-mieszanek-armi-na-poczatek,4815.html">Propozycje mieszanek armi na początek</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-03-27 17:24</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/siemasz-kto-zagra-ze-mna-w-tzar,4746.html">siemasz kto zagra ze mną w tzar?</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-03-20 17:10</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/tzar-chat,4734.html">Tzar Chat</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2012-02-21 09:59</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/tzar-es-czyli-problemy-i-informacje-o-stronie,4703.html">Tzar.es - czyli problemy i informacje o stronie.</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-02-26 16:17</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/szukam-kogos-do-gry,4247.html">Szukam kogoś do gry</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-02-03 21:59</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/lagi,4179.html">Lagi</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2011-01-16 10:18</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/blad-menu,4158.html">Błąd menu</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-09-06 14:52</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/tzarcalc-v0-8,3781.html">TzarCalc v0.8</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-08-24 07:05</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/tzarowe-ventrillo,3747.html">Tzarowe Ventrillo</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2010-05-20 14:38</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/kontrowersje-zwiazane-z-sieciami-hamachi,3529.html">Kontrowersje związane z sieciami Hamachi.</a>
+<ul class="table-pagination">
+<li>
+<a href="/dla-poczatkujacych,81/kontrowersje-zwiazane-z-sieciami-hamachi,3529-15.html">2</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/kontrowersje-zwiazane-z-sieciami-hamachi,3529-30.html">3</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/kontrowersje-zwiazane-z-sieciami-hamachi,3529-45.html">4</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/kontrowersje-zwiazane-z-sieciami-hamachi,3529-60.html">5</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/kontrowersje-zwiazane-z-sieciami-hamachi,3529-75.html">6</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/kontrowersje-zwiazane-z-sieciami-hamachi,3529-90.html">7</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/kontrowersje-zwiazane-z-sieciami-hamachi,3529-105.html">8</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-12-22 13:26</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/siec-057-742-834-najpopularnijsza-siec-hamachi,3175.html">sieć 057-742-834 - najpopularnijsza sieć hamachi</a>
+<ul class="table-pagination">
+<li>
+<a href="/dla-poczatkujacych,81/siec-057-742-834-najpopularnijsza-siec-hamachi,3175-15.html">2</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/siec-057-742-834-najpopularnijsza-siec-hamachi,3175-30.html">3</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/siec-057-742-834-najpopularnijsza-siec-hamachi,3175-45.html">4</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/siec-057-742-834-najpopularnijsza-siec-hamachi,3175-60.html">5</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-11-26 20:45</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/pelna-wersja-tzara-patch-1-13b,3145.html">Pełna wersja Tzara- patch 1.13b</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-08-13 16:21</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/ciagly-przeswitujacy-las,3005.html">Ciągły, prześwitujący las...</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-05-16 17:50</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/nie-dajesz-sobie-rady-w-grze-mp-zajrzyj-tutaj-pomozemy-ci,2754.html">Nie dajesz sobie rady w grze MP? Zajrzyj tutaj. pomożemy Ci</a>
+<ul class="table-pagination">
+<li>
+<a href="/dla-poczatkujacych,81/nie-dajesz-sobie-rady-w-grze-mp-zajrzyj-tutaj-pomozemy-ci,2754-15.html">2</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/nie-dajesz-sobie-rady-w-grze-mp-zajrzyj-tutaj-pomozemy-ci,2754-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-03-09 12:07</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/problemy-przy-polaczeniach-router-hamachi-gameranger,2507.html">Problemy przy połączeniach. router. Hamachi / GameRanger</a>
+<ul class="table-pagination">
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-02-03 15:27</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/podstawowe-taktyki-do-gry-online,2403.html">PODSTAWOWE TAKTYKI DO GRY ONLINE</a>
+<ul class="table-pagination">
+<li>
+<a href="/dla-poczatkujacych,81/podstawowe-taktyki-do-gry-online,2403-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-26 01:32</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/lista-sieci-hamachi-tzar-networks,2357.html">Lista sieci Hamachi ( Tzar networks)</a>
+<ul class="table-pagination">
+<li>
+<a href="/dla-poczatkujacych,81/lista-sieci-hamachi-tzar-networks,2357-15.html">2</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/lista-sieci-hamachi-tzar-networks,2357-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2009-01-26 01:21</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/szukam-przeciwnika,2353.html">Szukam Przeciwnika</a>
+<ul class="table-pagination">
+<li>
+<a href="/dla-poczatkujacych,81/szukam-przeciwnika,2353-15.html">2</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/szukam-przeciwnika,2353-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-08-14 07:19</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/team-speak-nowa-technologia-nowa-jakosc-gry,1882.html">Team speak- nowa technologia, nowa jakośc gry</a>
+<ul class="table-pagination">
+<li>
+<a href="/dla-poczatkujacych,81/team-speak-nowa-technologia-nowa-jakosc-gry,1882-15.html">2</a>
+</li>
+<li>
+<a href="/dla-poczatkujacych,81/team-speak-nowa-technologia-nowa-jakosc-gry,1882-30.html">3</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2008-04-18 09:00</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/poradnik-irc,1498.html">Poradnik IRC</a>
+<ul class="table-pagination">
+<li>
+<a href="/dla-poczatkujacych,81/poradnik-irc,1498-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span>2006-08-02 15:50</span></td>
+<td>
+<a href="/dla-poczatkujacych,81/jak-zaczac-uwagi-z-ktorymi-warto-sie-zapoznac,513.html">Jak Zacząć ? -uwagi z którymi warto się zapoznać</a>
+<ul class="table-pagination">
+<li>
+<a href="/dla-poczatkujacych,81/jak-zaczac-uwagi-z-ktorymi-warto-sie-zapoznac,513-15.html">2</a>
+</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</body>
+</html>
