@@ -9,7 +9,6 @@
 <meta content="tzar, ciezar korony, forum, gry strategiczne, rts" name="keywords"/>
 <meta content="INDEX,FOLLOW" name="robots"/>
 <meta content="2 days" name="revisit-after"/>
-
 <link href="\static\styles\fora.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\trizer-bnr.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\assets-trizer\css\style.css" rel="stylesheet"/>
@@ -24,7 +23,7 @@
 <td>
 <table border="0" cellpadding="0" cellspacing="0" class="topbkg" width="100%">
 <tr>
-<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="110" src="default" title='Forum Karczma "U Cesarza" Strona Główna' width="600"/></a></td>
+<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="97" src="/static/images/images/2025/01/21/logo_forum_o_tzarze_karczma_u_cesarsz.jpg" title='Forum Karczma "U Cesarza" Strona Główna' width="250"/></a></td>
 <td align="center" width="100%"> </td>
 </tr>
 </table>
@@ -42,10 +41,7 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
 <tr>
 <td>
-<div align="center">
-<!-- op02-Fora.pl_970x250_bill -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/5805225629" style="display:inline-block;width:970px;height:300px"></ins>
-</div>
+
 <table border="0" cellpadding="2" cellspacing="0" width="100%">
 <tr>
 <td class="maintitle" valign="top"> <a href="/rada-do-spraw-mappingu,162/poradnik-do-edytora-by-santor-podstawy,4404.html">Poradnik do edytora by Santor - podstawy</a></td>
@@ -93,95 +89,130 @@ Pon 15:10, 09 Maj 2011</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Podstawy tworzenia regul i konwersacji w edytorze gry Tzar oraz kilka gotowych rozwiazan.
+                Podstawy tworzenia regul i konwersacji w edytorze gry Tzar oraz kilka gotowych rozwiazan.
+
 <br/>
 <br/>
-Bedzie krotko zwiezle i na temat bez zbednego ględzenia
+Bedzie krotko zwiezle i na temat bez zbednego ględzenia
+
 <br/>
 <br/>
-I.    Reguly, akcje, zmienne, wydarzenia. 
+I.    Reguly, akcje, zmienne, wydarzenia. 
+
 <br/>
-1. Regula: jest to  sklecenie do kupy akcji (np. Rozkaz dla obiektu) i warunku ktory ma byc spelniony aby wyzej wymieniona akcja zostala wykonana.
+1. Regula: jest to  sklecenie do kupy akcji (np. Rozkaz dla obiektu) i warunku ktory ma byc spelniony aby wyzej wymieniona akcja zostala wykonana.
+
 <br/>
 <br/>
-2. Akcja: zawsze musi byc dodana do reguly, jest to czynnosc jaka ma byc automatynie wykonana gdy zostanie spelniony warunek okreslony w regule (w okienku warunek do reguly). Moze byc przypisana do kilku regul jednoczesnie.
+2. Akcja: zawsze musi byc dodana do reguly, jest to czynnosc jaka ma byc automatynie wykonana gdy zostanie spelniony warunek okreslony w regule (w okienku warunek do reguly). Moze byc przypisana do kilku regul jednoczesnie.
+
 <br/>
 <br/>
-3. Wydarzenie: jest dodawane jako warunek do reguly bądź  jako warunek do konwersacji. Jedno wydarzenie moze byc przypisane do kilku regul i/lub konwersacji. Domyslnie kazde wydarzenie ma wartosc 0 (czyli nie jest spelnione). Gdy wydarzenie zostanie spelnione (np wiesniak wejdzie w wyznaczony obszar przy wydarzeniu obkiekt w obszarze) przyjmuje 
+3. Wydarzenie: jest dodawane jako warunek do reguly bądź  jako warunek do konwersacji. Jedno wydarzenie moze byc przypisane do kilku regul i/lub konwersacji. Domyslnie kazde wydarzenie ma wartosc 0 (czyli nie jest spelnione). Gdy wydarzenie zostanie spelnione (np wiesniak wejdzie w wyznaczony obszar przy wydarzeniu obkiekt w obszarze) przyjmuje 
+
 <br/>
-wartosc 1. Dodajemy jako warunek w nastepujacy sposob:
+wartosc 1. Dodajemy jako warunek w nastepujacy sposob:
+
 <br/>
 wpisujemy sama nazwe wydarzenia <img alt="Wink" border="0" src="\static\images\images\smiles\icon_wink.gif"/>
 <br/>
 <br/>
-4. Zmienna: moze byc podstawowa stworzona przez producenta (np $attack, $gold) lub stworzona przez gracza o dowolnej nazwie. Zmienna moze byc lokalna, ktorej nazwa jest poprzedzona znakiem '$' (dziala tylko na jednej
+4. Zmienna: moze byc podstawowa stworzona przez producenta (np $attack, $gold) lub stworzona przez gracza o dowolnej nazwie. Zmienna moze byc lokalna, ktorej nazwa jest poprzedzona znakiem '$' (dziala tylko na jednej
+
 <br/>
- mapie) lub globalna poprzedzona znakiem '#' (dziala na wszystkich mapach, przydatne w kampaniach) .
+ mapie) lub globalna poprzedzona znakiem '#' (dziala na wszystkich mapach, przydatne w kampaniach) .
+
 <br/>
-Domyslnie kazda zmienna stworzona przez gracza ma wartosc 0, chyba ze gracz nadal jej inna wartosc)
-<br/>
-<br/>
-<br/>
-II. Operatory logiczne jako podstawa do tworzenia regul.
-<br/>
-<br/>
-Operatory logiczne to nic innego jak znaki matematyczne sluzace nam do porownywania wartosci zmiennych
+Domyslnie kazda zmienna stworzona przez gracza ma wartosc 0, chyba ze gracz nadal jej inna wartosc)
+
 <br/>
 <br/>
-1.  '='  - sluzy nam do nadawania wartosci zmiennym np. $blabla = 1 .   
 <br/>
-w przykladzie nadalismy zmiennej $blabla wartosc 1. Tego znaku/operatora uzywamy w akcjach i jako wyniki w konwersacjach.
-<br/>
- 2. '==' -  podwojny znak rownosci sluzy nam do sprawdzania wartosci zmiennej bądz wyrazenia np $blabla == 1 . W tym przykladzie warunek bedzie prawdziwy jezeli zmienna $blabla będzie miala wartosc rowną 1. Znaku tego uzywamy w wydarzeniach, warunkach do regul i konwersacji.
+II. Operatory logiczne jako podstawa do tworzenia regul.
+
 <br/>
 <br/>
-3. '&gt;=', '&lt;='  operatory większy lub rowny i mniejszy lub rowny. 
-<br/>
-Przyklady:
-<br/>
-$blabla &lt;4&gt;= 2   wyrazenie bedzie prawdziwe (czyli warunek zostanie spelniony) jezeli zmienna $blabla będzie miala wartosc  rowna 2 lub lub większą
+Operatory logiczne to nic innego jak znaki matematyczne sluzace nam do porownywania wartosci zmiennych
+
 <br/>
 <br/>
-4. '&amp;&amp;' - operator 'i' sluzy do łączenia dwoch wyrazen. Uzywamy go przy warunkach to tworzenia zaleznosci miedzy wydarzeniami i/lub zmiennymi np.
+1.  '='  - sluzy nam do nadawania wartosci zmiennym np. $blabla = 1 .   
+
 <br/>
-$blabla == 1 &amp;&amp; ksiega - wyrazenie będzie prawdziwe i rozpocznie sie wykonywanie akcji do reguly, badz konwersacja (w zaleznosci gdzie uzylismy wyrazenia) jezeli zmienna $blabla przyjmie wartosc 1 i wydarzenie 'ksiega' będzie prawdziwe.
+w przykladzie nadalismy zmiennej $blabla wartosc 1. Tego znaku/operatora uzywamy w akcjach i jako wyniki w konwersacjach.
+
 <br/>
-<br/>
-5. '||' - operator logiczny 'lub' . Uzywamy go przy warunkach to tworzenia zaleznosci miedzy wydarzeniami i/lub zmiennymi np.
-<br/>
-$blabla == 1 || ksiega - wyrazenie będzie prawdziwe i rozpocznie sie wykonywanie akcji do reguly, badz konwersacja (w zaleznosci gdzie uzylismy wyrazenia) jezeli zmienna $blabla przyjmie wartosc 1 lub wydarzenie 'ksiega' będzie prawdziwe.
-<br/>
-<br/>
-6. '!=' - operator logiczny 'nie' uzywany w wyrazeniach.  Sluzy do zaprzeczania np.
-<br/>
-'#blabla != 1' warunek bedzie prawdziwy jezeli zmienna #blabla nie bedzie rowna 1.
+ 2. '==' -  podwojny znak rownosci sluzy nam do sprawdzania wartosci zmiennej bądz wyrazenia np $blabla == 1 . W tym przykladzie warunek bedzie prawdziwy jezeli zmienna $blabla będzie miala wartosc rowną 1. Znaku tego uzywamy w wydarzeniach, warunkach do regul i konwersacji.
+
 <br/>
 <br/>
-III. Co nieco o konwersacjach.
+3. '&gt;=', '&lt;='  operatory większy lub rowny i mniejszy lub rowny. 
+
+<br/>
+Przyklady:
+
+<br/>
+$blabla &lt;4&gt;= 2   wyrazenie bedzie prawdziwe (czyli warunek zostanie spelniony) jezeli zmienna $blabla będzie miala wartosc  rowna 2 lub lub większą
+
 <br/>
 <br/>
-1. Co to jest konwersacja?
+4. '&amp;&amp;' - operator 'i' sluzy do łączenia dwoch wyrazen. Uzywamy go przy warunkach to tworzenia zaleznosci miedzy wydarzeniami i/lub zmiennymi np.
+
 <br/>
-Jest to inaczej dialog. Mozna za pomocą niej dialog miedzy postaciami, dawac wskazowki, tworzyc sklepy itp. 
-<br/>
-<br/>
-2. Frazy
-<br/>
-Konwersacja sklada sie z fraz. Sa to pojedyncze sentencje, pojedyncza wypowiedz. Kazda konwersacja musi miec fraze rozpoczynajaca ktora zaznaczamy ''chaczykiem''. Zeby w konwersacji pokazywaly sie wszystkie frazy w wybranej kolejnosci trzeba przy kazdej frazie w zakladce 'kontynuacje'  zaznaczyc fraze ktora ma byc nastepna. W frazie ktora ma pojawic sie jako ostatnia nie dajemy zadnej kontynuacji.
+$blabla == 1 &amp;&amp; ksiega - wyrazenie będzie prawdziwe i rozpocznie sie wykonywanie akcji do reguly, badz konwersacja (w zaleznosci gdzie uzylismy wyrazenia) jezeli zmienna $blabla przyjmie wartosc 1 i wydarzenie 'ksiega' będzie prawdziwe.
+
 <br/>
 <br/>
-3. Opcje dodatkowe w konserwacjach
+5. '||' - operator logiczny 'lub' . Uzywamy go przy warunkach to tworzenia zaleznosci miedzy wydarzeniami i/lub zmiennymi np.
+
 <br/>
-W kazdej frazie mozemy zaznaczyc 'zrodlo' czyli obiekt od ktorego bedzie tzw chmurka w ktorej bedzie zawarta tresc, czyli w skrocie obiekt ktory bedzie wypowiadal daną fraze. Dodatkowo mozemy takze ustawic obrazek np. twarz postaci ktora wypowiada kwestie.
+$blabla == 1 || ksiega - wyrazenie będzie prawdziwe i rozpocznie sie wykonywanie akcji do reguly, badz konwersacja (w zaleznosci gdzie uzylismy wyrazenia) jezeli zmienna $blabla przyjmie wartosc 1 lub wydarzenie 'ksiega' będzie prawdziwe.
+
 <br/>
 <br/>
-4. Wyniki i warunki
+6. '!=' - operator logiczny 'nie' uzywany w wyrazeniach.  Sluzy do zaprzeczania np.
+
 <br/>
-Ponadto w kazdej frazie jest okienko wynik oraz warunek. 
+'#blabla != 1' warunek bedzie prawdziwy jezeli zmienna #blabla nie bedzie rowna 1.
+
 <br/>
-W okienko warunek wpisujemy nazwe wydarzenia ktore ma wywolac zaczecie sie konwersacji (jezeli wpiszemy w frazie rozpoczynajacej) lub pojawienie sie alternatywnej opcji wypowiedzi ( jezeli zaznaczymy w frazie ktora nie jest jedyną kontynuacja poprzedniej )
 <br/>
-Gdy chcemy aby po wybraniu danej frazy bądź po zakonczeniu konwersacji cos sie wydarzylo (np pojawil jakis przedmiot)  okienu wynik mozemy wpisac  stworzona przez siebie zmienna i nadac jej jakas wartosc np. '$przedmiot = 1'
+III. Co nieco o konwersacjach.
+
+<br/>
+<br/>
+1. Co to jest konwersacja?
+
+<br/>
+Jest to inaczej dialog. Mozna za pomocą niej dialog miedzy postaciami, dawac wskazowki, tworzyc sklepy itp. 
+
+<br/>
+<br/>
+2. Frazy
+
+<br/>
+Konwersacja sklada sie z fraz. Sa to pojedyncze sentencje, pojedyncza wypowiedz. Kazda konwersacja musi miec fraze rozpoczynajaca ktora zaznaczamy ''chaczykiem''. Zeby w konwersacji pokazywaly sie wszystkie frazy w wybranej kolejnosci trzeba przy kazdej frazie w zakladce 'kontynuacje'  zaznaczyc fraze ktora ma byc nastepna. W frazie ktora ma pojawic sie jako ostatnia nie dajemy zadnej kontynuacji.
+
+<br/>
+<br/>
+3. Opcje dodatkowe w konserwacjach
+
+<br/>
+W kazdej frazie mozemy zaznaczyc 'zrodlo' czyli obiekt od ktorego bedzie tzw chmurka w ktorej bedzie zawarta tresc, czyli w skrocie obiekt ktory bedzie wypowiadal daną fraze. Dodatkowo mozemy takze ustawic obrazek np. twarz postaci ktora wypowiada kwestie.
+
+<br/>
+<br/>
+4. Wyniki i warunki
+
+<br/>
+Ponadto w kazdej frazie jest okienko wynik oraz warunek. 
+
+<br/>
+W okienko warunek wpisujemy nazwe wydarzenia ktore ma wywolac zaczecie sie konwersacji (jezeli wpiszemy w frazie rozpoczynajacej) lub pojawienie sie alternatywnej opcji wypowiedzi ( jezeli zaznaczymy w frazie ktora nie jest jedyną kontynuacja poprzedniej )
+
+<br/>
+Gdy chcemy aby po wybraniu danej frazy bądź po zakonczeniu konwersacji cos sie wydarzylo (np pojawil jakis przedmiot)  okienu wynik mozemy wpisac  stworzona przez siebie zmienna i nadac jej jakas wartosc np. '$przedmiot = 1'
+
 <br/>
 zmienną tą mozemy wtedy wykorzystac jako warunek do wybranej reguly, ktora sprawi ze np. po zakonczeniu konwersacji pojawi sie przedmiot.
             </td>
@@ -231,7 +262,8 @@ Pon 21:21, 09 Maj 2011</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Santorr napisał:</strong></span></td> </tr> <tr> <td class="quote">Istanieja zmienne tylko do odczytu poprzedzone znakiem '@'. Wartosci tych zmiennych nie mozna zmieniac. Mozna jedynie je odczytywac i uzywac jako warunek do wybranej reguly np. 
+<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Santorr napisał:</strong></span></td> </tr> <tr> <td class="quote">Istanieja zmienne tylko do odczytu poprzedzone znakiem '@'. Wartosci tych zmiennych nie mozna zmieniac. Mozna jedynie je odczytywac i uzywac jako warunek do wybranej reguly np. 
+
 <br/>
 @gold(1) == 300</td> </tr> </table>
 <br/>
@@ -276,18 +308,7 @@ Czw 11:53, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S1 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/7281933509" style="display:inline-block;width:336px;height:280px"></ins>
-
-<!-- op02-Fora.pl_S2 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/8758641389" style="display:inline-block;width:336px;height:280px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -332,134 +353,193 @@ Pon 21:32, 09 Maj 2011</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Dzieki za sprostowanie;) zaraz zmienie
+                Dzieki za sprostowanie;) zaraz zmienie
+
 <br/>
 <br/>
-IV. Gotowe reguly, ciekawe rozwiazania - wersja podstawowa
+IV. Gotowe reguly, ciekawe rozwiazania - wersja podstawowa
+
 <br/>
 <br/>
-1. Rozpoczecie konwersacji gdy postac znajdzie się kolo innej postaci. 
+1. Rozpoczecie konwersacji gdy postac znajdzie się kolo innej postaci. 
+
 <br/>
-Na poczatku tworzymy wydarzenie 'obiekt w obszarze' o nazwie np. 'rozmowa'
+Na poczatku tworzymy wydarzenie 'obiekt w obszarze' o nazwie np. 'rozmowa'
+
 <br/>
-w pierwszej zakladce klikami opcje 'jednostka' zaznaczamy naszego bohatera i klikamy zaznacz obiekt. W zakladce obszar klikamy 'jednostka' i zaznaczamy jednostke kolo ktorej ma zaczac sie konwersacja. W polu 'odleglosc' wpisujemy odleglosc na jaka trzeba sie zblizyc bym zaczac rozmowe. Polecam wartosc 3-5.
+w pierwszej zakladce klikami opcje 'jednostka' zaznaczamy naszego bohatera i klikamy zaznacz obiekt. W zakladce obszar klikamy 'jednostka' i zaznaczamy jednostke kolo ktorej ma zaczac sie konwersacja. W polu 'odleglosc' wpisujemy odleglosc na jaka trzeba sie zblizyc bym zaczac rozmowe. Polecam wartosc 3-5.
+
 <br/>
-Nastepnie tworzymy regule o nazwie np. 'Konwersacja' i jako warunek wpisujemy nazwe wydarzenia czyli w tym przypadku 'rozmowa'
+Nastepnie tworzymy regule o nazwie np. 'Konwersacja' i jako warunek wpisujemy nazwe wydarzenia czyli w tym przypadku 'rozmowa'
+
 <br/>
 <br/>
-Tworzymy akcje typu  'konwersacja' nazywając ją np. 'Rozmowa1'. Mamy teraz mozliwosc wybrania konwersacji stworzonej przez nas , wiec wybieramy porządaną i nastepnie dodajemy akcje do wczesniej stworzonej reguly 'konwersacja'.
+Tworzymy akcje typu  'konwersacja' nazywając ją np. 'Rozmowa1'. Mamy teraz mozliwosc wybrania konwersacji stworzonej przez nas , wiec wybieramy porządaną i nastepnie dodajemy akcje do wczesniej stworzonej reguly 'konwersacja'.
+
 <br/>
 <br/>
-2. Postac sama sie leczy.
+2. Postac sama sie leczy.
+
 <br/>
-Nasza postac moze odzyskiwac np  X hp co  Y sekund.
+Nasza postac moze odzyskiwac np  X hp co  Y sekund.
+
 <br/>
-W kazdej opisanym nizej warunku bądz akcji za X wstawiamy ile hp ma sie jednorazowo leczyc a za Y co ile sekund ma sie postac leczyc
+W kazdej opisanym nizej warunku bądz akcji za X wstawiamy ile hp ma sie jednorazowo leczyc a za Y co ile sekund ma sie postac leczyc
+
 <br/>
-Najpierw tworzymy redule o nazwie np. 'Zliczaniehp'. Jako warunek wpisujemy '1'.
+Najpierw tworzymy redule o nazwie np. 'Zliczaniehp'. Jako warunek wpisujemy '1'.
+
 <br/>
-Nastepnie tworzywy akcje 'ustaw wlasciwosci obiektu' nazywany np 'zliczHp' zaznaczamy naszego bohatera a w  zakladce wyrazenie tworzymy wlasne zmienne wpisujac
+Nastepnie tworzywy akcje 'ustaw wlasciwosci obiektu' nazywany np 'zliczHp' zaznaczamy naszego bohatera a w  zakladce wyrazenie tworzymy wlasne zmienne wpisujac
+
 <br/>
-'$hp = $health ;
+'$hp = $health ;
+
 <br/>
-$maxhp = $maxhealth'
+$maxhp = $maxhealth'
+
 <br/>
-Akcje dodajemy do reguly 'zliczaniehp'.
+Akcje dodajemy do reguly 'zliczaniehp'.
+
 <br/>
-Teraz tworzymy akcje 'zachowaj regule' nazywamy np.'save' i dodajemy do reguly 'zliczaniehp'
+Teraz tworzymy akcje 'zachowaj regule' nazywamy np.'save' i dodajemy do reguly 'zliczaniehp'
+
 <br/>
-teraz tworzymy regule o nazwie 'leczenie' jako warunek wpisujemy:
+teraz tworzymy regule o nazwie 'leczenie' jako warunek wpisujemy:
+
 <br/>
-' $hp &lt;= $maxhp - X '
+' $hp &lt;= $maxhp - X '
+
 <br/>
-Nastepnie tworzymy akcje 'ustaw wlasciwosci obiektu' zaznaczamy naszego bohatera a w zakladce wyrazenie' wpisujemy:
+Nastepnie tworzymy akcje 'ustaw wlasciwosci obiektu' zaznaczamy naszego bohatera a w zakladce wyrazenie' wpisujemy:
+
 <br/>
-'$health = $health +X' 
+'$health = $health +X' 
+
 <br/>
-Akcje dodajemy do reguly 'leczenie'
+Akcje dodajemy do reguly 'leczenie'
+
 <br/>
-tworzymy kolejną akcje 'opoznij regule, nazywamy np. 'OpYs'. W okienku opoznienie wpisujemy 'Y*1000'.
+tworzymy kolejną akcje 'opoznij regule, nazywamy np. 'OpYs'. W okienku opoznienie wpisujemy 'Y*1000'.
+
 <br/>
-Akcje dodajemy do reguly leczenie.
+Akcje dodajemy do reguly leczenie.
+
 <br/>
-Na koncu dodajemy uzytą w poprzedniej regule akcje 'save' (zachowaj regule).
+Na koncu dodajemy uzytą w poprzedniej regule akcje 'save' (zachowaj regule).
+
 <br/>
-Teraz jezeli nasz postac nie bedzie mial maksymalnej ilosci hp bedzie sie leczylo o X hp co Y sekund.
+Teraz jezeli nasz postac nie bedzie mial maksymalnej ilosci hp bedzie sie leczylo o X hp co Y sekund.
+
 <br/>
 <br/>
-3. Wybieranie nagrody w za misje.
+3. Wybieranie nagrody w za misje.
+
 <br/>
-Robimy konwersacje (to jest przykladowa).
+Robimy konwersacje (to jest przykladowa).
+
 <br/>
-Fraza 1 -NPC: witam bohaterze, slyszalem ze udalo ci sie przepędzic przeklęte istoty  znaszej kopalni. (jako kontynuacja fraza 2)
+Fraza 1 -NPC: witam bohaterze, slyszalem ze udalo ci sie przepędzic przeklęte istoty  znaszej kopalni. (jako kontynuacja fraza 2)
+
 <br/>
-fraza 2 - bohater:to nie bylo latwe, ale sie udalo. (jako kontunuacja fraza 3)
+fraza 2 - bohater:to nie bylo latwe, ale sie udalo. (jako kontunuacja fraza 3)
+
 <br/>
-fraza 3 - NPC: za swe mężne czyny mozesz wybrac sobie nagrode
+fraza 3 - NPC: za swe mężne czyny mozesz wybrac sobie nagrode
+
 <br/>
- (Teraz jako kontynuacje dodajemy fraze 4 oraz 5)
+ (Teraz jako kontynuacje dodajemy fraze 4 oraz 5)
+
 <br/>
-fraza 4 - bohater: przydal by mi sie nowy miecz. (jako kontynuacja fraza 6)
+fraza 4 - bohater: przydal by mi sie nowy miecz. (jako kontynuacja fraza 6)
+
 <br/>
-fraza 5 - bohater: przydala by się nowa tarcza.. (jako kontynuacja fraza 7)
+fraza 5 - bohater: przydala by się nowa tarcza.. (jako kontynuacja fraza 7)
+
 <br/>
-fraza 6 - NPC: oto twoj miecz. Jest on wykonany z czarnej stali! (bez kontynuacji, jako wynik wpisujemy
+fraza 6 - NPC: oto twoj miecz. Jest on wykonany z czarnej stali! (bez kontynuacji, jako wynik wpisujemy
+
 <br/>
-'$miecz = 1')
+'$miecz = 1')
+
 <br/>
-fraza 7 - NPC: Prosze, oto twa nowa tarcza wykonana przez krasnoludy z lusek smoka ( bez kontynuacji, jako wynik wpisujemy '$tarcza = 1')
+fraza 7 - NPC: Prosze, oto twa nowa tarcza wykonana przez krasnoludy z lusek smoka ( bez kontynuacji, jako wynik wpisujemy '$tarcza = 1')
+
 <br/>
 <br/>
-Teraz tworzymy kolo NPC ktora ma dac nagrode miecz i tarcze. Klikamy na nie i zaznaczamy z prawe strony 'ukryty'.
+Teraz tworzymy kolo NPC ktora ma dac nagrode miecz i tarcze. Klikamy na nie i zaznaczamy z prawe strony 'ukryty'.
+
 <br/>
 <br/>
-Teraz tworzymy regule o nazwie np. 'nagroda1' jako warunek wpisujemy '$miecz == 1'.
+Teraz tworzymy regule o nazwie np. 'nagroda1' jako warunek wpisujemy '$miecz == 1'.
+
 <br/>
-Robimy akcje 'ujawnij obiekt' nazywamy np. 'miecz', zaznaczamy nasz miecz i klikamy 'zaznacz obiekt'. Gotową akcje dodajemy do  reguly 'nagroda1'
+Robimy akcje 'ujawnij obiekt' nazywamy np. 'miecz', zaznaczamy nasz miecz i klikamy 'zaznacz obiekt'. Gotową akcje dodajemy do  reguly 'nagroda1'
+
 <br/>
 <br/>
-Tworzymy drugą regule o nazwie np. 'nagroda2'. Jako warunek wpisujemy '$tarcza == 1'
+Tworzymy drugą regule o nazwie np. 'nagroda2'. Jako warunek wpisujemy '$tarcza == 1'
+
 <br/>
-Teraz robimy akcje 'ujawnij obiekt' o nazwie np. 'tarcza'. Zaznaczamy tarcze i dodajemy do listy analogicznie jak miecz. Akcje dodajemy do reguly 'nagroda2'.
+Teraz robimy akcje 'ujawnij obiekt' o nazwie np. 'tarcza'. Zaznaczamy tarcze i dodajemy do listy analogicznie jak miecz. Akcje dodajemy do reguly 'nagroda2'.
+
 <br/>
 <br/>
-4. Postac w kampani zachowujaca nabyte atrybuty z poprzedniej mapy.
+4. Postac w kampani zachowujaca nabyte atrybuty z poprzedniej mapy.
+
 <br/>
 <br/>
-Tworzymy  akcje 'ustaw wlasciwosci obiektu' o nazwie np. 'cechypostaci'. Jako obiekt zaznaczamy nasza postac. W okienku wyrazenie wpisujemy:
+Tworzymy  akcje 'ustaw wlasciwosci obiektu' o nazwie np. 'cechypostaci'. Jako obiekt zaznaczamy nasza postac. W okienku wyrazenie wpisujemy:
+
 <br/>
-'#atak = $attack
+'#atak = $attack
+
 <br/>
-#obrona  = $defence
+#obrona  = $defence
+
 <br/>
-#hp = $health
+#hp = $health
+
 <br/>
-#maxhp = $maxhealth
+#maxhp = $maxhealth
+
 <br/>
-#mp = $mana
+#mp = $mana
+
 <br/>
-#maxmp = $maxmanna
+#maxmp = $maxmanna
+
 <br/>
-#lvl = $level'
+#lvl = $level'
+
 <br/>
-Akcje  umieszczamy w tej samej regule ktora powoduje zwycięstwo, bądz wlącza następną mape na pierwszym miejscu na liscie akcji. Robimy tak na kazdej mapie.
+Akcje  umieszczamy w tej samej regule ktora powoduje zwycięstwo, bądz wlącza następną mape na pierwszym miejscu na liscie akcji. Robimy tak na kazdej mapie.
+
 <br/>
 <br/>
-Robimy regule o nazwie np. 'staty' jako warunek wpisujemy '1' i tworzymy akcje wyrazenie do obiektu o nazwie np. 'cechy postaci2'. Jako obiekt zaznaczamy nasza postac. W okienku wyrazenie wpisujemy:'
+Robimy regule o nazwie np. 'staty' jako warunek wpisujemy '1' i tworzymy akcje wyrazenie do obiektu o nazwie np. 'cechy postaci2'. Jako obiekt zaznaczamy nasza postac. W okienku wyrazenie wpisujemy:'
+
 <br/>
-$level = #lvl
+$level = #lvl
+
 <br/>
-$attack = #atak 
+$attack = #atak 
+
 <br/>
-$defence = #obrona
+$defence = #obrona
+
 <br/>
-$health = #hp
+$health = #hp
+
 <br/>
-$maxhealth = #maxhp
+$maxhealth = #maxhp
+
 <br/>
-$mana = #mp
+$mana = #mp
+
 <br/>
-$maxmanna = #maxmp
+$maxmanna = #maxmp
+
 <br/>
 Tą regule robimy  na kazdej mapie oprocz pierwszej.
             </td>
@@ -545,15 +625,7 @@ Czw 11:53, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S3 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/1235349269" style="display:inline-block;width:750px;height:200px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -645,7 +717,8 @@ Wto 13:31, 10 Maj 2011</td>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Santorr napisał:</strong></span></td> </tr> <tr> <td class="quote">
 <br/>
 <br/>
-2. Frazy
+2. Frazy
+
 <br/>
 Kazda konwersacja musi miec fraze rozpoczynajaca ktora zaznaczamy ''chaczykiem''. </td> </tr> </table>
 <br/>
@@ -696,9 +769,11 @@ Czw 9:14, 30 Cze 2011</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                "Każda konwersacja musi mieć frazę rozpoczynającą "," którą zaznaczamy "chaczykiem".
+                "Każda konwersacja musi mieć frazę rozpoczynającą "," którą zaznaczamy "chaczykiem".
+
 <br/>
-O co ci chodzi ? Nie napisał przecinka, czy napisał "haczyk" przez "ch" ???
+O co ci chodzi ? Nie napisał przecinka, czy napisał "haczyk" przez "ch" ???
+
 <br/>
 Każdy idiota się domyśli o co chodzi... jeżeli ty masz z tym problemy...
             </td>
@@ -785,15 +860,7 @@ Czw 11:53, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S4 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/2712057149" style="display:inline-block;width:970px;height:250px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -837,13 +904,17 @@ Czw 10:44, 30 Cze 2011</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                O Boże, ludzie !!! Maciek napisał "inną chorobą" zamiast "inną chorobę".
+                O Boże, ludzie !!! Maciek napisał "inną chorobą" zamiast "inną chorobę".
+
 <br/>
-LUDZIE!!! KATASTROFA!!! BIERZCIE KOBIETY I DZIECI, I UCIEKAJCIE!!!
+LUDZIE!!! KATASTROFA!!! BIERZCIE KOBIETY I DZIECI, I UCIEKAJCIE!!!
+
 <br/>
-Toż to takie straszne, że ktoś się walną na dwustronnym tekście.
+Toż to takie straszne, że ktoś się walną na dwustronnym tekście.
+
 <br/>
-Trzeba ten temat mielić, mielić i mielić bo to niedopuszczalne aby ktoś zrobił taki karygodny czyn. Trzeba powiadomić władzę o tym incydencie. Sam Barrack Obama zjawi się w Polsce żeby przetoczyć sprawę "haczyków".
+Trzeba ten temat mielić, mielić i mielić bo to niedopuszczalne aby ktoś zrobił taki karygodny czyn. Trzeba powiadomić władzę o tym incydencie. Sam Barrack Obama zjawi się w Polsce żeby przetoczyć sprawę "haczyków".
+
 <br/>
 Na zakończenie- chyba ty jesteś chory.
             </td>
@@ -896,10 +967,12 @@ Czw 14:02, 30 Cze 2011</td>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
-<br/>_________________<br/>Aktualne linki Wings of Darkness:
+<br/>_________________<br/>Aktualne linki Wings of Darkness:
+
 <br/>
 <br/>
-WoD 8.0 Remastered 
+WoD 8.0 Remastered 
+
 <br/>
 [link widoczny dla zalogowanych]
                 <span class="postdetails"><br/><br/>Post został pochwalony 0 razy</span>
@@ -983,15 +1056,7 @@ Czw 11:53, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S5 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/4188765029" style="display:inline-block;width:750px;height:300px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -1109,9 +1174,6 @@ Wszystkie czasy w strefie CET (Europa)<br/>
 <div align="right" class="gensmall"><a href="http://www.fora.pl/?file=byelaw" target="_blank">Regulamin</a></div><div class="f__footer__shortcuts"><span class="shortcuts-title">Na skróty:</span><a class="shortcuts-link" href="/mapa-strony,c,21.html">GRAMY!!!</a><a class="shortcuts-link" href="/mapa-strony,c,6.html">Ogólne</a><a class="shortcuts-link" href="/mapa-strony,c,18.html">Jeden Gracz</a><a class="shortcuts-link" href="/mapa-strony,c,20.html">Wielu Graczy</a><a class="shortcuts-link" href="/mapa-strony,c,12.html">Off Topic</a><a class="shortcuts-link" href="/mapa-strony,c,16.html">Shout Box</a><a class="shortcuts-link" href="/mapa-strony,f,30.html">Archiwum</a><a class="shortcuts-link" href="/mapa-strony,f,25.html">Rozmowy na luzie</a><a class="shortcuts-link" href="/mapa-strony,f,124.html">Patch 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,33.html">Klany</a><a class="shortcuts-link" href="/mapa-strony,f,35.html">Kącik Fantasy</a><a class="shortcuts-link" href="/mapa-strony,f,29.html">Kampanie Użytkowników</a><a class="shortcuts-link" href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a><a class="shortcuts-link" href="/mapa-strony,f,74.html">Klany Nieaktywne</a><a class="shortcuts-link" href="/mapa-strony,f,102.html">Powtórki 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,163.html">Sesja 2</a><a class="shortcuts-link" href="/mapa-strony,f,173.html">Gra</a><a class="shortcuts-link" href="/mapa-strony,f,13.html">Informacje</a><a class="shortcuts-link" href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a><a class="shortcuts-link" href="/mapa-strony,f,156.html">Nacje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,185.html">Zakończone Turnieje 1.13b.</a><a class="shortcuts-link" href="/mapa-strony,f,2.html">Tzar: Ciężar Korony</a><a class="shortcuts-link" href="/mapa-strony,f,154.html">Turnieje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,71.html">Kampanie Nie Skończone</a><a class="shortcuts-link" href="/mapa-strony,f,77.html">Skargi, zażalenia i dyskusje odnośnie ostrzeżeń</a><a class="shortcuts-link" href="/mapa-strony,f,182.html">Vitnika</a><a class="shortcuts-link" href="/mapa-strony,f,97.html">1.13</a><a class="shortcuts-link" href="/mapa-strony,f,16.html">Dyskusje</a><a class="shortcuts-link" href="/mapa-strony,f,81.html">Dla Początkujących</a><a class="shortcuts-link" href="/mapa-strony,f,122.html">Patch 1.10 (1.11)</a></div>
 </td></tr></table></td></tr></table>
 <!-- google_ad_section_end -->
-
 <!-- Google tag (gtag.js) -->
-
-
 </body>
 </html>

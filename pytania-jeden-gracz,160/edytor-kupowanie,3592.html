@@ -9,7 +9,6 @@
 <meta content="tzar, ciezar korony, forum, gry strategiczne, rts" name="keywords"/>
 <meta content="INDEX,FOLLOW" name="robots"/>
 <meta content="2 days" name="revisit-after"/>
-
 <link href="\static\styles\fora.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\trizer-bnr.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\assets-trizer\css\style.css" rel="stylesheet"/>
@@ -24,7 +23,7 @@
 <td>
 <table border="0" cellpadding="0" cellspacing="0" class="topbkg" width="100%">
 <tr>
-<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="110" src="default" title='Forum Karczma "U Cesarza" Strona Główna' width="600"/></a></td>
+<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="97" src="/static/images/images/2025/01/21/logo_forum_o_tzarze_karczma_u_cesarsz.jpg" title='Forum Karczma "U Cesarza" Strona Główna' width="250"/></a></td>
 <td align="center" width="100%"> </td>
 </tr>
 </table>
@@ -42,10 +41,7 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
 <tr>
 <td>
-<div align="center">
-<!-- op02-Fora.pl_970x250_bill -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/5805225629" style="display:inline-block;width:970px;height:300px"></ins>
-</div>
+
 <table border="0" cellpadding="2" cellspacing="0" width="100%">
 <tr>
 <td class="maintitle" valign="top"> <a href="/pytania-jeden-gracz,160/edytor-kupowanie,3592.html">Edytor Kupowanie</a></td>
@@ -95,17 +91,23 @@ Czw 21:23, 17 Cze 2010</td>
 <hr/>
                 Otóż chciałbym w swojej nowej kampanii <a class="postlink" href="/kampanie-uzytkownikow,29/kampania-tzar-armos-invansd,3590.html" target="_blank">Kampania</a>
 <br/>
-Stworzyć coś takiego :
+Stworzyć coś takiego :
+
 <br/>
--Gdy podchodzisz do targu pojawia się konwersacja 
+-Gdy podchodzisz do targu pojawia się konwersacja 
+
 <br/>
-z Kupcem.(Czyli Targiem)
+z Kupcem.(Czyli Targiem)
+
 <br/>
--Wybierasz sobie przedmiot który chcesz kupić.
+-Wybierasz sobie przedmiot który chcesz kupić.
+
 <br/>
--Co wpisać w polu wynik frazy  a warunku do reguły zmienne? operatory?wyrażenia?
+-Co wpisać w polu wynik frazy  a warunku do reguły zmienne? operatory?wyrażenia?
+
 <br/>
-Nie wiem potrzebuje wyjaśnienia.
+Nie wiem potrzebuje wyjaśnienia.
+
 <br/>
 Zapraszam do tematu. <img alt="Wink" border="0" src="\static\images\images\smiles\icon_wink.gif"/>
 </td>
@@ -155,65 +157,91 @@ Pią 15:40, 18 Cze 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                No to tak:
+                No to tak:
+
 <br/>
-1. wyrażenie obiekt w obszarze (czy jakos tak) zaznaczasz jaki obszar i jaka jednostka. np "Gostekkolotargu"   Spełnienie warunku rozpoczyna konwersacje. Można za pomocą reguły lub warunku do konwersacji ale w tym wypadku lepiej regułą (a dlaczego to później się dowiesz;p)wpisjując Gostekkolotargu==1 jako warunek) DO tej ruguły robisz 2 akcje:
+1. wyrażenie obiekt w obszarze (czy jakos tak) zaznaczasz jaki obszar i jaka jednostka. np "Gostekkolotargu"   Spełnienie warunku rozpoczyna konwersacje. Można za pomocą reguły lub warunku do konwersacji ale w tym wypadku lepiej regułą (a dlaczego to później się dowiesz;p)wpisjując Gostekkolotargu==1 jako warunek) DO tej ruguły robisz 2 akcje:
+
 <br/>
--Konwersacja czyli rozpoczęcie rozmowy
+-Konwersacja czyli rozpoczęcie rozmowy
+
 <br/>
--Zachowaj regułę czyli że za kazdym razem jak podejdziesz w to miejsce rozpoczyna sie konwersacja.
+-Zachowaj regułę czyli że za kazdym razem jak podejdziesz w to miejsce rozpoczyna sie konwersacja.
+
 <br/>
-2 Wybieranie przedmiotu:
+2 Wybieranie przedmiotu:
+
 <br/>
-W konwersacji po jakieś wstępnej frazie (np Witaj czego potrzebujesz wedrowcze) robisz do niej kilka kontynuacji np 4 róznych kontynuacji do tej frazy. Wtedy będzie mozna wybrać jedną z nich podczas rozmowy. Każda z 3 kontynuacji powinna miec inny wynik np 
+W konwersacji po jakieś wstępnej frazie (np Witaj czego potrzebujesz wedrowcze) robisz do niej kilka kontynuacji np 4 róznych kontynuacji do tej frazy. Wtedy będzie mozna wybrać jedną z nich podczas rozmowy. Każda z 3 kontynuacji powinna miec inny wynik np 
+
 <br/>
-1)treść: Potrzebuję miecza wynik:$kupmiecz=1 warunek- $gold(1)&gt;=100 //jezeli kieruje sie graczem pierwszym w 2) i3) te same warunki (cena przedmiotu 100 golda)
+1)treść: Potrzebuję miecza wynik:$kupmiecz=1 warunek- $gold(1)&gt;=100 //jezeli kieruje sie graczem pierwszym w 2) i3) te same warunki (cena przedmiotu 100 golda)
+
 <br/>
-2)treść: Potrzebuję tarczy  wynik $kuptarcze=1
+2)treść: Potrzebuję tarczy  wynik $kuptarcze=1
+
 <br/>
-3)treść Przyda mi się łuk wynik:$kupluk=1
+3)treść Przyda mi się łuk wynik:$kupluk=1
+
 <br/>
-4)treśc: nie stac mnie na nic;( ///////////// i koniec rozmowy
-<br/>
-<br/>
-3. Teraz następne 3 reguły
-<br/>
- a)kupienie miecza warunek: $kupmiecz==1
-<br/>
- b)kupienie tarczy warunek: $kuptarcze==1
-<br/>
- c)kupienie łuku warunek: $kupluk==1
-<br/>
-<br/>
-Teraz stwórz tarzcze łuk i miecz koło handlarza i w opcjach zrób żeby byłe ukryte (to chyba umiesz;p)
+4)treśc: nie stac mnie na nic;( ///////////// i koniec rozmowy
+
 <br/>
 <br/>
-teraz akcje (Uwaga dodane muszą dodane do reguły w tej samej kolejnosci od góry do dołu)
+3. Teraz następne 3 reguły
+
 <br/>
-  ad a) obiekt istnieje- zaznaczasz mieczyk i dodajesz na liste
+ a)kupienie miecza warunek: $kupmiecz==1
+
 <br/>
-          wyrazenie- $gold=$gold-100    {jeżeli miecz kosztuje 100 złota}
+ b)kupienie tarczy warunek: $kuptarcze==1
+
 <br/>
-          wyrażenie-$kupmiecz=0
+ c)kupienie łuku warunek: $kupluk==1
+
+<br/>
+<br/>
+Teraz stwórz tarzcze łuk i miecz koło handlarza i w opcjach zrób żeby byłe ukryte (to chyba umiesz;p)
+
+<br/>
+<br/>
+teraz akcje (Uwaga dodane muszą dodane do reguły w tej samej kolejnosci od góry do dołu)
+
+<br/>
+  ad a) obiekt istnieje- zaznaczasz mieczyk i dodajesz na liste
+
+<br/>
+          wyrazenie- $gold=$gold-100    {jeżeli miecz kosztuje 100 złota}
+
+<br/>
+          wyrażenie-$kupmiecz=0
+
 <br/>
            Zachowaj regułę- zachowuje regułę<img alt="Wink" border="0" src="\static\images\images\smiles\icon_wink.gif"/>
 <br/>
 <br/>
-  ad b) obiekt istnieje- zaznaczasz tarcze i na liste dodajesz
+  ad b) obiekt istnieje- zaznaczasz tarcze i na liste dodajesz
+
 <br/>
-           wyrazenie- $gold=$gold-100    {jeżeli tarcza kosztuje 100 złota}
+           wyrazenie- $gold=$gold-100    {jeżeli tarcza kosztuje 100 złota}
+
 <br/>
-           wyrażenie- $kuptarcze=0
+           wyrażenie- $kuptarcze=0
+
 <br/>
            Zachowaj regułę- zachowuje regułę<img alt="Wink" border="0" src="\static\images\images\smiles\icon_wink.gif"/>
 <br/>
-   ad c) 
+   ad c) 
+
 <br/>
-         Obiekt istnieje- zaznaczasz luk i dodajesz na listę
+         Obiekt istnieje- zaznaczasz luk i dodajesz na listę
+
 <br/>
-         wyrazenie $gold=$gold-100    {jeżeli luk kosztuje 100 złota}
+         wyrazenie $gold=$gold-100    {jeżeli luk kosztuje 100 złota}
+
 <br/>
-         wyrażenie $kupluk=0
+         wyrażenie $kupluk=0
+
 <br/>
           Zachowaj regułę- zachowuje regułę<img alt="Wink" border="0" src="\static\images\images\smiles\icon_wink.gif"/>
 <br/>
@@ -223,16 +251,19 @@ teraz akcje (Uwaga dodane muszą dodane do reguły w tej samej kolejnosci od gó
 <br/>
 <br/>
 <br/>
-Zaraz sprawdze w edytorze czy bd to chodziło i napisze;p no i ewentualnie poprawie:)
+Zaraz sprawdze w edytorze czy bd to chodziło i napisze;p no i ewentualnie poprawie:)
+
 <br/>
 <br/>
 <span style="color:red">Teraz sam z siebie sie smieje, wszystko jest źle xD XD Ale nie będę usuwał niech się inni pośmieją;p zaraz uploaduje Mapke zgotowym handlem i sobie przeaanalizuj;p</span>
 <br/>
-A mapke sam zrobiłem razem z all regułami więc sie nie myślcie że nie umiem reguł robić xD Poprostu daaaaaawno nie robiłem map;p
+A mapke sam zrobiłem razem z all regułami więc sie nie myślcie że nie umiem reguł robić xD Poprostu daaaaaawno nie robiłem map;p
+
 <br/>
 <br/>
 <br/>
-[link widoczny dla zalogowanych]  -&gt; folder Tzar -&gt; kupowanie w edytorze 
+[link widoczny dla zalogowanych]  -&gt; folder Tzar -&gt; kupowanie w edytorze 
+
 <br/>
 <br/>
 PS nie ma za co xD
@@ -308,9 +339,6 @@ Wszystkie czasy w strefie CET (Europa)<br/>
 <div align="right" class="gensmall"><a href="http://www.fora.pl/?file=byelaw" target="_blank">Regulamin</a></div><div class="f__footer__shortcuts"><span class="shortcuts-title">Na skróty:</span><a class="shortcuts-link" href="/mapa-strony,c,21.html">GRAMY!!!</a><a class="shortcuts-link" href="/mapa-strony,c,6.html">Ogólne</a><a class="shortcuts-link" href="/mapa-strony,c,18.html">Jeden Gracz</a><a class="shortcuts-link" href="/mapa-strony,c,20.html">Wielu Graczy</a><a class="shortcuts-link" href="/mapa-strony,c,12.html">Off Topic</a><a class="shortcuts-link" href="/mapa-strony,c,16.html">Shout Box</a><a class="shortcuts-link" href="/mapa-strony,f,30.html">Archiwum</a><a class="shortcuts-link" href="/mapa-strony,f,25.html">Rozmowy na luzie</a><a class="shortcuts-link" href="/mapa-strony,f,124.html">Patch 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,33.html">Klany</a><a class="shortcuts-link" href="/mapa-strony,f,35.html">Kącik Fantasy</a><a class="shortcuts-link" href="/mapa-strony,f,29.html">Kampanie Użytkowników</a><a class="shortcuts-link" href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a><a class="shortcuts-link" href="/mapa-strony,f,74.html">Klany Nieaktywne</a><a class="shortcuts-link" href="/mapa-strony,f,102.html">Powtórki 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,163.html">Sesja 2</a><a class="shortcuts-link" href="/mapa-strony,f,173.html">Gra</a><a class="shortcuts-link" href="/mapa-strony,f,13.html">Informacje</a><a class="shortcuts-link" href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a><a class="shortcuts-link" href="/mapa-strony,f,156.html">Nacje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,185.html">Zakończone Turnieje 1.13b.</a><a class="shortcuts-link" href="/mapa-strony,f,2.html">Tzar: Ciężar Korony</a><a class="shortcuts-link" href="/mapa-strony,f,154.html">Turnieje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,71.html">Kampanie Nie Skończone</a><a class="shortcuts-link" href="/mapa-strony,f,77.html">Skargi, zażalenia i dyskusje odnośnie ostrzeżeń</a><a class="shortcuts-link" href="/mapa-strony,f,182.html">Vitnika</a><a class="shortcuts-link" href="/mapa-strony,f,97.html">1.13</a><a class="shortcuts-link" href="/mapa-strony,f,16.html">Dyskusje</a><a class="shortcuts-link" href="/mapa-strony,f,81.html">Dla Początkujących</a><a class="shortcuts-link" href="/mapa-strony,f,122.html">Patch 1.10 (1.11)</a></div>
 </td></tr></table></td></tr></table>
 <!-- google_ad_section_end -->
-
 <!-- Google tag (gtag.js) -->
-
-
 </body>
 </html>

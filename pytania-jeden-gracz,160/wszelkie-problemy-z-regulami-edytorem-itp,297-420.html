@@ -9,7 +9,6 @@
 <meta content="tzar, ciezar korony, forum, gry strategiczne, rts" name="keywords"/>
 <meta content="INDEX,FOLLOW" name="robots"/>
 <meta content="2 days" name="revisit-after"/>
-
 <link href="\static\styles\fora.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\trizer-bnr.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\assets-trizer\css\style.css" rel="stylesheet"/>
@@ -24,7 +23,7 @@
 <td>
 <table border="0" cellpadding="0" cellspacing="0" class="topbkg" width="100%">
 <tr>
-<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="110" src="default" title='Forum Karczma "U Cesarza" Strona Główna' width="600"/></a></td>
+<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="97" src="/static/images/images/2025/01/21/logo_forum_o_tzarze_karczma_u_cesarsz.jpg" title='Forum Karczma "U Cesarza" Strona Główna' width="250"/></a></td>
 <td align="center" width="100%"> </td>
 </tr>
 </table>
@@ -42,10 +41,7 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
 <tr>
 <td>
-<div align="center">
-<!-- op02-Fora.pl_970x250_bill -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/5805225629" style="display:inline-block;width:970px;height:300px"></ins>
-</div>
+
 <table border="0" cellpadding="2" cellspacing="0" width="100%">
 <tr>
 <td class="maintitle" valign="top"> <a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-420.html">Wszelkie problemy z regułami, edytorem itp.</a></td>
@@ -93,22 +89,27 @@ Pią 17:44, 07 Maj 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Zdecydowanie ma znaczenie. Jak pisałem powyżej pojedynczy = przypisuje wartość, a podwójny porównuje. A więc warunek w stylu:
+                Zdecydowanie ma znaczenie. Jak pisałem powyżej pojedynczy = przypisuje wartość, a podwójny porównuje. A więc warunek w stylu:
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">Wydarzenie &amp;&amp; $zmienna=0</td> </tr> </table>
 <br/>
-nie zadziała poprawnie. Ponieważ = ma najniższy priorytet (swoją drogą nie spodziewałem się, że taką kolejność priorytetów Tzar ma określoną, niezbyt to intuicyjne) to wykonany zostanie na końcu, czyli powyższy fragment równoważny jest takiemu:
+nie zadziała poprawnie. Ponieważ = ma najniższy priorytet (swoją drogą nie spodziewałem się, że taką kolejność priorytetów Tzar ma określoną, niezbyt to intuicyjne) to wykonany zostanie na końcu, czyli powyższy fragment równoważny jest takiemu:
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">(Wydarzenie &amp;&amp; $zmienna)=0</td> </tr> </table>
 <br/>
-A tego typu wyrażenie nie ma sensu, bo jest to próba przypisania wartości do wyrażenia, a nie do zmiennej, o czym zresztą Tzar poinformuje stosownym komunikatem.
+A tego typu wyrażenie nie ma sensu, bo jest to próba przypisania wartości do wyrażenia, a nie do zmiennej, o czym zresztą Tzar poinformuje stosownym komunikatem.
+
 <br/>
 <br/>
-Również wymuszenie innego priorytetowania nawiasami nie rozwiąże problemu i np wyrażenie
+Również wymuszenie innego priorytetowania nawiasami nie rozwiąże problemu i np wyrażenie
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">Wydarzenie &amp;&amp; ($zmienna=0)</td> </tr> </table>
 <br/>
-także nie będzie działało poprawnie, bo $zmienna zawsze będzie miała wartość 0 (w końcu owa wartość jest ustawiana właśnie w tym warunku) i cały warunek nigdy nie będzie spełniony.
+także nie będzie działało poprawnie, bo $zmienna zawsze będzie miała wartość 0 (w końcu owa wartość jest ustawiana właśnie w tym warunku) i cały warunek nigdy nie będzie spełniony.
+
 <br/>
 <br/>
 Podsumowując, konieczne jest użycie podwójnego znaku równości :&gt;
@@ -162,56 +163,72 @@ Pią 18:03, 07 Maj 2010</td>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Nigi napisał:</strong></span></td> </tr> <tr> <td class="quote">
 <br/>
 <br/>
-Ze zdziwieniem zauważyłem brak tych dwóch zmiennych w instrukcji. Dopisałem je, ale póki co nie mogę wrzucić nowej wersji na breathtaken, więc update musi poczekać.
+Ze zdziwieniem zauważyłem brak tych dwóch zmiennych w instrukcji. Dopisałem je, ale póki co nie mogę wrzucić nowej wersji na breathtaken, więc update musi poczekać.
+
 <br/>
 <br/>
-W każdym razie, jak sam zauwazyłeś, było to wyjaśniane na <a class="postlink" href="/pytania,18/wszelkie-problemy-z-regulami-edytorem-itp,297-90.html" target="_blank">stronie 7 tego tematu</a>... Co do "ruchomości" tego pola, to proponowałbym tego typu wyrażenie:
+W każdym razie, jak sam zauwazyłeś, było to wyjaśniane na <a class="postlink" href="/pytania,18/wszelkie-problemy-z-regulami-edytorem-itp,297-90.html" target="_blank">stronie 7 tego tematu</a>... Co do "ruchomości" tego pola, to proponowałbym tego typu wyrażenie:
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$health = (($x&lt;xmin&gt;$xmax) || ($y&lt;ymin&gt;$ymax))*$health</td> </tr> </table>
 <br/>
 <br/>
-Jeśli porównasz to z poprzednim z siódmej strony, to zauważysz, że jedynie dopisałem $ w odpowiednich miejscach - istotnie, jeśli zamiast stałych wartości xmin/xmax/ymin/ymax, wpiszesz nazwy zmiennych, to potem zależy tylko od ciebie jakie wartości tym zmiennym przypiszesz.
+Jeśli porównasz to z poprzednim z siódmej strony, to zauważysz, że jedynie dopisałem $ w odpowiednich miejscach - istotnie, jeśli zamiast stałych wartości xmin/xmax/ymin/ymax, wpiszesz nazwy zmiennych, to potem zależy tylko od ciebie jakie wartości tym zmiennym przypiszesz.
+
 <br/>
 <br/>
 A jeśli chodzi o to "coś" co by ustawiało wartości tych zmiennych, to tu już zależy wszystko od ciebie i tego co chcesz zrealizować.</td> </tr> </table>
 <br/>
 <br/>
 <br/>
-Dałem wyrażenie dla obiektu jednostki 
+Dałem wyrażenie dla obiektu jednostki 
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$health = (($x&lt;a&gt;$b) || ($y&lt;c&gt;$d))*$health</td> </tr> </table>
 <br/>
 <br/>
-Dałem wyrażenie dla obiektu mag
+Dałem wyrażenie dla obiektu mag
+
 <br/>
-<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$a = $x+1 &amp;&amp;
+<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$a = $x+1 &amp;&amp;
+
 <br/>
-$b = $x-1 &amp;&amp;
+$b = $x-1 &amp;&amp;
+
 <br/>
-$c = $y+1 &amp;&amp;
+$c = $y+1 &amp;&amp;
+
 <br/>
 $d = $y-1 &amp;&amp;</td> </tr> </table>
 <br/>
 <br/>
-I obiekt w obszarze ustawiłem maga i odległość 1
+I obiekt w obszarze ustawiłem maga i odległość 1
+
 <br/>
 <br/>
-Gdy coś podejdzie do maga wyjeb uje grę xd
+Gdy coś podejdzie do maga wyjeb uje grę xd
+
 <br/>
 <br/>
-1) dlaczego || (or) a nie &amp;&amp; (and)  to chyba wtedy jest cała mapa?
+1) dlaczego || (or) a nie &amp;&amp; (and)  to chyba wtedy jest cała mapa?
+
 <br/>
-2) co określa w tym wyrażeniu ile życie odbiera jednostce?
-<br/>
-<br/>
-@Edit
-<br/>
-LOL ale te forum g łupie zmienia to co napisałem
+2) co określa w tym wyrażeniu ile życie odbiera jednostce?
+
 <br/>
 <br/>
-[link widoczny dla zalogowanych]
+@Edit
+
 <br/>
-Jak pisałem post zamiast &amp;&amp; było ||
+LOL ale te forum g łupie zmienia to co napisałem
+
+<br/>
+<br/>
+[link widoczny dla zalogowanych]
+
+<br/>
+Jak pisałem post zamiast &amp;&amp; było ||
+
 <br/>
 <br/>
 zmieniło na <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$health = (($x&lt;a&gt;$b) || ($y&lt;c&gt;$d))*$health</td> </tr> </table>
@@ -253,18 +270,7 @@ Czw 15:07, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S1 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/7281933509" style="display:inline-block;width:336px;height:280px"></ins>
-
-<!-- op02-Fora.pl_S2 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/8758641389" style="display:inline-block;width:336px;height:280px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -309,55 +315,73 @@ Pią 20:00, 07 Maj 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Cyrek napisał:</strong></span></td> </tr> <tr> <td class="quote">Dałem wyrażenie dla obiektu jednostki 
+<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Cyrek napisał:</strong></span></td> </tr> <tr> <td class="quote">Dałem wyrażenie dla obiektu jednostki 
+
 <br/>
-[link widoczny dla zalogowanych]
+[link widoczny dla zalogowanych]
+
 <br/>
 <br/>
-Dałem wyrażenie dla obiektu mag
+Dałem wyrażenie dla obiektu mag
+
 <br/>
-<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$a = $x+1 &amp;&amp;
+<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$a = $x+1 &amp;&amp;
+
 <br/>
-$b = $x-1 &amp;&amp;
+$b = $x-1 &amp;&amp;
+
 <br/>
-$c = $y+1 &amp;&amp;
+$c = $y+1 &amp;&amp;
+
 <br/>
 $d = $y-1 &amp;&amp;</td> </tr> </table></td> </tr> </table>
 <br/>
 <br/>
-Poszczególne wyrażenia oddziel średnikami, a nie &amp;&amp;.
+Poszczególne wyrażenia oddziel średnikami, a nie &amp;&amp;.
+
 <br/>
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Cyrek napisał:</strong></span></td> </tr> <tr> <td class="quote">1) dlaczego || (or) a nie &amp;&amp; (and)  to chyba wtedy jest cała mapa?</td> </tr> </table>
 <br/>
 <br/>
-Zależy czy chcesz wydzielić prostokątny obszar czy wszystko poza nim. W przypadku || chodzi o sprawdzenie kiedy obiekt będzie poza tym obszarem, czyli kiedy przynajmniej jeden z warunków krańcowych obszaru będzie spełniony. W przypadku z &amp;&amp; dokładnie odwrotnie (oczywiście gdy również wartości brzegowe z którymi współrzędne są porównywane zostaną dostosowane).
+Zależy czy chcesz wydzielić prostokątny obszar czy wszystko poza nim. W przypadku || chodzi o sprawdzenie kiedy obiekt będzie poza tym obszarem, czyli kiedy przynajmniej jeden z warunków krańcowych obszaru będzie spełniony. W przypadku z &amp;&amp; dokładnie odwrotnie (oczywiście gdy również wartości brzegowe z którymi współrzędne są porównywane zostaną dostosowane).
+
 <br/>
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Cyrek napisał:</strong></span></td> </tr> <tr> <td class="quote">2) co określa w tym wyrażeniu ile życie odbiera jednostce?</td> </tr> </table>
 <br/>
 <br/>
-Logika i równoważność danych różnych typów :)
+Logika i równoważność danych różnych typów :)
+
 <br/>
 <br/>
-Zauważ, że całe wyrażenie w nawiasie, gdzie porównywane są wartości współrzędnych z brzegami obszaru, jest wyrażeniem logicznym, które może przyjmować wartość true/prawda lub false/fałsz. Te wartości są równoważne z liczbami 1 (prawda) i 0 (fałsz). I właśnie z tej równoważności korzystam układając powyższe równanie; dzięki temu można całość uprościć do dwóch przypadków:
+Zauważ, że całe wyrażenie w nawiasie, gdzie porównywane są wartości współrzędnych z brzegami obszaru, jest wyrażeniem logicznym, które może przyjmować wartość true/prawda lub false/fałsz. Te wartości są równoważne z liczbami 1 (prawda) i 0 (fałsz). I właśnie z tej równoważności korzystam układając powyższe równanie; dzięki temu można całość uprościć do dwóch przypadków:
+
 <br/>
-$health = 1*$health
+$health = 1*$health
+
 <br/>
-lub
+lub
+
 <br/>
-$health = 0*$health
+$health = 0*$health
+
 <br/>
-W zależności od wartości jaką przyjmie wyrażenie logiczne zawarte w tym równaniu. Czyli jak łatwo zauważyć życie jednostki albo pozostanie bez zmian, albo przyjmie wartość 0.
+W zależności od wartości jaką przyjmie wyrażenie logiczne zawarte w tym równaniu. Czyli jak łatwo zauważyć życie jednostki albo pozostanie bez zmian, albo przyjmie wartość 0.
+
 <br/>
 <br/>
-Jeśli chcesz konkretną wartość życia zabierać za każdym wywołaniem tego wyrażenia, to zmodyfikuj całość tak, by <span style="font-weight:bold">po uproszczeniu</span> przyjmowało dwa stany:
+Jeśli chcesz konkretną wartość życia zabierać za każdym wywołaniem tego wyrażenia, to zmodyfikuj całość tak, by <span style="font-weight:bold">po uproszczeniu</span> przyjmowało dwa stany:
+
 <br/>
-$health = $health - 1*x
+$health = $health - 1*x
+
 <br/>
-lub
+lub
+
 <br/>
-$health = $health - 0*x
+$health = $health - 0*x
+
 <br/>
 gdzie x to ilość życia jaką ma tracić.
             </td>
@@ -405,51 +429,71 @@ Pią 20:01, 07 Maj 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Mashromallow napisał:</strong></span></td> </tr> <tr> <td class="quote">Zrób coś takiego:
+<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Mashromallow napisał:</strong></span></td> </tr> <tr> <td class="quote">Zrób coś takiego:
+
 <br/>
-W regule, która sprawia, że przegrywasz wpisz dalej (po wydarzeniu, które ją aktywuje):
+W regule, która sprawia, że przegrywasz wpisz dalej (po wydarzeniu, które ją aktywuje):
+
 <br/>
-&amp;&amp; $zmienna=0
+&amp;&amp; $zmienna=0
+
 <br/>
-czyli jeśli wydarzenie było Obiekt zniszczony to musisz wpisać
+czyli jeśli wydarzenie było Obiekt zniszczony to musisz wpisać
+
 <br/>
-Obiekt zniszczony &amp;&amp; $zmienna=0
+Obiekt zniszczony &amp;&amp; $zmienna=0
+
 <br/>
-A gdy ujawniasz obiekt to w akcji daj Wyrażenie i wpisz
+A gdy ujawniasz obiekt to w akcji daj Wyrażenie i wpisz
+
 <br/>
-$zmienna=1
+$zmienna=1
+
 <br/>
-Czyli:
+Czyli:
+
 <br/>
-1 Akcja: ujawnij obiekt
+1 Akcja: ujawnij obiekt
+
 <br/>
-2 Akcja: Wyrażenie $zmienna=1
+2 Akcja: Wyrażenie $zmienna=1
+
 <br/>
 <br/>
-Jeśli jeszcze nie zajarzyłeś:
+Jeśli jeszcze nie zajarzyłeś:
+
 <br/>
-Reguła, której warunkiem jest "Obiekt zniszczony" (ten, który ma przeżyć):
+Reguła, której warunkiem jest "Obiekt zniszczony" (ten, który ma przeżyć):
+
 <br/>
-Warunek:
+Warunek:
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">ObiektZniszczony &amp;&amp; $zmienna=0</td> </tr> </table>
 <br/>
-Akcja:
+Akcja:
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">GraczWygrywa</td> </tr> </table>
 <br/>
-Zamiast ObiektZniszczony wpisz odpowiednią nazwę wydarzenia
+Zamiast ObiektZniszczony wpisz odpowiednią nazwę wydarzenia
+
 <br/>
 <br/>
-Reguła, która ujawnia jednostkę.
+Reguła, która ujawnia jednostkę.
+
 <br/>
-Warunek: tego nie wiem, ty musisz wiedzieć
+Warunek: tego nie wiem, ty musisz wiedzieć
+
 <br/>
-Akcje:
+Akcje:
+
 <br/>
-Ujawnij obiekt
+Ujawnij obiekt
+
 <br/>
-Wyrażenie, w którym wpisz:
+Wyrażenie, w którym wpisz:
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$zmienna=1</td> </tr> </table></td> </tr> </table>
 <br/>
@@ -493,15 +537,7 @@ Czw 15:07, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S3 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/1235349269" style="display:inline-block;width:750px;height:200px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -545,7 +581,8 @@ Pią 20:33, 07 Maj 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Ekhm... w sumie mogę, ale wyślij mi twoją mapę ;]. I dzięki Nigi, już rozumiem o co chodzi <img alt="Wink" border="0" src="\static\images\images\smiles\icon_wink.gif"/>.
+                Ekhm... w sumie mogę, ale wyślij mi twoją mapę ;]. I dzięki Nigi, już rozumiem o co chodzi <img alt="Wink" border="0" src="\static\images\images\smiles\icon_wink.gif"/>.
+
 <br/>
 <br/>
 PS. Ostatnio zmieniony przez Cyrek dnia Pią 18:19, 07 Maj 2010, w całości zmieniany 13 razy &lt;-- LOL xD
@@ -593,7 +630,8 @@ Pią 23:25, 07 Maj 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                [link widoczny dla zalogowanych]
+                [link widoczny dla zalogowanych]
+
 <br/>
 <br/>
 to ta mapka
@@ -641,7 +679,8 @@ Nie 10:21, 09 Maj 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Faktycznie mogłeś mieć problemy, ponieważ jedna jednostka była ukryta a druga nie <img alt="Wink" border="0" src="\static\images\images\smiles\icon_wink.gif"/> Zrobiłem dwa oddzielne wydarzenia i dwie oddzielne reguły i jest dobrze.
+                Faktycznie mogłeś mieć problemy, ponieważ jedna jednostka była ukryta a druga nie <img alt="Wink" border="0" src="\static\images\images\smiles\icon_wink.gif"/> Zrobiłem dwa oddzielne wydarzenia i dwie oddzielne reguły i jest dobrze.
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">http://www.speedyshare.com/files/22342186/Age_of_Empires_by_Mashromallow.wmp</td> </tr> </table>
 </td>
@@ -727,15 +766,7 @@ Czw 15:07, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S4 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/2712057149" style="display:inline-block;width:970px;height:250px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -778,10 +809,12 @@ Czw 15:07, 13 Sie 2026</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Witam mam nowy problem, dziękuje za wytłumaczenie poprzedniego nie domyślił bym się że równanie można w ten sposób odczytać(jako 1 i 0).
+                Witam mam nowy problem, dziękuje za wytłumaczenie poprzedniego nie domyślił bym się że równanie można w ten sposób odczytać(jako 1 i 0).
+
 <br/>
 <br/>
-Moj nowy problem jest zapewne też banalny ale nie potrafię znaleźć rozwiązania.
+Moj nowy problem jest zapewne też banalny ale nie potrafię znaleźć rozwiązania.
+
 <br/>
 <br/>
 Otóż jak włączyć skrypty si w odpowiednim momencie? @setai(x,y)? Jeżeli tak to jak wykorzystać bo coś mi nie wychodziło.
@@ -830,11 +863,14 @@ Czw 9:55, 13 Maj 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Warunek: jaki potrzebujesz
+                Warunek: jaki potrzebujesz
+
 <br/>
-Akcja: Wyrażenie:
+Akcja: Wyrażenie:
+
 <br/>
-<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">@setai(x,y)</td> </tr> </table> jak pisałeś
+<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">@setai(x,y)</td> </tr> </table> jak pisałeś
+
 <br/>
 jeśli o to chodzi ;]
             </td>
@@ -880,11 +916,14 @@ Czw 12:48, 13 Maj 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Mashromallow napisał:</strong></span></td> </tr> <tr> <td class="quote">Warunek: jaki potrzebujesz
+<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Mashromallow napisał:</strong></span></td> </tr> <tr> <td class="quote">Warunek: jaki potrzebujesz
+
 <br/>
-Akcja: Wyrażenie:
+Akcja: Wyrażenie:
+
 <br/>
-<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">@setai(x,y)</td> </tr> </table> jak pisałeś
+<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">@setai(x,y)</td> </tr> </table> jak pisałeś
+
 <br/>
 jeśli o to chodzi ;]</td> </tr> </table>
 <br/>
@@ -1030,16 +1069,21 @@ Czw 19:20, 13 Maj 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                === Reguła 1 ===
+                === Reguła 1 ===
+
 <br/>
-Warunek: 1
+Warunek: 1
+
 <br/>
-Akcja: Ustaw zegar (wartość 0, odliczanie niezaznaczone, nazwa akcji: "Zegar")
+Akcja: Ustaw zegar (wartość 0, odliczanie niezaznaczone, nazwa akcji: "Zegar")
+
 <br/>
 <br/>
-=== Reguła 2 ===
+=== Reguła 2 ===
+
 <br/>
-Warunek: Zegar&gt;=30*60*1000
+Warunek: Zegar&gt;=30*60*1000
+
 <br/>
 Akcje: wg potrzeb
             </td>
@@ -1081,15 +1125,7 @@ Czw 15:07, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S5 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/4188765029" style="display:inline-block;width:750px;height:300px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -1205,9 +1241,6 @@ Wszystkie czasy w strefie CET (Europa)<br/>
 <div align="right" class="gensmall"><a href="http://www.fora.pl/?file=byelaw" target="_blank">Regulamin</a></div><div class="f__footer__shortcuts"><span class="shortcuts-title">Na skróty:</span><a class="shortcuts-link" href="/mapa-strony,c,21.html">GRAMY!!!</a><a class="shortcuts-link" href="/mapa-strony,c,6.html">Ogólne</a><a class="shortcuts-link" href="/mapa-strony,c,18.html">Jeden Gracz</a><a class="shortcuts-link" href="/mapa-strony,c,20.html">Wielu Graczy</a><a class="shortcuts-link" href="/mapa-strony,c,12.html">Off Topic</a><a class="shortcuts-link" href="/mapa-strony,c,16.html">Shout Box</a><a class="shortcuts-link" href="/mapa-strony,f,30.html">Archiwum</a><a class="shortcuts-link" href="/mapa-strony,f,25.html">Rozmowy na luzie</a><a class="shortcuts-link" href="/mapa-strony,f,124.html">Patch 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,33.html">Klany</a><a class="shortcuts-link" href="/mapa-strony,f,35.html">Kącik Fantasy</a><a class="shortcuts-link" href="/mapa-strony,f,29.html">Kampanie Użytkowników</a><a class="shortcuts-link" href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a><a class="shortcuts-link" href="/mapa-strony,f,74.html">Klany Nieaktywne</a><a class="shortcuts-link" href="/mapa-strony,f,102.html">Powtórki 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,163.html">Sesja 2</a><a class="shortcuts-link" href="/mapa-strony,f,173.html">Gra</a><a class="shortcuts-link" href="/mapa-strony,f,13.html">Informacje</a><a class="shortcuts-link" href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a><a class="shortcuts-link" href="/mapa-strony,f,156.html">Nacje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,185.html">Zakończone Turnieje 1.13b.</a><a class="shortcuts-link" href="/mapa-strony,f,2.html">Tzar: Ciężar Korony</a><a class="shortcuts-link" href="/mapa-strony,f,154.html">Turnieje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,71.html">Kampanie Nie Skończone</a><a class="shortcuts-link" href="/mapa-strony,f,77.html">Skargi, zażalenia i dyskusje odnośnie ostrzeżeń</a><a class="shortcuts-link" href="/mapa-strony,f,182.html">Vitnika</a><a class="shortcuts-link" href="/mapa-strony,f,97.html">1.13</a><a class="shortcuts-link" href="/mapa-strony,f,16.html">Dyskusje</a><a class="shortcuts-link" href="/mapa-strony,f,81.html">Dla Początkujących</a><a class="shortcuts-link" href="/mapa-strony,f,122.html">Patch 1.10 (1.11)</a></div>
 </td></tr></table></td></tr></table>
 <!-- google_ad_section_end -->
-
 <!-- Google tag (gtag.js) -->
-
-
 </body>
 </html>

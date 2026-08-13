@@ -9,7 +9,6 @@
 <meta content="tzar, ciezar korony, forum, gry strategiczne, rts" name="keywords"/>
 <meta content="INDEX,FOLLOW" name="robots"/>
 <meta content="2 days" name="revisit-after"/>
-
 <link href="\static\styles\fora.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\trizer-bnr.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\assets-trizer\css\style.css" rel="stylesheet"/>
@@ -24,7 +23,7 @@
 <td>
 <table border="0" cellpadding="0" cellspacing="0" class="topbkg" width="100%">
 <tr>
-<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="110" src="default" title='Forum Karczma "U Cesarza" Strona Główna' width="600"/></a></td>
+<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="97" src="/static/images/images/2025/01/21/logo_forum_o_tzarze_karczma_u_cesarsz.jpg" title='Forum Karczma "U Cesarza" Strona Główna' width="250"/></a></td>
 <td align="center" width="100%"> </td>
 </tr>
 </table>
@@ -42,10 +41,7 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
 <tr>
 <td>
-<div align="center">
-<!-- op02-Fora.pl_970x250_bill -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/5805225629" style="display:inline-block;width:970px;height:300px"></ins>
-</div>
+
 <table border="0" cellpadding="2" cellspacing="0" width="100%">
 <tr>
 <td class="maintitle" valign="top"> <a href="/dla-poczatkujacych,81/desynchronizacja-jak-sprawdzic-kto-przerwal-gre,1841.html">Desynchronizacja - jak sprawdzić kto przerwał grę</a></td>
@@ -93,30 +89,39 @@ Wto 12:35, 29 Lip 2008</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Wraz z KZW prowadziliśmy badania nad desynchronizacją gry. Zdaje się, że doszliśmy wreszcie do tego, co konkretnie jest przyczyną i jak przeciwdziałać temu zjawisku.
+                Wraz z KZW prowadziliśmy badania nad desynchronizacją gry. Zdaje się, że doszliśmy wreszcie do tego, co konkretnie jest przyczyną i jak przeciwdziałać temu zjawisku.
+
 <br/>
 <br/>
-Desynchronizacja następuje, gdy jeden z graczy ma inną ilość obiektów na mapie niż pozostali. Zobrazować można to łatwo następującym przykładem: jeden z graczy ma zapisane w pliku data.wdt, że piechur tworzy się 12 sekund. Gracz drugi ma natomiast zapisane, że czas produkcji tej jednostki wynosi sekund 14. Dla gracza 1 piechur powstanie po 12 sekundach po jego zamówieniu, a dla gracza 2 piechur stworzył się dopiero w 89%. Gracz 1 ma o 1 obiekt więcej niż inni. Desynchronizacja.
+Desynchronizacja następuje, gdy jeden z graczy ma inną ilość obiektów na mapie niż pozostali. Zobrazować można to łatwo następującym przykładem: jeden z graczy ma zapisane w pliku data.wdt, że piechur tworzy się 12 sekund. Gracz drugi ma natomiast zapisane, że czas produkcji tej jednostki wynosi sekund 14. Dla gracza 1 piechur powstanie po 12 sekundach po jego zamówieniu, a dla gracza 2 piechur stworzył się dopiero w 89%. Gracz 1 ma o 1 obiekt więcej niż inni. Desynchronizacja.
+
 <br/>
 <br/>
-Sposobów na inne ilości obiektów jest rzecz jasna o wiele więcej, nie jest też do końca jasne jak to się dzieje, że u jednego gracza stało się coś innego niż u innych, bo teoretycznie każdy ma takie same data.wdt i data2.wdt
+Sposobów na inne ilości obiektów jest rzecz jasna o wiele więcej, nie jest też do końca jasne jak to się dzieje, że u jednego gracza stało się coś innego niż u innych, bo teoretycznie każdy ma takie same data.wdt i data2.wdt
+
 <br/>
 <br/>
-Ale nieważne. Przejdźmy do części ważniejszej, czyli praktycznej - jak zwalczyć desynchronizację.
+Ale nieważne. Przejdźmy do części ważniejszej, czyli praktycznej - jak zwalczyć desynchronizację.
+
 <br/>
 <br/>
-Wchodzimy do folderu Tzara. Szukamy folderu Logs i otwieramy go. Włączamy wyświetlanie daty utworzenia pliku. Szukamy pliku o tej dacie utworzenia, kiedy gra się skończyła. Może być tak, że jednej dacie przypisane jest kilka plików. Ale szukamy tego właściwego, zawierającego plik o nazwie sync.log
+Wchodzimy do folderu Tzara. Szukamy folderu Logs i otwieramy go. Włączamy wyświetlanie daty utworzenia pliku. Szukamy pliku o tej dacie utworzenia, kiedy gra się skończyła. Może być tak, że jednej dacie przypisane jest kilka plików. Ale szukamy tego właściwego, zawierającego plik o nazwie sync.log
+
 <br/>
 <br/>
-[link widoczny dla zalogowanych]
+[link widoczny dla zalogowanych]
+
 <br/>
-[link widoczny dla zalogowanych]
+[link widoczny dla zalogowanych]
+
 <br/>
 <br/>
-Otwieramy plik sync.log
+Otwieramy plik sync.log
+
 <br/>
 <br/>
-[link widoczny dla zalogowanych]
+[link widoczny dla zalogowanych]
+
 <br/>
 <br/>
 I tu mamy prawdę ostateczną. Sprawdzamy checksumy graczy. Ten, który ma inne niż pozostałe, jest przyczyną. Każemy mu przeinstalować grę i wywalamy go z serwera dopóki tego nie zrobi. Rzecz jasna jeśli desynchronizacja nastąpiła po 45 minucie gry, nie jest to dziwne i dajemy spokój. Ale wczesne desychra nie są "naturalne" i ktoś musiał je spowodować. Dla pewności każemy znaleźć sync.log z gry innym osobom.  Winowacja albo w ogóle nie będzie miał pliku, a jeśli będzie miał, to z inną ilością <span style="font-style:italic">Current Obj Handle</span> niż pozostali. Jeśli 2 graczy ma tą samą liczbę po dwukropku a ich checksumy wskazują na tą samą osobą, możemy mieć pewność, że to ona zawiniła.
@@ -212,18 +217,7 @@ Czw 12:59, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S1 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/7281933509" style="display:inline-block;width:336px;height:280px"></ins>
-
-<!-- op02-Fora.pl_S2 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/8758641389" style="display:inline-block;width:336px;height:280px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -268,19 +262,24 @@ Wto 14:45, 29 Lip 2008</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Dodam od siebie tylko(niczym Nigi, no w końcu to ja natchnąłem Lineara do zbadania desynchro - dobra nie będę się więcej chwalił <img alt="Razz" border="0" src="\static\images\images\smiles\icon_razz.gif"/>) że dzięki temu plikowi można precyzyjnie ustalić jaki właśnie obiekt był przyczyną desynchronizacji gry.
+                Dodam od siebie tylko(niczym Nigi, no w końcu to ja natchnąłem Lineara do zbadania desynchro - dobra nie będę się więcej chwalił <img alt="Razz" border="0" src="\static\images\images\smiles\icon_razz.gif"/>) że dzięki temu plikowi można precyzyjnie ustalić jaki właśnie obiekt był przyczyną desynchronizacji gry.
+
 <br/>
 <br/>
-Ten gracz z największą ilością <span style="font-style:italic">Current Obj Handle</span> na końcu w pliku sync.log ma ten właśnie obiekt, który spowodował brak synchronizacji.
+Ten gracz z największą ilością <span style="font-style:italic">Current Obj Handle</span> na końcu w pliku sync.log ma ten właśnie obiekt, który spowodował brak synchronizacji.
+
 <br/>
 <br/>
-Aha, i jest to(szacuję) przyczyna około 60% desynchronizacji(no, przynajmniej większości). Brak synchronizacji w pierwszych sekundach spowodowany jest raczej wolnym internetem któregoś z graczy i niemożliwością wysyłania przez niego płynnych pakietów(informacji) z Tzara do innych graczy, lub znaczne opóźnienie w przesyłaniu tych pakietów i strasznie wolne działanie gry, w końcu gra sie nie ustabilizuje, lub u jednego będzie jeden obiekt więcej a nie dojdzie do reszty info o tym i następuje krach gry.
+Aha, i jest to(szacuję) przyczyna około 60% desynchronizacji(no, przynajmniej większości). Brak synchronizacji w pierwszych sekundach spowodowany jest raczej wolnym internetem któregoś z graczy i niemożliwością wysyłania przez niego płynnych pakietów(informacji) z Tzara do innych graczy, lub znaczne opóźnienie w przesyłaniu tych pakietów i strasznie wolne działanie gry, w końcu gra sie nie ustabilizuje, lub u jednego będzie jeden obiekt więcej a nie dojdzie do reszty info o tym i następuje krach gry.
+
 <br/>
 <br/>
-To tyle jeśli chodzi o to, co odkryliśmy z Linearem.
+To tyle jeśli chodzi o to, co odkryliśmy z Linearem.
+
 <br/>
 <br/>
-EDIT
+EDIT
+
 <br/>
 Myślę, że temat przynajmniej należałoby przykleić, aby się znowu nie powtarzało to samo pytanie... a gwarantuję, że będzie ;/
             </td>
@@ -367,15 +366,7 @@ Czw 12:59, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S3 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/1235349269" style="display:inline-block;width:750px;height:200px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -419,7 +410,8 @@ Nie 11:21, 02 Maj 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                DAMN! W moim temacie były kwiaty tego forumka. 
+                DAMN! W moim temacie były kwiaty tego forumka. 
+
 <br/>
 Zabawiajcie się dzieciaczki, może uda mi się ziewnąć na jakiś żarcik.
             </td>
@@ -540,9 +532,6 @@ Wszystkie czasy w strefie CET (Europa)<br/>
 <div align="right" class="gensmall"><a href="http://www.fora.pl/?file=byelaw" target="_blank">Regulamin</a></div><div class="f__footer__shortcuts"><span class="shortcuts-title">Na skróty:</span><a class="shortcuts-link" href="/mapa-strony,c,21.html">GRAMY!!!</a><a class="shortcuts-link" href="/mapa-strony,c,6.html">Ogólne</a><a class="shortcuts-link" href="/mapa-strony,c,18.html">Jeden Gracz</a><a class="shortcuts-link" href="/mapa-strony,c,20.html">Wielu Graczy</a><a class="shortcuts-link" href="/mapa-strony,c,12.html">Off Topic</a><a class="shortcuts-link" href="/mapa-strony,c,16.html">Shout Box</a><a class="shortcuts-link" href="/mapa-strony,f,30.html">Archiwum</a><a class="shortcuts-link" href="/mapa-strony,f,25.html">Rozmowy na luzie</a><a class="shortcuts-link" href="/mapa-strony,f,124.html">Patch 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,33.html">Klany</a><a class="shortcuts-link" href="/mapa-strony,f,35.html">Kącik Fantasy</a><a class="shortcuts-link" href="/mapa-strony,f,29.html">Kampanie Użytkowników</a><a class="shortcuts-link" href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a><a class="shortcuts-link" href="/mapa-strony,f,74.html">Klany Nieaktywne</a><a class="shortcuts-link" href="/mapa-strony,f,102.html">Powtórki 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,163.html">Sesja 2</a><a class="shortcuts-link" href="/mapa-strony,f,173.html">Gra</a><a class="shortcuts-link" href="/mapa-strony,f,13.html">Informacje</a><a class="shortcuts-link" href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a><a class="shortcuts-link" href="/mapa-strony,f,156.html">Nacje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,185.html">Zakończone Turnieje 1.13b.</a><a class="shortcuts-link" href="/mapa-strony,f,2.html">Tzar: Ciężar Korony</a><a class="shortcuts-link" href="/mapa-strony,f,154.html">Turnieje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,71.html">Kampanie Nie Skończone</a><a class="shortcuts-link" href="/mapa-strony,f,77.html">Skargi, zażalenia i dyskusje odnośnie ostrzeżeń</a><a class="shortcuts-link" href="/mapa-strony,f,182.html">Vitnika</a><a class="shortcuts-link" href="/mapa-strony,f,97.html">1.13</a><a class="shortcuts-link" href="/mapa-strony,f,16.html">Dyskusje</a><a class="shortcuts-link" href="/mapa-strony,f,81.html">Dla Początkujących</a><a class="shortcuts-link" href="/mapa-strony,f,122.html">Patch 1.10 (1.11)</a></div>
 </td></tr></table></td></tr></table>
 <!-- google_ad_section_end -->
-
 <!-- Google tag (gtag.js) -->
-
-
 </body>
 </html>

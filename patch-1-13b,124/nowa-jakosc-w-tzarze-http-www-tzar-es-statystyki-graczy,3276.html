@@ -9,7 +9,6 @@
 <meta content="tzar, ciezar korony, forum, gry strategiczne, rts" name="keywords"/>
 <meta content="INDEX,FOLLOW" name="robots"/>
 <meta content="2 days" name="revisit-after"/>
-
 <link href="\static\styles\fora.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\trizer-bnr.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\assets-trizer\css\style.css" rel="stylesheet"/>
@@ -24,7 +23,7 @@
 <td>
 <table border="0" cellpadding="0" cellspacing="0" class="topbkg" width="100%">
 <tr>
-<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="110" src="default" title='Forum Karczma "U Cesarza" Strona Główna' width="600"/></a></td>
+<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="97" src="/static/images/images/2025/01/21/logo_forum_o_tzarze_karczma_u_cesarsz.jpg" title='Forum Karczma "U Cesarza" Strona Główna' width="250"/></a></td>
 <td align="center" width="100%"> </td>
 </tr>
 </table>
@@ -42,10 +41,7 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
 <tr>
 <td>
-<div align="center">
-<!-- op02-Fora.pl_970x250_bill -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/5805225629" style="display:inline-block;width:970px;height:300px"></ins>
-</div>
+
 <table border="0" cellpadding="2" cellspacing="0" width="100%">
 <tr>
 <td class="maintitle" valign="top"> <a href="/patch-1-13b,124/nowa-jakosc-w-tzarze-http-www-tzar-es-statystyki-graczy,3276.html">Nowa jakość w tzarze http://www.tzar.es/ - statystyki graczy</a></td>
@@ -93,15 +89,19 @@ Sob 16:21, 30 Sty 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Gadałem dziś z SirEarendil z hiszpanii o ich systemie który wypracowali w tzarze:) &gt;&gt; [link widoczny dla zalogowanych] &lt;&lt;
+                Gadałem dziś z SirEarendil z hiszpanii o ich systemie który wypracowali w tzarze:) &gt;&gt; [link widoczny dla zalogowanych] &lt;&lt;
+
 <br/>
-zrobili swietną strone, na której dzięki programowi umieszczane są automatycznie staty i replaye z gier które dany gracz rozegrał. Dodatkowo jest liga gdzie każdy gracz posiada bogate statystyki i dzięki którym można stworzyć dobry ranking graczy. Do tego dzieki stornce sporo osób może ogladać repki i dowiadywac się jakie kto stosuje taktyki.
+zrobili swietną strone, na której dzięki programowi umieszczane są automatycznie staty i replaye z gier które dany gracz rozegrał. Dodatkowo jest liga gdzie każdy gracz posiada bogate statystyki i dzięki którym można stworzyć dobry ranking graczy. Do tego dzieki stornce sporo osób może ogladać repki i dowiadywac się jakie kto stosuje taktyki.
+
 <br/>
 <br/>
-SirEarendil powiedzial że bybływ stanie przetłumaczyć to na angielski, a wtedy ktoś z polaków (my english is bad) mógłyby się zająć stworzeniem polskiej wersji tego systemu.
+SirEarendil powiedzial że bybływ stanie przetłumaczyć to na angielski, a wtedy ktoś z polaków (my english is bad) mógłyby się zająć stworzeniem polskiej wersji tego systemu.
+
 <br/>
 <br/>
-Oczywiście cały hiszpański system jest wiele łatwiejszy dzięki communicatorowi, na który również pasowałoby się przestawić.
+Oczywiście cały hiszpański system jest wiele łatwiejszy dzięki communicatorowi, na który również pasowałoby się przestawić.
+
 <br/>
 <br/>
 Póki co powiedzialem Sirowi żeby skontaktował się z gaarą, ale jeśli ktoś ma dosyc czasu i wiedzy zeby się tym zająć to byłoby bardzo miło<img alt="Smile" border="0" src="\static\images\images\smiles\icon_smile.gif"/>
@@ -155,75 +155,106 @@ Pon 14:59, 28 Lut 2011</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Jak wiadomo hiszpański system jest trochę lichy i premiuje dłuższe gry praktycznie bez względu na wynik, wiec postanowiłem stworzyć na nowo formułę do statów.
+                Jak wiadomo hiszpański system jest trochę lichy i premiuje dłuższe gry praktycznie bez względu na wynik, wiec postanowiłem stworzyć na nowo formułę do statów.
+
 <br/>
-W zasadzie mam 3 formuły, z których rzecz jasna należy wybrać jedna ewentualnie zmodyfikować.
-<br/>
-<br/>
-K'woli wstępu mała legenda:
-<br/>
-L-liczba graczy
-<br/>
-PKT- ilość punktów
-<br/>
-UK- unit killed
-<br/>
-UL - unit lost
-<br/>
-GM SM WC FG - staty ekonomiczne
-<br/>
-F - składowa militarna
-<br/>
-E - składowa ekonomiczna
-<br/>
-przedrostek 'A' oznacza dla danych statów sumę  wszystkich graczy
+W zasadzie mam 3 formuły, z których rzecz jasna należy wybrać jedna ewentualnie zmodyfikować.
+
 <br/>
 <br/>
-Wszystkie formuły maja podobną budowę, różnią się tylko występującymi w nich funkcjami. Postać ogólna:
+K'woli wstępu mała legenda:
+
 <br/>
-W=2*F+G
+L-liczba graczy
+
 <br/>
+PKT- ilość punktów
+
 <br/>
-Poszczególne składowe cząstkowe też są takie same:
+UK- unit killed
+
 <br/>
-F1=L*PKT/APKT
+UL - unit lost
+
 <br/>
-F2=L*UK/AUK
+GM SM WC FG - staty ekonomiczne
+
 <br/>
-F3=(100+UK)/(100+UL)
+F - składowa militarna
+
 <br/>
+E - składowa ekonomiczna
+
 <br/>
-EG=L*GM/AGM
-<br/>
-ES=L*SM/ASM
-<br/>
-EW-L*WC/AWC
-<br/>
-EF=L*FG/AFG
-<br/>
-<br/>
-Pierwsza foruła (prosta)
-<br/>
-W1=F1 +F2 +F3^(1,5)
-<br/>
-G1=2*EG +0,5*ES + EW EF
+przedrostek 'A' oznacza dla danych statów sumę  wszystkich graczy
+
 <br/>
 <br/>
-Druga formuła (logarytmiczna przesunięta)
+Wszystkie formuły maja podobną budowę, różnią się tylko występującymi w nich funkcjami. Postać ogólna:
+
 <br/>
-W2= LOG(1+F1) + LOG(1+F2) + LOG(1+F3^3)
-<br/>
-G2=2*LOG(1+EG) +0,5*LOG(1+ES) + LOG(1+EW) + LOG(1+EF)
-<br/>
-<br/>
-Trzecia formuła (logarytmiczna prosta)
-<br/>
-W3=LOG(F1*F2*(F3^3)) // dodawanie logarytmów można zamienić na mnożenie
-<br/>
-G3=2*LOG(EG) +0.5*LOG(ES) +LOG(EW) + LOG(EF)
+W=2*F+G
+
 <br/>
 <br/>
-Jak to wygląda w praktyce?
+Poszczególne składowe cząstkowe też są takie same:
+
+<br/>
+F1=L*PKT/APKT
+
+<br/>
+F2=L*UK/AUK
+
+<br/>
+F3=(100+UK)/(100+UL)
+
+<br/>
+<br/>
+EG=L*GM/AGM
+
+<br/>
+ES=L*SM/ASM
+
+<br/>
+EW-L*WC/AWC
+
+<br/>
+EF=L*FG/AFG
+
+<br/>
+<br/>
+Pierwsza foruła (prosta)
+
+<br/>
+W1=F1 +F2 +F3^(1,5)
+
+<br/>
+G1=2*EG +0,5*ES + EW EF
+
+<br/>
+<br/>
+Druga formuła (logarytmiczna przesunięta)
+
+<br/>
+W2= LOG(1+F1) + LOG(1+F2) + LOG(1+F3^3)
+
+<br/>
+G2=2*LOG(1+EG) +0,5*LOG(1+ES) + LOG(1+EW) + LOG(1+EF)
+
+<br/>
+<br/>
+Trzecia formuła (logarytmiczna prosta)
+
+<br/>
+W3=LOG(F1*F2*(F3^3)) // dodawanie logarytmów można zamienić na mnożenie
+
+<br/>
+G3=2*LOG(EG) +0.5*LOG(ES) +LOG(EW) + LOG(EF)
+
+<br/>
+<br/>
+Jak to wygląda w praktyce?
+
 <br/>
 <img alt="Image" border="0" src="http://img15.imageshack.us/img15/423/aghe.jpg" title="Image"/>
 <br/>
@@ -276,18 +307,7 @@ Czw 12:03, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S1 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/7281933509" style="display:inline-block;width:336px;height:280px"></ins>
-
-<!-- op02-Fora.pl_S2 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/8758641389" style="display:inline-block;width:336px;height:280px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -340,9 +360,11 @@ Wto 10:18, 01 Mar 2011</td>
 <span style="display: block; width: 340px; float: right;"></span>
 <br/>_________________<br/><span style="color:violet"><span style="font-weight:bold">zawsze chętny na ustawki tzarowe - pisać na <a class="postlink" href="https://tzar.fora.pl/privmsg.php?mode=post&amp;u=1008" target="_blank"><img alt="Image" border="0" src="\static\images\subBlack\images\lang_polish\icon_pm.gif" title="Image"/></a>
 <br/>
-TZAR NA FACEBOOKU  [link widoczny dla zalogowanych]
+TZAR NA FACEBOOKU  [link widoczny dla zalogowanych]
+
 <br/>
-League of legends - nasz kanał czatu : Tzar
+League of legends - nasz kanał czatu : Tzar
+
 <br/>
 </span></span>
 <br/>
@@ -386,9 +408,11 @@ Pią 10:34, 01 Kwi 2011</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Minal juz miesiac od opracowania przez Li nowych formul, wiec wszyscy pewnie przemysleli, ktora najbardziej im odpowiada. 
+                Minal juz miesiac od opracowania przez Li nowych formul, wiec wszyscy pewnie przemysleli, ktora najbardziej im odpowiada. 
+
 <br/>
-Proponuje zrobic glosowanie.
+Proponuje zrobic glosowanie.
+
 <br/>
 <br/>
 Jesli o mnie chodzi to glosowalbym na pierwszą formule.
@@ -430,15 +454,7 @@ Czw 12:03, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S3 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/1235349269" style="display:inline-block;width:750px;height:200px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -490,9 +506,11 @@ Pią 11:21, 01 Kwi 2011</td>
 <span style="display: block; width: 340px; float: right;"></span>
 <br/>_________________<br/><span style="color:violet"><span style="font-weight:bold">zawsze chętny na ustawki tzarowe - pisać na <a class="postlink" href="https://tzar.fora.pl/privmsg.php?mode=post&amp;u=1008" target="_blank"><img alt="Image" border="0" src="\static\images\subBlack\images\lang_polish\icon_pm.gif" title="Image"/></a>
 <br/>
-TZAR NA FACEBOOKU  [link widoczny dla zalogowanych]
+TZAR NA FACEBOOKU  [link widoczny dla zalogowanych]
+
 <br/>
-League of legends - nasz kanał czatu : Tzar
+League of legends - nasz kanał czatu : Tzar
+
 <br/>
 </span></span>
 <br/>
@@ -594,9 +612,11 @@ Pią 12:11, 01 Kwi 2011</td>
 <span style="display: block; width: 340px; float: right;"></span>
 <br/>_________________<br/><span style="color:violet"><span style="font-weight:bold">zawsze chętny na ustawki tzarowe - pisać na <a class="postlink" href="https://tzar.fora.pl/privmsg.php?mode=post&amp;u=1008" target="_blank"><img alt="Image" border="0" src="\static\images\subBlack\images\lang_polish\icon_pm.gif" title="Image"/></a>
 <br/>
-TZAR NA FACEBOOKU  [link widoczny dla zalogowanych]
+TZAR NA FACEBOOKU  [link widoczny dla zalogowanych]
+
 <br/>
-League of legends - nasz kanał czatu : Tzar
+League of legends - nasz kanał czatu : Tzar
+
 <br/>
 </span></span>
 <br/>
@@ -680,15 +700,7 @@ Czw 12:03, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S4 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/2712057149" style="display:inline-block;width:970px;height:250px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -732,20 +744,26 @@ Sob 16:59, 02 Kwi 2011</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Ja również obralbym raczej drugą formułe. Przypomina ona troche klasyfikacje szkolną słaba gra=2; przeciętna gra=3; dobra gra=4; bardzo dobra=5; zacna=6
+                Ja również obralbym raczej drugą formułe. Przypomina ona troche klasyfikacje szkolną słaba gra=2; przeciętna gra=3; dobra gra=4; bardzo dobra=5; zacna=6
+
 <br/>
 <br/>
 <br/>
-Odnośnie samej formuły, chciałbym odrazu wyeliminować kilka 'nieczystych zagrywek' które moga powstać. do punktów wyjściowych będa:
+Odnośnie samej formuły, chciałbym odrazu wyeliminować kilka 'nieczystych zagrywek' które moga powstać. do punktów wyjściowych będa:
+
 <br/>
--dodawane 4pkt za każde 5000 demege zadanego
+-dodawane 4pkt za każde 5000 demege zadanego
+
 <br/>
--odejnowane 3pkt za każdy zniszczony budynek (wypadkowo za zniszczenie budynku dostanie sie 2pkt-tak jak za jednostke)
+-odejnowane 3pkt za każdy zniszczony budynek (wypadkowo za zniszczenie budynku dostanie sie 2pkt-tak jak za jednostke)
+
 <br/>
--odejmowany jeden punkt za każdy stracony budynek (murkowanie ma swoją cene)
+-odejmowany jeden punkt za każdy stracony budynek (murkowanie ma swoją cene)
+
 <br/>
 <br/>
-Ponadto gracze których wywaliło w pierwszych minutach gry nie będa brani w ogóle pod uwage. Jak to będzie sprawdzane? Jeśli średnia suma damge inficted, damage taken i statysyk ekonomicznych będzie mniejsza niż 3000/minute to taka osoba nię będzia brana pod uwage przy liczeniu współczynnika. Po za tym na wzór hiszpańki zaliczane partidy powinny być od średniej 1200 lub 1500 na gracza.
+Ponadto gracze których wywaliło w pierwszych minutach gry nie będa brani w ogóle pod uwage. Jak to będzie sprawdzane? Jeśli średnia suma damge inficted, damage taken i statysyk ekonomicznych będzie mniejsza niż 3000/minute to taka osoba nię będzia brana pod uwage przy liczeniu współczynnika. Po za tym na wzór hiszpańki zaliczane partidy powinny być od średniej 1200 lub 1500 na gracza.
+
 <br/>
 <br/>
 <span style="color:red">Edit:</span>
@@ -797,25 +815,34 @@ Wto 17:56, 05 Kwi 2011</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Moze teraz ja jestem ślepy, ale chcialbym wiedziec jak wyglada formula na klasyfikacje gry. Chodzi mi o hiszpanskie IG [link widoczny dla zalogowanych]
+                Moze teraz ja jestem ślepy, ale chcialbym wiedziec jak wyglada formula na klasyfikacje gry. Chodzi mi o hiszpanskie IG [link widoczny dla zalogowanych]
+
 <br/>
 <br/>
-licząc ze wzoru:
+licząc ze wzoru:
+
 <br/>
 <br/>
-IG=W2+G2/2
+IG=W2+G2/2
+
 <br/>
-czyli korzystając z drugiej formuly przykladowe wyniki wygladaja tak:
+czyli korzystając z drugiej formuly przykladowe wyniki wygladaja tak:
+
 <br/>
-[link widoczny dla zalogowanych]
+[link widoczny dla zalogowanych]
+
 <br/>
-Narazie bez tych uwag
+Narazie bez tych uwag
+
 <br/>
-<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Cytat:</strong></span></td> </tr> <tr> <td class="quote">Odnośnie samej formuły, chciałbym odrazu wyeliminować kilka 'nieczystych zagrywek' które moga powstać. do punktów wyjściowych będa: 
+<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Cytat:</strong></span></td> </tr> <tr> <td class="quote">Odnośnie samej formuły, chciałbym odrazu wyeliminować kilka 'nieczystych zagrywek' które moga powstać. do punktów wyjściowych będa: 
+
 <br/>
--dodawane 3pkt za każde 5000 damege zadanego 
+-dodawane 3pkt za każde 5000 damege zadanego 
+
 <br/>
--odejnowane 3pkt za każdy zniszczony budynek (wypadkowo za zniszczenie budynku dostanie sie 2pkt-tak jak za jednostke) 
+-odejnowane 3pkt za każdy zniszczony budynek (wypadkowo za zniszczenie budynku dostanie sie 2pkt-tak jak za jednostke) 
+
 <br/>
 -odejmowany jeden punkt za każdy stracony budynek (murkowanie ma swoją cene)</td> </tr> </table>
 </td>
@@ -910,15 +937,18 @@ Wto 19:10, 05 Kwi 2011</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                IG hiszpańskie:
+                IG hiszpańskie:
+
 <br/>
 <br/>
 <br/>
 <br/>
-IndiceGlobal =(((LOG(Puntos Partida)-LOG(1000))/(LOG(6000)-LOG(1000)))*0.5)+(((LOG(Oro Conseguido)-LOG(10000))/(LOG(80000)-LOG(10000)))*0.2)+(((LOG(Piedra Conseguida)-LOG(10000))/(LOG(40000)-LOG(10000)))*0.05)+(((LOG(Madera Conseguida)-LOG(10000))/(LOG(80000)-LOG(10000)))*0.10)+(((LOG(Comida Conseguida)-LOG(40000))/(LOG(300000)-LOG(40000)))*0.15);
+IndiceGlobal =(((LOG(Puntos Partida)-LOG(1000))/(LOG(6000)-LOG(1000)))*0.5)+(((LOG(Oro Conseguido)-LOG(10000))/(LOG(80000)-LOG(10000)))*0.2)+(((LOG(Piedra Conseguida)-LOG(10000))/(LOG(40000)-LOG(10000)))*0.05)+(((LOG(Madera Conseguida)-LOG(10000))/(LOG(80000)-LOG(10000)))*0.10)+(((LOG(Comida Conseguida)-LOG(40000))/(LOG(300000)-LOG(40000)))*0.15);
+
 <br/>
 <br/>
-Jak ktoś zna matme to zrozumie, ale i tak troche tam za dużo pieprzenia im dłuzej sie grało tym lepiej. 
+Jak ktoś zna matme to zrozumie, ale i tak troche tam za dużo pieprzenia im dłuzej sie grało tym lepiej. 
+
 <br/>
 <br/>
 Póki co proponuje zaliczać gre do klasyfikowanych od średniej 1200pkt.
@@ -1006,15 +1036,7 @@ Czw 12:03, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S5 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/4188765029" style="display:inline-block;width:750px;height:300px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -1131,9 +1153,6 @@ Wszystkie czasy w strefie CET (Europa)<br/>
 <div align="right" class="gensmall"><a href="http://www.fora.pl/?file=byelaw" target="_blank">Regulamin</a></div><div class="f__footer__shortcuts"><span class="shortcuts-title">Na skróty:</span><a class="shortcuts-link" href="/mapa-strony,c,21.html">GRAMY!!!</a><a class="shortcuts-link" href="/mapa-strony,c,6.html">Ogólne</a><a class="shortcuts-link" href="/mapa-strony,c,18.html">Jeden Gracz</a><a class="shortcuts-link" href="/mapa-strony,c,20.html">Wielu Graczy</a><a class="shortcuts-link" href="/mapa-strony,c,12.html">Off Topic</a><a class="shortcuts-link" href="/mapa-strony,c,16.html">Shout Box</a><a class="shortcuts-link" href="/mapa-strony,f,30.html">Archiwum</a><a class="shortcuts-link" href="/mapa-strony,f,25.html">Rozmowy na luzie</a><a class="shortcuts-link" href="/mapa-strony,f,124.html">Patch 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,33.html">Klany</a><a class="shortcuts-link" href="/mapa-strony,f,35.html">Kącik Fantasy</a><a class="shortcuts-link" href="/mapa-strony,f,29.html">Kampanie Użytkowników</a><a class="shortcuts-link" href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a><a class="shortcuts-link" href="/mapa-strony,f,74.html">Klany Nieaktywne</a><a class="shortcuts-link" href="/mapa-strony,f,102.html">Powtórki 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,163.html">Sesja 2</a><a class="shortcuts-link" href="/mapa-strony,f,173.html">Gra</a><a class="shortcuts-link" href="/mapa-strony,f,13.html">Informacje</a><a class="shortcuts-link" href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a><a class="shortcuts-link" href="/mapa-strony,f,156.html">Nacje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,185.html">Zakończone Turnieje 1.13b.</a><a class="shortcuts-link" href="/mapa-strony,f,2.html">Tzar: Ciężar Korony</a><a class="shortcuts-link" href="/mapa-strony,f,154.html">Turnieje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,71.html">Kampanie Nie Skończone</a><a class="shortcuts-link" href="/mapa-strony,f,77.html">Skargi, zażalenia i dyskusje odnośnie ostrzeżeń</a><a class="shortcuts-link" href="/mapa-strony,f,182.html">Vitnika</a><a class="shortcuts-link" href="/mapa-strony,f,97.html">1.13</a><a class="shortcuts-link" href="/mapa-strony,f,16.html">Dyskusje</a><a class="shortcuts-link" href="/mapa-strony,f,81.html">Dla Początkujących</a><a class="shortcuts-link" href="/mapa-strony,f,122.html">Patch 1.10 (1.11)</a></div>
 </td></tr></table></td></tr></table>
 <!-- google_ad_section_end -->
-
 <!-- Google tag (gtag.js) -->
-
-
 </body>
 </html>

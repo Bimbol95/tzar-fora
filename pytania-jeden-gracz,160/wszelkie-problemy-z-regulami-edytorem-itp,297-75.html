@@ -9,7 +9,6 @@
 <meta content="tzar, ciezar korony, forum, gry strategiczne, rts" name="keywords"/>
 <meta content="INDEX,FOLLOW" name="robots"/>
 <meta content="2 days" name="revisit-after"/>
-
 <link href="\static\styles\fora.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\trizer-bnr.css" rel="stylesheet" type="text/css"/>
 <link href="\static\styles\cdn\tri\assets-trizer\css\style.css" rel="stylesheet"/>
@@ -24,7 +23,7 @@
 <td>
 <table border="0" cellpadding="0" cellspacing="0" class="topbkg" width="100%">
 <tr>
-<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="110" src="default" title='Forum Karczma "U Cesarza" Strona Główna' width="600"/></a></td>
+<td><a href="\index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="97" src="/static/images/images/2025/01/21/logo_forum_o_tzarze_karczma_u_cesarsz.jpg" title='Forum Karczma "U Cesarza" Strona Główna' width="250"/></a></td>
 <td align="center" width="100%"> </td>
 </tr>
 </table>
@@ -42,10 +41,7 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
 <tr>
 <td>
-<div align="center">
-<!-- op02-Fora.pl_970x250_bill -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/5805225629" style="display:inline-block;width:970px;height:300px"></ins>
-</div>
+
 <table border="0" cellpadding="2" cellspacing="0" width="100%">
 <tr>
 <td class="maintitle" valign="top"> <a href="/pytania-jeden-gracz,160/wszelkie-problemy-z-regulami-edytorem-itp,297-75.html">Wszelkie problemy z regułami, edytorem itp.</a></td>
@@ -180,18 +176,7 @@ Czw 13:43, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S1 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/7281933509" style="display:inline-block;width:336px;height:280px"></ins>
-
-<!-- op02-Fora.pl_S2 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/8758641389" style="display:inline-block;width:336px;height:280px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -283,7 +268,8 @@ Nie 9:56, 26 Sie 2007</td>
 <hr/>
                 Dwa pytania odnośnie edytora <img alt="Very Happy" border="0" src="\static\images\images\smiles\icon_biggrin.gif"/>
 <br/>
-1. funkcja @rnd, służy do losowego wybierania konwersacji, argumentów. Ja użyłem jej tylko do losowania pierwszych trzech fraz konwersacji. Jak zrobić coś takiego, aby losowało pomiędzy 5,6,9 frazą i czy mogę zmienić nazwy fraz i ma to jakieś znaczenie w losowaniu powyższych zdań i jeszecze jedno pytanko odnośnie rnd, czy można losować Reguły?
+1. funkcja @rnd, służy do losowego wybierania konwersacji, argumentów. Ja użyłem jej tylko do losowania pierwszych trzech fraz konwersacji. Jak zrobić coś takiego, aby losowało pomiędzy 5,6,9 frazą i czy mogę zmienić nazwy fraz i ma to jakieś znaczenie w losowaniu powyższych zdań i jeszecze jedno pytanko odnośnie rnd, czy można losować Reguły?
+
 <br/>
 <br/>
 2.Drugie pytanko Jak zrobić, aby złoto z pierwszej planszy przechodziło na drugi level z kampanii.
@@ -325,15 +311,7 @@ Czw 13:43, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S3 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/1235349269" style="display:inline-block;width:750px;height:200px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -377,14 +355,17 @@ Nie 11:47, 26 Sie 2007</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                1. W swej ogólności funkcja @rnd służy do losowego wybierania liczby :) Poprzez stwierdzenie o losowaniu pierwszych trzech fraz masz na myśli, że gracz ujrzy frazę 1, 2 lub 3, a potem kolejne? Jeśli tak, to bez względu na to, które to są frazy, zrobiłbym to w ten sposób, że przed konwersacją wykonuję wyrażenie $zmienna=@rnd(1,3), a następnie w warunkach do trzech interesujących mnie fraz ustawiam odpowiednio $zmienna==1, $zmienna==2 oraz $zmienna==3. I wtedy nie ma znaczenia które to będą frazy. Na podobnej zasadzie możesz losowo wywoływać reguły.
+                1. W swej ogólności funkcja @rnd służy do losowego wybierania liczby :) Poprzez stwierdzenie o losowaniu pierwszych trzech fraz masz na myśli, że gracz ujrzy frazę 1, 2 lub 3, a potem kolejne? Jeśli tak, to bez względu na to, które to są frazy, zrobiłbym to w ten sposób, że przed konwersacją wykonuję wyrażenie $zmienna=@rnd(1,3), a następnie w warunkach do trzech interesujących mnie fraz ustawiam odpowiednio $zmienna==1, $zmienna==2 oraz $zmienna==3. I wtedy nie ma znaczenia które to będą frazy. Na podobnej zasadzie możesz losowo wywoływać reguły.
+
 <br/>
 <br/>
-2. W pierwszej planszy w regule powodującej zwycięstwo, przed akcją "wczytaj mapę", dodaj akcję "wyrażenie", a w niej wpisz:
+2. W pierwszej planszy w regule powodującej zwycięstwo, przed akcją "wczytaj mapę", dodaj akcję "wyrażenie", a w niej wpisz:
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">#zmienna=@gold(1)</td> </tr> </table>
 <br/>
-To wyrażenie zapisze ilość złota gracza 1 w zmiennej permanentnej o nazwie "#zmienna". Ta sama zmienna będzie dostępna w drugiej mapie, więc tam w regule z warunkiem 1 dodaj akcję wyrażenie, a w niej wpisz:
+To wyrażenie zapisze ilość złota gracza 1 w zmiennej permanentnej o nazwie "#zmienna". Ta sama zmienna będzie dostępna w drugiej mapie, więc tam w regule z warunkiem 1 dodaj akcję wyrażenie, a w niej wpisz:
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">@setgold(1,#zmienna)</td> </tr> </table>
 </td>
@@ -560,15 +541,7 @@ Czw 13:43, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S4 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/2712057149" style="display:inline-block;width:970px;height:250px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -702,7 +675,8 @@ Nie 7:46, 09 Wrz 2007</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Użyj mocy ustawień dyplomacji <img alt="Very Happy" border="0" src="\static\images\images\smiles\icon_biggrin.gif"/> A z tym drugim to jest multum tematów na ten temat, ale to będzie tak
+                Użyj mocy ustawień dyplomacji <img alt="Very Happy" border="0" src="\static\images\images\smiles\icon_biggrin.gif"/> A z tym drugim to jest multum tematów na ten temat, ale to będzie tak
+
 <br/>
 <br/>
 w wyniku którejś konv wpisujesz <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$wybor=1</td> </tr> </table>
@@ -711,7 +685,8 @@ w wyniku którejś konv wpisujesz <table align="center" border="0" cellpadding="
 a w drugiej<table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$wybor=2</td> </tr> </table>
 <br/>
 <br/>
-i później tylko w Warunku do reguły
+i później tylko w Warunku do reguły
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$wybor==1</td> </tr> </table>
 <br/>
@@ -848,7 +823,8 @@ Wto 20:12, 11 Wrz 2007</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Już tak próbowałem, tylko, że wtedy giną nie tylko te które tam weszły ale także wszystkie inne na mapie. <img alt="Sad" border="0" src="\static\images\images\smiles\icon_sad.gif"/>  Ale mimo wszystko dzięki. <img ="http:="" alt="Very Happy" border="0" icon_biggrin.gif"="" images="" picsrv.fora.pl="" smiles=""/>  Jeśli jednak ktoś wie jak to zrobić to bardzo proszę o odpowiedź. Ponawiam tekże moje poprzednie pytanie.
+                Już tak próbowałem, tylko, że wtedy giną nie tylko te które tam weszły ale także wszystkie inne na mapie. <img alt="Sad" border="0" src="\static\images\images\smiles\icon_sad.gif"/>  Ale mimo wszystko dzięki. <img ="http:="" alt="Very Happy" border="0" icon_biggrin.gif"="" images="" picsrv.fora.pl="" smiles=""/>  Jeśli jednak ktoś wie jak to zrobić to bardzo proszę o odpowiedź. Ponawiam tekże moje poprzednie pytanie.
+
 <br/>
 <br/>
 Proszę o odpowiedź kogoś doświadczonego, kogoś kto robił już podobne rzeczy, np. Nigiego <img alt="Wink" border="0" src="\static\images\images\smiles\icon_wink.gif"/>
@@ -892,15 +868,7 @@ Czw 13:43, 13 Sie 2026</td>
 </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S5 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/4188765029" style="display:inline-block;width:750px;height:300px"></ins>
-
-</td>
-</tr>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
@@ -1016,9 +984,6 @@ Wszystkie czasy w strefie CET (Europa)<br/>
 <div align="right" class="gensmall"><a href="http://www.fora.pl/?file=byelaw" target="_blank">Regulamin</a></div><div class="f__footer__shortcuts"><span class="shortcuts-title">Na skróty:</span><a class="shortcuts-link" href="/mapa-strony,c,21.html">GRAMY!!!</a><a class="shortcuts-link" href="/mapa-strony,c,6.html">Ogólne</a><a class="shortcuts-link" href="/mapa-strony,c,18.html">Jeden Gracz</a><a class="shortcuts-link" href="/mapa-strony,c,20.html">Wielu Graczy</a><a class="shortcuts-link" href="/mapa-strony,c,12.html">Off Topic</a><a class="shortcuts-link" href="/mapa-strony,c,16.html">Shout Box</a><a class="shortcuts-link" href="/mapa-strony,f,30.html">Archiwum</a><a class="shortcuts-link" href="/mapa-strony,f,25.html">Rozmowy na luzie</a><a class="shortcuts-link" href="/mapa-strony,f,124.html">Patch 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,33.html">Klany</a><a class="shortcuts-link" href="/mapa-strony,f,35.html">Kącik Fantasy</a><a class="shortcuts-link" href="/mapa-strony,f,29.html">Kampanie Użytkowników</a><a class="shortcuts-link" href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a><a class="shortcuts-link" href="/mapa-strony,f,74.html">Klany Nieaktywne</a><a class="shortcuts-link" href="/mapa-strony,f,102.html">Powtórki 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,163.html">Sesja 2</a><a class="shortcuts-link" href="/mapa-strony,f,173.html">Gra</a><a class="shortcuts-link" href="/mapa-strony,f,13.html">Informacje</a><a class="shortcuts-link" href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a><a class="shortcuts-link" href="/mapa-strony,f,156.html">Nacje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,185.html">Zakończone Turnieje 1.13b.</a><a class="shortcuts-link" href="/mapa-strony,f,2.html">Tzar: Ciężar Korony</a><a class="shortcuts-link" href="/mapa-strony,f,154.html">Turnieje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,71.html">Kampanie Nie Skończone</a><a class="shortcuts-link" href="/mapa-strony,f,77.html">Skargi, zażalenia i dyskusje odnośnie ostrzeżeń</a><a class="shortcuts-link" href="/mapa-strony,f,182.html">Vitnika</a><a class="shortcuts-link" href="/mapa-strony,f,97.html">1.13</a><a class="shortcuts-link" href="/mapa-strony,f,16.html">Dyskusje</a><a class="shortcuts-link" href="/mapa-strony,f,81.html">Dla Początkujących</a><a class="shortcuts-link" href="/mapa-strony,f,122.html">Patch 1.10 (1.11)</a></div>
 </td></tr></table></td></tr></table>
 <!-- google_ad_section_end -->
-
 <!-- Google tag (gtag.js) -->
-
-
 </body>
 </html>
