@@ -9,14 +9,12 @@
 <meta content="tzar, ciezar korony, forum, gry strategiczne, rts" name="keywords"/>
 <meta content="INDEX,FOLLOW" name="robots"/>
 <meta content="2 days" name="revisit-after"/>
-
 <link href="/static/styles/fora.css" rel="stylesheet" type="text/css"/>
 <link href="/static/styles/cdn/tri/trizer-bnr.css" rel="stylesheet" type="text/css"/>
 <link href="/static/styles/cdn/tri/assets-trizer/css/style.css" rel="stylesheet"/>
 <link href="/static/styles/content/pl/gfx/favicon.ico" rel="shortcut icon"/>
 <meta content="text/css" http-equiv="Content-Style-Type"/>
 <link href="/static/styles/fiblack/fiblack.css" rel="stylesheet" type="text/css"/>
-
 </head>
 <body>
 <a id="top" name="top"></a>
@@ -25,7 +23,7 @@
 <td>
 <table border="0" cellpadding="0" cellspacing="0" class="topbkg" width="100%">
 <tr>
-<td><a href="/index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="110" src="default" title='Forum Karczma "U Cesarza" Strona Główna' width="600"/></a></td>
+<td><a href="/index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="97" src="/static/images/images/2025/01/21/logo_forum_o_tzarze_karczma_u_cesarsz.jpg" title='Forum Karczma "U Cesarza" Strona Główna' width="250"/></a></td>
 <td align="center" width="100%"> </td>
 </tr>
 </table>
@@ -42,10 +40,7 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
 <tr>
 <td>
-<div align="center">
-<!-- op02-Fora.pl_970x250_bill -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/5805225629" style="display:inline-block;width:970px;height:300px"></ins>
-</div>
+
 <table border="0" cellpadding="2" cellspacing="0" width="100%">
 <tr>
 <td class="maintitle" valign="top"> <a href="/pytania-jeden-gracz,160/mapeditor-pytania,1221.html">MapEditor- Pytania</a></td>
@@ -92,33 +87,47 @@
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Witam!
+                Witam!
+
 <br/>
-Na wstępie zaznaczę, że niektóre informacje prawdopodobnie już gdzieś są na tym forum, ale ich nie znalazłem. A więc... Robię mapkę, głównie na multiplayer, stylizowaną trochę na coś w rodzaju RPG i:
+Na wstępie zaznaczę, że niektóre informacje prawdopodobnie już gdzieś są na tym forum, ale ich nie znalazłem. A więc... Robię mapkę, głównie na multiplayer, stylizowaną trochę na coś w rodzaju RPG i:
+
 <br/>
-1) Chciałbym zrobić tak, aby śmierć głównego bohatera danego gracza powodowała przegraną. Obecnie śmierć któregokolwiek bohatera oznacza przegraną wszystkich graczy.
+1) Chciałbym zrobić tak, aby śmierć głównego bohatera danego gracza powodowała przegraną. Obecnie śmierć któregokolwiek bohatera oznacza przegraną wszystkich graczy.
+
 <br/>
-2) Chciałbym ustawić regułę uzupełniającą w regularnych odstępach czasu życie bohatera i, z mniejszą szybkością- innych jednostek.
+2) Chciałbym ustawić regułę uzupełniającą w regularnych odstępach czasu życie bohatera i, z mniejszą szybkością- innych jednostek.
+
 <br/>
-3) Szukam sposobu na pojawianie się samoistnie potworów na mapie, także w ustalonych odstępach czasu.
+3) Szukam sposobu na pojawianie się samoistnie potworów na mapie, także w ustalonych odstępach czasu.
+
 <br/>
-4) Stworzyć konwersację i regułę pozwalającą kupować statki produkowane na bieżąco w porcie. Coś tak:
+4) Stworzyć konwersację i regułę pozwalającą kupować statki produkowane na bieżąco w porcie. Coś tak:
+
 <br/>
--bohater wchodzi na ustalony obszar portu
+-bohater wchodzi na ustalony obszar portu
+
 <br/>
--właściciel proponuje kupno statku- każdego rodzaju drożej
+-właściciel proponuje kupno statku- każdego rodzaju drożej
+
 <br/>
--bohater wybiera
+-bohater wybiera
+
 <br/>
--jak ma wystarczająco złota, to odbiera mu to je i przekazuje jeden ze statków
+-jak ma wystarczająco złota, to odbiera mu to je i przekazuje jeden ze statków
+
 <br/>
--port tworzy nowy statek tego samego typu
+-port tworzy nowy statek tego samego typu
+
 <br/>
--koniec
+-koniec
+
 <br/>
-5) Nie mogę ustawić, aby most był ukryty(część misji). Po zapisaniu mapy 
+5) Nie mogę ustawić, aby most był ukryty(część misji). Po zapisaniu mapy 
+
 <br/>
-z ukrytym mostem i załadowaniu jej ponownie, jest on znów nie-ukryty.
+z ukrytym mostem i załadowaniu jej ponownie, jest on znów nie-ukryty.
+
 <br/>
 <br/>
 Będę wdzięczny za każdą pomoc.
@@ -168,43 +177,59 @@ Będę wdzięczny za każdą pomoc.
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                1)Zrób regułę. Jej warunkiem będzie wydarzenie - obiekt zniszczony. W tym wydarzeniu ustaw jako obiekt jednostkę, która ma być bohaterem. Teraz pora na akcję w regule. Akcja brzmi "Gracz Wygrał"(błąd w tłumaczeniu-oznacza przegraną) i ustawiasz królestwo gracza.
+                1)Zrób regułę. Jej warunkiem będzie wydarzenie - obiekt zniszczony. W tym wydarzeniu ustaw jako obiekt jednostkę, która ma być bohaterem. Teraz pora na akcję w regule. Akcja brzmi "Gracz Wygrał"(błąd w tłumaczeniu-oznacza przegraną) i ustawiasz królestwo gracza.
+
 <br/>
-2)Przedstawię ci tu tylko do jednej jednostki. Tworzysz regułę. Dodajesz wydarzenie "Wyrażenie do obiektu", które będzie warunkiem w regule. Zaznaczasz jednostkę, a w wyrażeniu wpisujesz $health&lt;$maxhealth. Do reguły tworzysz akcję "Ustaw właściwości obiektu". Ustawiasz daną jednostkę. W zakładce wyrażenie wpisujesz $health=$health+y , gdzie y jest ilością życia, która ma się zregenerować. Nie zapomnij o akcji "Opóźnij". Wybierasz czas co ile sekund ma się regenerować życie (1sekunda=1000ms). Akcję opóźnij ustaw na samym początlu reguły.
+2)Przedstawię ci tu tylko do jednej jednostki. Tworzysz regułę. Dodajesz wydarzenie "Wyrażenie do obiektu", które będzie warunkiem w regule. Zaznaczasz jednostkę, a w wyrażeniu wpisujesz $health&lt;$maxhealth. Do reguły tworzysz akcję "Ustaw właściwości obiektu". Ustawiasz daną jednostkę. W zakładce wyrażenie wpisujesz $health=$health+y , gdzie y jest ilością życia, która ma się zregenerować. Nie zapomnij o akcji "Opóźnij". Wybierasz czas co ile sekund ma się regenerować życie (1sekunda=1000ms). Akcję opóźnij ustaw na samym początlu reguły.
+
 <br/>
-3)Jeśli mają się pojawiać od początku, to tworzysz regułę z warunkiem "1". Pierwszą akcją będzie wymienione wcześniej "Opóźnij". Czas jest odstępem między tworzeniem jednostek. Dodajesz drugą akcję "Utwórz obiekt". Wybierasz jaki obiekt ma zostać utworzony+do jakiego królestwa i wybierasz obszar gdzie ma się pojawić.
+3)Jeśli mają się pojawiać od początku, to tworzysz regułę z warunkiem "1". Pierwszą akcją będzie wymienione wcześniej "Opóźnij". Czas jest odstępem między tworzeniem jednostek. Dodajesz drugą akcję "Utwórz obiekt". Wybierasz jaki obiekt ma zostać utworzony+do jakiego królestwa i wybierasz obszar gdzie ma się pojawić.
+
 <br/>
-4)Tu będzie parę reguł.
+4)Tu będzie parę reguł.
+
 <br/>
-Pierwsza to reguła z warunkiem jako wydarzeniem "Obiekt w obszarze". Ustalasz jednostkę i teren, w którym ma być. Dodajesz akcję "Konwersacja". Chyba wiesz co to jest?? W konwersacji tworzysz parę możliwości. Więc na przykład do słów 'Chcę kupić statek' będzie parę kontynuacji. To zależy jakie statki chcesz ustawić. Przykładowo weźmy sobie karakę i fregatę. Wtedy utwórz 2 kontynuacje. W pierwszej napiszesz np. 'Chcę karakę!' i drugą gdzie napiszesz 'Chcę fregatę!'
+Pierwsza to reguła z warunkiem jako wydarzeniem "Obiekt w obszarze". Ustalasz jednostkę i teren, w którym ma być. Dodajesz akcję "Konwersacja". Chyba wiesz co to jest?? W konwersacji tworzysz parę możliwości. Więc na przykład do słów 'Chcę kupić statek' będzie parę kontynuacji. To zależy jakie statki chcesz ustawić. Przykładowo weźmy sobie karakę i fregatę. Wtedy utwórz 2 kontynuacje. W pierwszej napiszesz np. 'Chcę karakę!' i drugą gdzie napiszesz 'Chcę fregatę!'
+
 <br/>
-W dwóch wcześniejszych frazach w wyniku frazy wpisujesz $statek=x; $cost=yyy , gdzie x jest liczbą którą musisz wpisać. Do karaki wpisz 1 a do fregaty 2. yyy oznacza z kolei cenę. Wpisz tylko liczbę. Później zdecydujesz jaki to surowiec. Utwórz dwie kolejne frazy. Jedna to 'Zaakceptuj', a druga 'Zrezygnuj'. Będą one kontynuacjami fraz ze statkami. Warunek frazy 'Zaakceptuj' jest taki: 
+W dwóch wcześniejszych frazach w wyniku frazy wpisujesz $statek=x; $cost=yyy , gdzie x jest liczbą którą musisz wpisać. Do karaki wpisz 1 a do fregaty 2. yyy oznacza z kolei cenę. Wpisz tylko liczbę. Później zdecydujesz jaki to surowiec. Utwórz dwie kolejne frazy. Jedna to 'Zaakceptuj', a druga 'Zrezygnuj'. Będą one kontynuacjami fraz ze statkami. Warunek frazy 'Zaakceptuj' jest taki: 
+
 <br/>
-@xyz(1)&gt;=$cost . 'xyz' to nazwa surowca(food, wood, gold lub stone). Wynik frazy jest taki: @setgold(1,@gold(1)-$cost). A fraza rezygnuj?? Wszystko puste. Tylko tekst do frazy wpisujesz.
+@xyz(1)&gt;=$cost . 'xyz' to nazwa surowca(food, wood, gold lub stone). Wynik frazy jest taki: @setgold(1,@gold(1)-$cost). A fraza rezygnuj?? Wszystko puste. Tylko tekst do frazy wpisujesz.
+
 <br/>
-Zostały do tego dwie reguły(jeśli chcesz żeby były dwa statki do wyboru).
+Zostały do tego dwie reguły(jeśli chcesz żeby były dwa statki do wyboru).
+
 <br/>
-Pierwsza to będzie z karaką. Warunkiem będzie $statek==1. Dodaj akcję "Utwórz obiekt" i tam ustawiasz żeby utworzyć karakę dla twojego królestwa. Ustawiasz obszar i tyle <img alt="Very Happy" border="0" src="/static/images/images/smiles/icon_biggrin.gif"/>.
+Pierwsza to będzie z karaką. Warunkiem będzie $statek==1. Dodaj akcję "Utwórz obiekt" i tam ustawiasz żeby utworzyć karakę dla twojego królestwa. Ustawiasz obszar i tyle <img alt="Very Happy" border="0" src="/static/images/images/smiles/icon_biggrin.gif"/>.
+
 <br/>
-Druga z fregatą będzie taka sama tylko, że warunkiem jest $statek==2. A w akcji Utwórz obiekt będzie fregata zamiast karaki.
+Druga z fregatą będzie taka sama tylko, że warunkiem jest $statek==2. A w akcji Utwórz obiekt będzie fregata zamiast karaki.
+
 <br/>
-Na koniec tych dwóch reguł z kupnem wstawiasz po wyrażeniu:
+Na koniec tych dwóch reguł z kupnem wstawiasz po wyrażeniu:
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Cytat:</strong></span></td> </tr> <tr> <td class="quote">
 <br/>
-$statek==0
+$statek==0
+
 <br/>
-$cost==0
+$cost==0
+
 <br/>
 </td> </tr> </table>
 <br/>
 <br/>
-5)Uff, skończyłem z tym czwartym. Po prostu dajesz akcję ujawnij obiekt i ustawiasz most. Ale kiedy ma się ujawnić to ja nie wiem. Napisz coś więcej
+5)Uff, skończyłem z tym czwartym. Po prostu dajesz akcję ujawnij obiekt i ustawiasz most. Ale kiedy ma się ujawnić to ja nie wiem. Napisz coś więcej
+
 <br/>
 <br/>
-PS.do pkt.2 i 3 na koniec daj jeszcze akcję "Zachowaj regułę"
+PS.do pkt.2 i 3 na koniec daj jeszcze akcję "Zachowaj regułę"
+
 <br/>
-Tą akcję dodaj też do pkt.4 to wszystkich trzech reguł.
+Tą akcję dodaj też do pkt.4 to wszystkich trzech reguł.
+
 <br/>
 <br/>
 Mam nadzieję, że pomogłem. Pozdroo ;D
@@ -225,55 +250,7 @@ Mam nadzieję, że pomogłem. Pozdroo ;D
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-2">
-<tr>
-<td class="row1 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-2" name="optS-2"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row1 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/pytania-jeden-gracz,160/mapeditor-pytania,1221.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 23:42, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S1 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/7281933509" style="display:inline-block;width:336px;height:280px"></ins>
-
-<!-- op02-Fora.pl_S2 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/8758641389" style="display:inline-block;width:336px;height:280px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row1 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row1" rowspan="2" valign="top">
 <span class="name"><a id="22211" name="22211"></a><strong>dimi1205</strong></span><br/>
@@ -365,52 +342,7 @@ Pią 23:42, 14 Sie 2026</td>
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-4">
-<tr>
-<td class="row1 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-4" name="optS-4"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row1 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/pytania-jeden-gracz,160/mapeditor-pytania,1221.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 23:42, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S3 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/1235349269" style="display:inline-block;width:750px;height:200px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row1 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row1" rowspan="2" valign="top">
 <span class="name"><a id="22218" name="22218"></a><strong>MeXiN</strong></span><br/>
@@ -488,11 +420,14 @@ Czw 18:00, 27 Wrz 2007</td>
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
-<br/>_________________<br/>Specjalnie aby razić poczucie estetyki boskiego Li Mu Bai'a. 
+<br/>_________________<br/>Specjalnie aby razić poczucie estetyki boskiego Li Mu Bai'a. 
+
 <br/>
-"Idzie sobie dwóch małych żydków po Auschwitz i jeden pyta drugiego:
+"Idzie sobie dwóch małych żydków po Auschwitz i jeden pyta drugiego:
+
 <br/>
-- Ej, co twoja matka wczoraj robiła na drutach?"
+- Ej, co twoja matka wczoraj robiła na drutach?"
+
 <br/>
 <br/>
 Mam nadzieję, że do głębi je uraziłem.
@@ -596,52 +531,7 @@ Sob 13:54, 29 Wrz 2007</td>
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-8">
-<tr>
-<td class="row1 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-8" name="optS-8"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row1 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/pytania-jeden-gracz,160/mapeditor-pytania,1221.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 23:42, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S4 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/2712057149" style="display:inline-block;width:970px;height:250px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row1 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row1" rowspan="2" valign="top">
 <span class="name"><a id="26207" name="26207"></a><strong>jedrek33</strong></span><br/>
@@ -713,9 +603,11 @@ Nie 12:35, 09 Mar 2008</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                ...
+                ...
+
 <br/>
-Czy nie istnieje opcja szukaj?
+Czy nie istnieje opcja szukaj?
+
 <br/>
 <a href="/mapy-patche,15/instrukcja-tworzenia-regul-i-konwersacji-w-edytorze,530.html" target="_blank">https://tzar.fora.pl/mapy-patche,15/instrukcja-tworzenia-regul-i-konwersacji-w-edytorze,530.html</a>
 <br/>
@@ -729,11 +621,14 @@ Co do instrukcji wszystko jest tam prosto i dokładnie opisane, jak czegoś nie 
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
-<br/>_________________<br/>Specjalnie aby razić poczucie estetyki boskiego Li Mu Bai'a. 
+<br/>_________________<br/>Specjalnie aby razić poczucie estetyki boskiego Li Mu Bai'a. 
+
 <br/>
-"Idzie sobie dwóch małych żydków po Auschwitz i jeden pyta drugiego:
+"Idzie sobie dwóch małych żydków po Auschwitz i jeden pyta drugiego:
+
 <br/>
-- Ej, co twoja matka wczoraj robiła na drutach?"
+- Ej, co twoja matka wczoraj robiła na drutach?"
+
 <br/>
 <br/>
 Mam nadzieję, że do głębi je uraziłem.
@@ -804,9 +699,6 @@ Wszystkie czasy w strefie EET (Europa)<br/>
 <div align="right" class="gensmall"><a href="http://www.fora.pl/?file=byelaw" target="_blank">Regulamin</a></div><div class="f__footer__shortcuts"><span class="shortcuts-title">Na skróty:</span><a class="shortcuts-link" href="/mapa-strony,c,21.html">GRAMY!!!</a><a class="shortcuts-link" href="/mapa-strony,c,6.html">Ogólne</a><a class="shortcuts-link" href="/mapa-strony,c,18.html">Jeden Gracz</a><a class="shortcuts-link" href="/mapa-strony,c,20.html">Wielu Graczy</a><a class="shortcuts-link" href="/mapa-strony,c,12.html">Off Topic</a><a class="shortcuts-link" href="/mapa-strony,c,16.html">Shout Box</a><a class="shortcuts-link" href="/mapa-strony,f,30.html">Archiwum</a><a class="shortcuts-link" href="/mapa-strony,f,25.html">Rozmowy na luzie</a><a class="shortcuts-link" href="/mapa-strony,f,124.html">Patch 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,33.html">Klany</a><a class="shortcuts-link" href="/mapa-strony,f,35.html">Kącik Fantasy</a><a class="shortcuts-link" href="/mapa-strony,f,29.html">Kampanie Użytkowników</a><a class="shortcuts-link" href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a><a class="shortcuts-link" href="/mapa-strony,f,74.html">Klany Nieaktywne</a><a class="shortcuts-link" href="/mapa-strony,f,102.html">Powtórki 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,163.html">Sesja 2</a><a class="shortcuts-link" href="/mapa-strony,f,173.html">Gra</a><a class="shortcuts-link" href="/mapa-strony,f,13.html">Informacje</a><a class="shortcuts-link" href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a><a class="shortcuts-link" href="/mapa-strony,f,156.html">Nacje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,185.html">Zakończone Turnieje 1.13b.</a><a class="shortcuts-link" href="/mapa-strony,f,2.html">Tzar: Ciężar Korony</a><a class="shortcuts-link" href="/mapa-strony,f,154.html">Turnieje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,71.html">Kampanie Nie Skończone</a><a class="shortcuts-link" href="/mapa-strony,f,77.html">Skargi, zażalenia i dyskusje odnośnie ostrzeżeń</a><a class="shortcuts-link" href="/mapa-strony,f,182.html">Vitnika</a><a class="shortcuts-link" href="/mapa-strony,f,97.html">1.13</a><a class="shortcuts-link" href="/mapa-strony,f,16.html">Dyskusje</a><a class="shortcuts-link" href="/mapa-strony,f,81.html">Dla Początkujących</a><a class="shortcuts-link" href="/mapa-strony,f,122.html">Patch 1.10 (1.11)</a></div>
 </td></tr></table></td></tr></table>
 <!-- google_ad_section_end -->
-
 <!-- Google tag (gtag.js) -->
-
-
 </body>
 </html>

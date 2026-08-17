@@ -9,14 +9,12 @@
 <meta content="tzar, ciezar korony, forum, gry strategiczne, rts" name="keywords"/>
 <meta content="INDEX,FOLLOW" name="robots"/>
 <meta content="2 days" name="revisit-after"/>
-
 <link href="/static/styles/fora.css" rel="stylesheet" type="text/css"/>
 <link href="/static/styles/cdn/tri/trizer-bnr.css" rel="stylesheet" type="text/css"/>
 <link href="/static/styles/cdn/tri/assets-trizer/css/style.css" rel="stylesheet"/>
 <link href="/static/styles/content/pl/gfx/favicon.ico" rel="shortcut icon"/>
 <meta content="text/css" http-equiv="Content-Style-Type"/>
 <link href="/static/styles/fiblack/fiblack.css" rel="stylesheet" type="text/css"/>
-
 </head>
 <body>
 <a id="top" name="top"></a>
@@ -25,7 +23,7 @@
 <td>
 <table border="0" cellpadding="0" cellspacing="0" class="topbkg" width="100%">
 <tr>
-<td><a href="/index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="110" src="default" title='Forum Karczma "U Cesarza" Strona Główna' width="600"/></a></td>
+<td><a href="/index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="97" src="/static/images/images/2025/01/21/logo_forum_o_tzarze_karczma_u_cesarsz.jpg" title='Forum Karczma "U Cesarza" Strona Główna' width="250"/></a></td>
 <td align="center" width="100%"> </td>
 </tr>
 </table>
@@ -42,10 +40,7 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
 <tr>
 <td>
-<div align="center">
-<!-- op02-Fora.pl_970x250_bill -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/5805225629" style="display:inline-block;width:970px;height:300px"></ins>
-</div>
+
 <table border="0" cellpadding="2" cellspacing="0" width="100%">
 <tr>
 <td class="maintitle" valign="top"> <a href="/mapy-i-inne-do-sciagniecia,15/kody-do-map-firefly-a,5158.html">KODY DO MAP FIREFLY'A</a></td>
@@ -93,139 +88,188 @@
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Poniżej przedstawiam kody do moich map. Wybrałem takie, które najprędzej mogą się przydać, niemniej jednak znając nazwe odpowiedniej zmiennej i zakres wartości można zrobić niemal wszystko, więc jakby było zapotrzebowanie na konkretny kod, to proszę pisać.
+                Poniżej przedstawiam kody do moich map. Wybrałem takie, które najprędzej mogą się przydać, niemniej jednak znając nazwe odpowiedniej zmiennej i zakres wartości można zrobić niemal wszystko, więc jakby było zapotrzebowanie na konkretny kod, to proszę pisać.
+
 <br/>
 <br/>
 <span style="color:red">Przeżyć zimę v.1.0R:</span>
 <br/>
 <br/>
-hmcalc $foody = X  &lt;- Ustawia ilość nieprzygotowanego jedzenia na X
+hmcalc $foody = X  &lt;- Ustawia ilość nieprzygotowanego jedzenia na X
+
 <br/>
-hmcalc $foody = $foody + X  &lt;- Dodaje X nieprzygotowanego jedzenia
+hmcalc $foody = $foody + X  &lt;- Dodaje X nieprzygotowanego jedzenia
+
 <br/>
-hmcalc $iletrzebazarcia = X &lt;- Ustawia ilość jedzenia potrzebnego do rejsu na X (domyślnie X jest losowany z przedziału 9-16)
+hmcalc $iletrzebazarcia = X &lt;- Ustawia ilość jedzenia potrzebnego do rejsu na X (domyślnie X jest losowany z przedziału 9-16)
+
 <br/>
-hmcalc $iletrzebamaterialow = X &lt;- Ustawia ilosc materialow potrzebnych do rejsu na X (domyslnie X jest losowany z przedzialu 
-<br/>
-<br/>
-0-80)
-<br/>
-hmcalc @setgold(1,X) &lt;- Ustawia ciepłotę ciała na X (max 100). Zmieniając słowo 'gold' możemy zmieniać inne parametry 
+hmcalc $iletrzebamaterialow = X &lt;- Ustawia ilosc materialow potrzebnych do rejsu na X (domyslnie X jest losowany z przedzialu 
+
 <br/>
 <br/>
-(stone-sytość, wood-materiały, food-przygotowane jedzenie)
+0-80)
+
 <br/>
-hmcalc $ubranie = 1 &lt;- otrzymujemy ciepłe ubranie. Uwaga - przenosimy się wtedy pod kopalnię!
+hmcalc @setgold(1,X) &lt;- Ustawia ciepłotę ciała na X (max 100). Zmieniając słowo 'gold' możemy zmieniać inne parametry 
+
+<br/>
+<br/>
+(stone-sytość, wood-materiały, food-przygotowane jedzenie)
+
+<br/>
+hmcalc $ubranie = 1 &lt;- otrzymujemy ciepłe ubranie. Uwaga - przenosimy się wtedy pod kopalnię!
+
 <br/>
 <br/>
 <span style="color:red">O czym śpiewają ptaki: Schody do gwiazd:</span>
 <br/>
 <br/>
-hmcalc @setgold(1,x) &lt;- ustawia ilość złota na X. Zmieniając słowo 'gold' możemy zmieniać inne parametry (wood-mikstury 
+hmcalc @setgold(1,x) &lt;- ustawia ilość złota na X. Zmieniając słowo 'gold' możemy zmieniać inne parametry (wood-mikstury 
+
 <br/>
 <br/>
-odnowy, food-mikstury,stone-materiały)
+odnowy, food-mikstury,stone-materiały)
+
 <br/>
-hmcalc $exp = X &lt;- ustawia doświadczenie na X (gdzie max = 7500)
+hmcalc $exp = X &lt;- ustawia doświadczenie na X (gdzie max = 7500)
+
 <br/>
-hmcalc $ciernieon = 1 &lt;- Daje efekt jak zwój cierniowej tarczy - przez 45 sekund okoliczni wrogowie otrzymują obrażenia równe 
+hmcalc $ciernieon = 1 &lt;- Daje efekt jak zwój cierniowej tarczy - przez 45 sekund okoliczni wrogowie otrzymują obrażenia równe 
+
 <br/>
 <br/>
-ich atakowi
+ich atakowi
+
 <br/>
-hmcalc $dodatkowaumiejetnosc = X &lt;- Dodaje X dodatkowych punktów umiejętności do rozdania
+hmcalc $dodatkowaumiejetnosc = X &lt;- Dodaje X dodatkowych punktów umiejętności do rozdania
+
 <br/>
-hmcalc $resps = X &lt;- on/off respawnów, gdzie (1=off,0=on)
+hmcalc $resps = X &lt;- on/off respawnów, gdzie (1=off,0=on)
+
 <br/>
 <br/>
 <br/>
 <span style="color:red">Wings Of Darkness v.6.1 Midnight:</span>
 <br/>
 <br/>
-hmcalc $lvl = X &lt;- ustawia doświadczenie na X punktów (max = 40 000)
+hmcalc $lvl = X &lt;- ustawia doświadczenie na X punktów (max = 40 000)
+
 <br/>
-hmcalc $lvl = $lvl + X &lt;- dodaje X doświadczenia
+hmcalc $lvl = $lvl + X &lt;- dodaje X doświadczenia
+
 <br/>
-hmcalc @setgold(1,x) &lt;- ustawia ilość złota na X. Zmieniając słowo 'gold' możemy zmieniać inne parametry (wood-magiczne 
-<br/>
-<br/>
-materiały, food-mikstury,stone-materiały)
-<br/>
-hmcalc $respawns = X &lt;- włącz/wyłącz respawny (0=włączone, 1=wyłączone)
-<br/>
-hmcalc $trainme = 1 &lt;- trenuje najemników. Pobiera opłatę 5000gp, jednak można zejść z pieniędzmi na minus
-<br/>
-hmcalc $ukrytepakunki = X &lt;- ustawia na X ilość znalezionych ukrytych pakunków (aby nie przegapić żadnej nagrody należy 
+hmcalc @setgold(1,x) &lt;- ustawia ilość złota na X. Zmieniając słowo 'gold' możemy zmieniać inne parametry (wood-magiczne 
+
 <br/>
 <br/>
-ustawiać wartość X od 5-30 zwiększając ją o 5 (czyli np 5,10,15 itd). Ustawienie wartości np na 20 spowoduje, że otrzymamy 
+materiały, food-mikstury,stone-materiały)
+
+<br/>
+hmcalc $respawns = X &lt;- włącz/wyłącz respawny (0=włączone, 1=wyłączone)
+
+<br/>
+hmcalc $trainme = 1 &lt;- trenuje najemników. Pobiera opłatę 5000gp, jednak można zejść z pieniędzmi na minus
+
+<br/>
+hmcalc $ukrytepakunki = X &lt;- ustawia na X ilość znalezionych ukrytych pakunków (aby nie przegapić żadnej nagrody należy 
+
 <br/>
 <br/>
-tylko nagrodę za 20 pakunków, nie dostaniemy jednak poprzednich
+ustawiać wartość X od 5-30 zwiększając ją o 5 (czyli np 5,10,15 itd). Ustawienie wartości np na 20 spowoduje, że otrzymamy 
+
 <br/>
 <br/>
-<br/>
-<br/>
-----------------------Umiejętnośći--------------------
-<br/>
-<br/>
-każdy kod należy wpisać w formie "hmcalc X", gdzie X:
-<br/>
-<br/>
-Beast Master:
-<br/>
-<br/>
-$specialone = X &lt;- summon minion, gdzie X określa poziom umiejętności (1-4)
-<br/>
-$ss = X &lt;- firebone strike, gdzie X określa poziom umiejętności(1-3)
-<br/>
-$epicbeastmaster = 1 &lt;- Ressurection
-<br/>
-$epicbeastmastertwo = 1 &lt;- Power of the night (należy wybrać albo Power of the night, ALBO ressurection. Aby zmienić 
-<br/>
-<br/>
-umiejętność, wyłącz najpierw poprzednią wpisując jej kod z wartością 0 zamiast 1)
-<br/>
-<br/>
-Barbarian:
-<br/>
-<br/>
-$specialtwo = X &lt;- Rage, gdzie X określa poziom umiejętności (1-4)
-<br/>
-$powerslave = X &lt;-Powerslave, gdzie X określa poziom umiejętności (1-3)
-<br/>
-$epicbarbarianone = 1 &lt;- Rest
-<br/>
-$epicbarbariantwo = 1 &lt;- Cocone (należy wybrać albo Rest, ALBO Cocone. Aby zmienić umiejętność, wyłącz najpierw poprzednią 
-<br/>
-<br/>
-wpisując jej kod z wartością 0 zamiast 1)
-<br/>
-<br/>
-Warrior:
+tylko nagrodę za 20 pakunków, nie dostaniemy jednak poprzednich
+
 <br/>
 <br/>
 <br/>
-$blessedshield = X &lt;- Blessed Shield, gdzie X określa poziom umiejętności (1-3)
 <br/>
-$epicwarriorone = 1 &lt;- Reborn
-<br/>
-$epicwarriortwo = 1 &lt;- Sheltering Sky (należy wybrać albo Reborn, ALBO Sheltering Sky. Aby zmienić umiejętność, wyłącz 
+----------------------Umiejętnośći--------------------
+
 <br/>
 <br/>
-najpierw poprzednią wpisując jej kod z wartością 0 zamiast 1)
+każdy kod należy wpisać w formie "hmcalc X", gdzie X:
+
 <br/>
 <br/>
-Ogre Mage
+Beast Master:
+
 <br/>
 <br/>
-$specialcztery = X &lt;- Magic Blast, gdzie X określa poziom umiejętności (1-4)
+$specialone = X &lt;- summon minion, gdzie X określa poziom umiejętności (1-4)
+
 <br/>
-$specialorgstone = X &lt;- Raining Stones, gdzie X określa poziom umiejętności (1-3)
+$ss = X &lt;- firebone strike, gdzie X określa poziom umiejętności(1-3)
+
 <br/>
-$specialexhumation = 1 &lt;- Exhumation
+$epicbeastmaster = 1 &lt;- Ressurection
+
 <br/>
-$specialbloodust = 1 &lt;- Bloodust (należy wybrać albo Exhumation, ALBO Bloodust. Aby zmienić umiejętność, wyłącz najpierw 
+$epicbeastmastertwo = 1 &lt;- Power of the night (należy wybrać albo Power of the night, ALBO ressurection. Aby zmienić 
+
+<br/>
+<br/>
+umiejętność, wyłącz najpierw poprzednią wpisując jej kod z wartością 0 zamiast 1)
+
+<br/>
+<br/>
+Barbarian:
+
+<br/>
+<br/>
+$specialtwo = X &lt;- Rage, gdzie X określa poziom umiejętności (1-4)
+
+<br/>
+$powerslave = X &lt;-Powerslave, gdzie X określa poziom umiejętności (1-3)
+
+<br/>
+$epicbarbarianone = 1 &lt;- Rest
+
+<br/>
+$epicbarbariantwo = 1 &lt;- Cocone (należy wybrać albo Rest, ALBO Cocone. Aby zmienić umiejętność, wyłącz najpierw poprzednią 
+
+<br/>
+<br/>
+wpisując jej kod z wartością 0 zamiast 1)
+
+<br/>
+<br/>
+Warrior:
+
+<br/>
+<br/>
+<br/>
+$blessedshield = X &lt;- Blessed Shield, gdzie X określa poziom umiejętności (1-3)
+
+<br/>
+$epicwarriorone = 1 &lt;- Reborn
+
+<br/>
+$epicwarriortwo = 1 &lt;- Sheltering Sky (należy wybrać albo Reborn, ALBO Sheltering Sky. Aby zmienić umiejętność, wyłącz 
+
+<br/>
+<br/>
+najpierw poprzednią wpisując jej kod z wartością 0 zamiast 1)
+
+<br/>
+<br/>
+Ogre Mage
+
+<br/>
+<br/>
+$specialcztery = X &lt;- Magic Blast, gdzie X określa poziom umiejętności (1-4)
+
+<br/>
+$specialorgstone = X &lt;- Raining Stones, gdzie X określa poziom umiejętności (1-3)
+
+<br/>
+$specialexhumation = 1 &lt;- Exhumation
+
+<br/>
+$specialbloodust = 1 &lt;- Bloodust (należy wybrać albo Exhumation, ALBO Bloodust. Aby zmienić umiejętność, wyłącz najpierw 
+
 <br/>
 <br/>
 poprzednią wpisując jej kod z wartością 0 zamiast 1)
@@ -234,10 +278,12 @@ poprzednią wpisując jej kod z wartością 0 zamiast 1)
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"><!-- _ads2 : inside-1-post --></span>
-<br/>_________________<br/>Aktualne linki Wings of Darkness:
+<br/>_________________<br/>Aktualne linki Wings of Darkness:
+
 <br/>
 <br/>
-WoD 8.0 Remastered 
+WoD 8.0 Remastered 
+
 <br/>
 <a href="https://www.dropbox.com/s/61y8mdmn3m1skjc/Wings%20Of%20Darkness%208.0%20Remastered%20%28RPG%29.rar?dl=0" target="_blank">https://www.dropbox.com/s/61y8mdmn3m1skjc/Wings%20Of%20Darkness%208.0%20Remastered%20%28RPG%29.rar?dl=0</a>
 <span class="postdetails"><br/><br/>Post został pochwalony 1 raz (Jeśli uważasz, że ten post zasługuje na pochwałę, kliknij <a href="https://tzar.fora.pl/notice.php?m=approve&amp;u=1673&amp;p=83984">tutaj</a>)<br/><a href="https://tzar.fora.pl/posting.php?mode=replace&amp;p=83984&amp;t=5158">Przenieś ten post</a><br/><a href="https://tzar.fora.pl/posting.php?mode=insert&amp;p=83984&amp;t=5158">Wstaw post w tym temacie</a></span>
@@ -308,7 +354,6 @@ WoD 8.0 Remastered
 </tr>
 <tr>
 <td align="center" class="row1">
-
 <form action="https://tzar.fora.pl/posting.php" method="post" name="post" onsubmit="return checkForm(this)"><span class="genmed">
 <textarea class="post" cols="80" name="message" rows="8" wrap="virtual"></textarea><br/>
 <input name="attach_sig" type="hidden" value="1"/>
@@ -335,9 +380,6 @@ Wszystkie czasy w strefie EET (Europa)<br/>
 <div align="right" class="gensmall"><a href="http://www.fora.pl/?file=byelaw" target="_blank">Regulamin</a></div><div class="f__footer__shortcuts"><span class="shortcuts-title">Na skróty:</span><a class="shortcuts-link" href="/mapa-strony,c,21.html">GRAMY!!!</a><a class="shortcuts-link" href="/mapa-strony,c,6.html">Ogólne</a><a class="shortcuts-link" href="/mapa-strony,c,18.html">Jeden Gracz</a><a class="shortcuts-link" href="/mapa-strony,c,20.html">Wielu Graczy</a><a class="shortcuts-link" href="/mapa-strony,c,12.html">Off Topic</a><a class="shortcuts-link" href="/mapa-strony,c,16.html">Shout Box</a><a class="shortcuts-link" href="/mapa-strony,f,30.html">Archiwum</a><a class="shortcuts-link" href="/mapa-strony,f,25.html">Rozmowy na luzie</a><a class="shortcuts-link" href="/mapa-strony,f,124.html">Patch 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,33.html">Klany</a><a class="shortcuts-link" href="/mapa-strony,f,35.html">Kącik Fantasy</a><a class="shortcuts-link" href="/mapa-strony,f,29.html">Kampanie Użytkowników</a><a class="shortcuts-link" href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a><a class="shortcuts-link" href="/mapa-strony,f,74.html">Klany Nieaktywne</a><a class="shortcuts-link" href="/mapa-strony,f,102.html">Powtórki 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,163.html">Sesja 2</a><a class="shortcuts-link" href="/mapa-strony,f,173.html">Gra</a><a class="shortcuts-link" href="/mapa-strony,f,13.html">Informacje</a><a class="shortcuts-link" href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a><a class="shortcuts-link" href="/mapa-strony,f,156.html">Nacje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,185.html">Zakończone Turnieje 1.13b.</a><a class="shortcuts-link" href="/mapa-strony,f,2.html">Tzar: Ciężar Korony</a><a class="shortcuts-link" href="/mapa-strony,f,154.html">Turnieje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,71.html">Kampanie Nie Skończone</a><a class="shortcuts-link" href="/mapa-strony,f,77.html">Skargi, zażalenia i dyskusje odnośnie ostrzeżeń</a><a class="shortcuts-link" href="/mapa-strony,f,182.html">Vitnika</a><a class="shortcuts-link" href="/mapa-strony,f,97.html">1.13</a><a class="shortcuts-link" href="/mapa-strony,f,16.html">Dyskusje</a><a class="shortcuts-link" href="/mapa-strony,f,81.html">Dla Początkujących</a><a class="shortcuts-link" href="/mapa-strony,f,122.html">Patch 1.10 (1.11)</a></div>
 </td></tr></table></td></tr></table>
 <!-- google_ad_section_end -->
-
 <!-- Google tag (gtag.js) -->
-
-
 </body>
 </html>

@@ -9,14 +9,12 @@
 <meta content="tzar, ciezar korony, forum, gry strategiczne, rts" name="keywords"/>
 <meta content="INDEX,FOLLOW" name="robots"/>
 <meta content="2 days" name="revisit-after"/>
-
 <link href="/static/styles/fora.css" rel="stylesheet" type="text/css"/>
 <link href="/static/styles/cdn/tri/trizer-bnr.css" rel="stylesheet" type="text/css"/>
 <link href="/static/styles/cdn/tri/assets-trizer/css/style.css" rel="stylesheet"/>
 <link href="/static/styles/content/pl/gfx/favicon.ico" rel="shortcut icon"/>
 <meta content="text/css" http-equiv="Content-Style-Type"/>
 <link href="/static/styles/fiblack/fiblack.css" rel="stylesheet" type="text/css"/>
-
 </head>
 <body>
 <a id="top" name="top"></a>
@@ -25,7 +23,7 @@
 <td>
 <table border="0" cellpadding="0" cellspacing="0" class="topbkg" width="100%">
 <tr>
-<td><a href="/index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="110" src="default" title='Forum Karczma "U Cesarza" Strona Główna' width="600"/></a></td>
+<td><a href="/index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="97" src="/static/images/images/2025/01/21/logo_forum_o_tzarze_karczma_u_cesarsz.jpg" title='Forum Karczma "U Cesarza" Strona Główna' width="250"/></a></td>
 <td align="center" width="100%"> </td>
 </tr>
 </table>
@@ -42,10 +40,7 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
 <tr>
 <td>
-<div align="center">
-<!-- op02-Fora.pl_970x250_bill -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/5805225629" style="display:inline-block;width:970px;height:300px"></ins>
-</div>
+
 <table border="0" cellpadding="2" cellspacing="0" width="100%">
 <tr>
 <td class="maintitle" valign="top"> <a href="/mapy-i-inne-do-sciagniecia,15/edytor-troche-porad-i-wskazowek,3252.html">Edytor - trochę porad i wskazówek</a></td>
@@ -130,120 +125,164 @@ Wto 14:56, 26 Sty 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Jestem autorem mapy Wings Of Darkness - z tego co widze najbardziej zaawansowanej mapy do Tzara (pod względem reguł i rozwiązań w rozgrywce). Postanowiłem więc napisać parę porad odnośnie użytkowania edytora. Przedstawię wskazówki ogólne, jak i pare gotowych rozwiązań, które mogą się wam przydać.
+                Jestem autorem mapy Wings Of Darkness - z tego co widze najbardziej zaawansowanej mapy do Tzara (pod względem reguł i rozwiązań w rozgrywce). Postanowiłem więc napisać parę porad odnośnie użytkowania edytora. Przedstawię wskazówki ogólne, jak i pare gotowych rozwiązań, które mogą się wam przydać.
+
 <br/>
 <br/>
 <br/>
 <br/>
-1.Akcje i skutki konwersacji
+1.Akcje i skutki konwersacji
+
 <br/>
 <br/>
-W konwersacjach mamy warunki i wyniki, wielu z was na pewno z tego korzystało. Przedstawię, jak można używać ich z maksymalną skutecznością. Otóż, w pole "warunek" wpisać możemy warunek z reguł (np E0001), albo konkretne wyrażenie (np $dupa == 1). W wyniku niestety możemy wpisywać tylko wyrażenia, nie możemy podać nazwy akcji, która ma zostać wywołana (np A0001). I w tym miejscu musimy pamiętać o kilku sprawach:
+W konwersacjach mamy warunki i wyniki, wielu z was na pewno z tego korzystało. Przedstawię, jak można używać ich z maksymalną skutecznością. Otóż, w pole "warunek" wpisać możemy warunek z reguł (np E0001), albo konkretne wyrażenie (np $dupa == 1). W wyniku niestety możemy wpisywać tylko wyrażenia, nie możemy podać nazwy akcji, która ma zostać wywołana (np A0001). I w tym miejscu musimy pamiętać o kilku sprawach:
+
 <br/>
 <br/>
-Gdy chcemy stworzyć kilka warunków (np chcemy ustawić zmienną $jeden i $dwa), zapisujemy to tak: "$jeden = 1 ; $dwa = 1", czyli używamy ; zamiast &amp;&amp;. Znak &amp;&amp; użyty może być tylko w warunkach. 
+Gdy chcemy stworzyć kilka warunków (np chcemy ustawić zmienną $jeden i $dwa), zapisujemy to tak: "$jeden = 1 ; $dwa = 1", czyli używamy ; zamiast &amp;&amp;. Znak &amp;&amp; użyty może być tylko w warunkach. 
+
 <br/>
-(mi to przyspożyło sporo problemów, zapisałem wynik używając &amp;&amp;, i nie działał on)
+(mi to przyspożyło sporo problemów, zapisałem wynik używając &amp;&amp;, i nie działał on)
+
 <br/>
-Druga sprawa: chcemy, żeby po wybraniu frazy, gracz stracił np 500złota. Niektórzy by pewnie zrobili to w taki sposób: Wynik ustawia zmienną na 1, potem tworzy regułę, w warunku wpisuje $zmienna == 1, do akcji dodaje wyrażenie, i w nim "@setgold(1,@gold(1)-500)". A można prościej: Wpisujemy "@setgold(1,@gold(1)-100)" prosto w wynik frazy. Oszczędzamy jedną regułę, jedną akcję, i jedną zmienną (to ważne, w dalszej części tekstu uzasadnię to).
+Druga sprawa: chcemy, żeby po wybraniu frazy, gracz stracił np 500złota. Niektórzy by pewnie zrobili to w taki sposób: Wynik ustawia zmienną na 1, potem tworzy regułę, w warunku wpisuje $zmienna == 1, do akcji dodaje wyrażenie, i w nim "@setgold(1,@gold(1)-500)". A można prościej: Wpisujemy "@setgold(1,@gold(1)-100)" prosto w wynik frazy. Oszczędzamy jedną regułę, jedną akcję, i jedną zmienną (to ważne, w dalszej części tekstu uzasadnię to).
+
 <br/>
 <br/>
 <br/>
-2. Reguły
+2. Reguły
+
 <br/>
 <br/>
-Generalnie kulturę tworzenia reguł możemy uzależnić od ich ilości. Gdy jest ona niska, poniżej 500, możemy w zasadzie robić je jak chcemy. Gorzej jeżeli mamy ich dużo... W mojej mapie mam ponad 3000 reguł, akcji i warunków. Często musiałem do czegoś wracać, coś zmieniać. Dlatego musiałem stworzyć dobry system, pozwalający na odnalezienie wszystkiego. Kluczem jest odpowiednie nazywanie reguł, akcji i warunków. Najlepiej powiązać nazwy ze sobą. Mamy np regułę "respawn1", wtedy wszystkie akcje nazywamy "respawn1a", "respawn1b" itd, analogicznie warunki. Pozwala to na bardzo łatwą nawigację w regułach. Druga ważna sprawa, to ograniczanie ilości reguł, akcji, warunków, i zmiennych. Pomaga to w odnajdywaniu się w nich, oraz przede wszystkim zmniejsza obciążenie komputera. Zrobić to można wbrew pozorą bardzo łatwo. Ja w mojej mapie stosowałem kilka chwytów, i zmniejszyłem ilość reguł,akcji i warunków z około 5000-6000, do 3000. Należy odpowiednio nazwać akcje, które używane są częściej niż raz. U mnie były 4: Zachowaj regułę (nazwałem ją SAVE), opóźnij regułę(nazywałem ją OPx, gdzie x to była ilość sekund o którą akcja opóźniała), wyrażenie (tutaj w przypadku zabierania/dodawania surowców nazywałem Pay/rew_x_y, gdzie pay-zabierz, rew-daj, x - ilość, y - rodzaj surowca), oraz wyrażenie zwalniające zaznaczenie wszystkich jednostek (CLEAR_SELECTION). Teraz, gdy potrzebowałem np opóźnić jakąś regułę, to sprawdzałem czy mam już stosowną akcję, jeżeli tak, używałem jej ponownie - wbrew pozorom bardzo dużo na tym oszczędziłem: Mam około 300 respawnów, w każdym użyłem akcji SAVE, oraz OPx, co daje około 500-600 zaoszczędzonych akcji
+Generalnie kulturę tworzenia reguł możemy uzależnić od ich ilości. Gdy jest ona niska, poniżej 500, możemy w zasadzie robić je jak chcemy. Gorzej jeżeli mamy ich dużo... W mojej mapie mam ponad 3000 reguł, akcji i warunków. Często musiałem do czegoś wracać, coś zmieniać. Dlatego musiałem stworzyć dobry system, pozwalający na odnalezienie wszystkiego. Kluczem jest odpowiednie nazywanie reguł, akcji i warunków. Najlepiej powiązać nazwy ze sobą. Mamy np regułę "respawn1", wtedy wszystkie akcje nazywamy "respawn1a", "respawn1b" itd, analogicznie warunki. Pozwala to na bardzo łatwą nawigację w regułach. Druga ważna sprawa, to ograniczanie ilości reguł, akcji, warunków, i zmiennych. Pomaga to w odnajdywaniu się w nich, oraz przede wszystkim zmniejsza obciążenie komputera. Zrobić to można wbrew pozorą bardzo łatwo. Ja w mojej mapie stosowałem kilka chwytów, i zmniejszyłem ilość reguł,akcji i warunków z około 5000-6000, do 3000. Należy odpowiednio nazwać akcje, które używane są częściej niż raz. U mnie były 4: Zachowaj regułę (nazwałem ją SAVE), opóźnij regułę(nazywałem ją OPx, gdzie x to była ilość sekund o którą akcja opóźniała), wyrażenie (tutaj w przypadku zabierania/dodawania surowców nazywałem Pay/rew_x_y, gdzie pay-zabierz, rew-daj, x - ilość, y - rodzaj surowca), oraz wyrażenie zwalniające zaznaczenie wszystkich jednostek (CLEAR_SELECTION). Teraz, gdy potrzebowałem np opóźnić jakąś regułę, to sprawdzałem czy mam już stosowną akcję, jeżeli tak, używałem jej ponownie - wbrew pozorom bardzo dużo na tym oszczędziłem: Mam około 300 respawnów, w każdym użyłem akcji SAVE, oraz OPx, co daje około 500-600 zaoszczędzonych akcji
+
 <br/>
 <br/>
-3. Przykładowe rozwiązania:
+3. Przykładowe rozwiązania:
+
 <br/>
-  Omówię tutaj kilka przydatnych zagadnień, w formie gotowej do użycia
+  Omówię tutaj kilka przydatnych zagadnień, w formie gotowej do użycia
+
 <br/>
 <br/>
 <br/>
-I. Respawny
+I. Respawny
+
 <br/>
-a) respawn jednostek
+a) respawn jednostek
+
 <br/>
-   *tworzymy regułę respawn1
+   *tworzymy regułę respawn1
+
 <br/>
-   *tworzymy warunek respawn1: obiekt w obszarze (tutaj zaznaczamy obszar dwa-trzy razy większy niż ten, na którym mają się pojawiać potwory, ale zarazem taki, by nie wchodził na inne respawny), w typie jednostki wybieramy jaką chcemy respawnować, wybieramy gracza (np gracz <img alt="Cool" border="0" src="/static/images/images/smiles/icon_cool.gif"/>, i teraz uwaga: w ilości określamy, do ilu potworów naraz moze przebywać na respowisku, czyli określamy jego wielkość maksymalną. Zostawiamy w pozycji &gt;=.
+   *tworzymy warunek respawn1: obiekt w obszarze (tutaj zaznaczamy obszar dwa-trzy razy większy niż ten, na którym mają się pojawiać potwory, ale zarazem taki, by nie wchodził na inne respawny), w typie jednostki wybieramy jaką chcemy respawnować, wybieramy gracza (np gracz <img alt="Cool" border="0" src="/static/images/images/smiles/icon_cool.gif"/>, i teraz uwaga: w ilości określamy, do ilu potworów naraz moze przebywać na respowisku, czyli określamy jego wielkość maksymalną. Zostawiamy w pozycji &gt;=.
+
 <br/>
-   * tworzymy 3 akcje, SAVE, Opx (proponuję około 30sekund), i akcję respawn1 - utwórz obiekt. W typie wybieramy tę samą jednostkę i gracza, jak w warunku respawn 1, w ilości wpisujemy 1 (jeżeli wpiszemy np 2, to potwory będą się pojawiały po 2 naraz). Obszar tworzymy dość mały, to w nim pojawiały się będą potwory.
+   * tworzymy 3 akcje, SAVE, Opx (proponuję około 30sekund), i akcję respawn1 - utwórz obiekt. W typie wybieramy tę samą jednostkę i gracza, jak w warunku respawn 1, w ilości wpisujemy 1 (jeżeli wpiszemy np 2, to potwory będą się pojawiały po 2 naraz). Obszar tworzymy dość mały, to w nim pojawiały się będą potwory.
+
 <br/>
-  *wklejamy akcje do reguły, i wpisujemy w warunku "!respawn1" (pamiętamy o !)
+  *wklejamy akcje do reguły, i wpisujemy w warunku "!respawn1" (pamiętamy o !)
+
 <br/>
 <br/>
 <br/>
-Jak to działa: Jeżeli w obszarze NIE będzie tylu lub potworów, jak ustaliliśmy w warunku, reguła odliczy wskazaną ilość czasu, i stworzy jedną jednostkę. Jeżeli liczba będzie się zgadzała z tą w warunku, algorytm zatrzyma się, jeżeli nie - będzie znowu czekał określoną ilość czasu, i stworzy kolejną jednostkę. Dzięki powiększeniu obszaru w regule, w stosunku do tego w akcji, potwory nie będą się tworzyłym gdy tylko poprzednie ruszą się z miejsca.
+Jak to działa: Jeżeli w obszarze NIE będzie tylu lub potworów, jak ustaliliśmy w warunku, reguła odliczy wskazaną ilość czasu, i stworzy jedną jednostkę. Jeżeli liczba będzie się zgadzała z tą w warunku, algorytm zatrzyma się, jeżeli nie - będzie znowu czekał określoną ilość czasu, i stworzy kolejną jednostkę. Dzięki powiększeniu obszaru w regule, w stosunku do tego w akcji, potwory nie będą się tworzyłym gdy tylko poprzednie ruszą się z miejsca.
+
 <br/>
 <br/>
 <br/>
-    b)respawn budynków
+    b)respawn budynków
+
 <br/>
-      Wszystko robimy tak samo, lecz w warunku wpisujemy zawsze 1, oraz pole akcji zawężamy do jednego pola.
+      Wszystko robimy tak samo, lecz w warunku wpisujemy zawsze 1, oraz pole akcji zawężamy do jednego pola.
+
 <br/>
-     *tworzymy nową regułę, w warunku wpisujemy 1, dodajemy do niej akcje: SAVE, Set_budynki (ustaw właściwości obiektu, zaznaczamy "budynki", i wybieramy graczy, w pole WYRAŻENIE wpisujemy "@build() "
+     *tworzymy nową regułę, w warunku wpisujemy 1, dodajemy do niej akcje: SAVE, Set_budynki (ustaw właściwości obiektu, zaznaczamy "budynki", i wybieramy graczy, w pole WYRAŻENIE wpisujemy "@build() "
+
 <br/>
 <br/>
-Jak to działa: Tak samo jak poprzedni respawn. Jednak bez dodatkowej reguły, budynki tworzą się jako place budowy, a nie zbudowane. Więc ta druga reguła automatycznie zakańcza budowę wszystkich budynków, co pozwala robić np respawny wierz
+Jak to działa: Tak samo jak poprzedni respawn. Jednak bez dodatkowej reguły, budynki tworzą się jako place budowy, a nie zbudowane. Więc ta druga reguła automatycznie zakańcza budowę wszystkich budynków, co pozwala robić np respawny wierz
+
 <br/>
 <br/>
 <br/>
-II. Potwory dające złoto po śmierci
+II. Potwory dające złoto po śmierci
+
 <br/>
 <br/>
 <br/>
-    Jeżeli chcesz, żeby potwór dawał po śmierci złoto lub inne zasoby, zrób tak:
+    Jeżeli chcesz, żeby potwór dawał po śmierci złoto lub inne zasoby, zrób tak:
+
 <br/>
-    *Regułę add_gold_szkielet (lub inny potwór)
+    *Regułę add_gold_szkielet (lub inny potwór)
+
 <br/>
-    *Warunek add_gold_szkielet - obiekt zniszczony, typ szkielet, ilość "$szkielet + 1", wybieramy graczy, których szkielety mają dawać Ci złoto
+    *Warunek add_gold_szkielet - obiekt zniszczony, typ szkielet, ilość "$szkielet + 1", wybieramy graczy, których szkielety mają dawać Ci złoto
+
 <br/>
-    *akcję Rew10 - wyrażenie @setgold(1,@gold(1)+10)
+    *akcję Rew10 - wyrażenie @setgold(1,@gold(1)+10)
+
 <br/>
-    *akcję gold_szkielet_zmienna - wyrażenie. Wpisujemy w nim "$szkielet = $szkielet + 1"
+    *akcję gold_szkielet_zmienna - wyrażenie. Wpisujemy w nim "$szkielet = $szkielet + 1"
+
 <br/>
-    *akcję SAVE
+    *akcję SAVE
+
 <br/>
-    *wklejamy wszystkie akcje do reguły, jako warunek wpisujemy "add_gold_szkielet"
+    *wklejamy wszystkie akcje do reguły, jako warunek wpisujemy "add_gold_szkielet"
+
 <br/>
 <br/>
 <br/>
-Jak to działa: dzięki zastosowaniu zmiennej w ilości w warunku, możliwe jest stworzenie tego wszystkiego jako jednej reguły. Możesz ją edytować na rozmaite sposoby:
+Jak to działa: dzięki zastosowaniu zmiennej w ilości w warunku, możliwe jest stworzenie tego wszystkiego jako jednej reguły. Możesz ją edytować na rozmaite sposoby:
+
 <br/>
-*aby zmienić potwora jakiego dotyczy, zmień jego typ w warunku. Tam też możesz zmienić gracza, którego potwory po śmierci dają złoto
+*aby zmienić potwora jakiego dotyczy, zmień jego typ w warunku. Tam też możesz zmienić gracza, którego potwory po śmierci dają złoto
+
 <br/>
-*aby wszystkie jednostki danego gracza dawały złoto, wybierz "jednostki", lub "jednostki bojowe"
+*aby wszystkie jednostki danego gracza dawały złoto, wybierz "jednostki", lub "jednostki bojowe"
+
 <br/>
-*ilość złota jaką dostaje gracz, jest definiowana przez pogrubioną liczbę - @setgold(1,@gold(1)+<span style="font-weight:bold">10</span>)
+*ilość złota jaką dostaje gracz, jest definiowana przez pogrubioną liczbę - @setgold(1,@gold(1)+<span style="font-weight:bold">10</span>)
+
 <br/>
-*numer gracza, jaki otrzymuje złoto, jest definiowany przez obie pogrubione liczby @setgold(<span style="font-weight:bold">1</span>,@gold(<span style="font-weight:bold">1</span>)+10)  (liczby mogą być różne, akcja działa w następujacy sposób: ustawia złoto gracza okreslonego pierwszą pogrubioną cyfrą, na złoto gracza pogrubionego drugą cyfrą, plus ta trzecia liczba. Jeżeli obaj gracze są jednakowi, wtedy poprostu dodaje złoto
+*numer gracza, jaki otrzymuje złoto, jest definiowany przez obie pogrubione liczby @setgold(<span style="font-weight:bold">1</span>,@gold(<span style="font-weight:bold">1</span>)+10)  (liczby mogą być różne, akcja działa w następujacy sposób: ustawia złoto gracza okreslonego pierwszą pogrubioną cyfrą, na złoto gracza pogrubionego drugą cyfrą, plus ta trzecia liczba. Jeżeli obaj gracze są jednakowi, wtedy poprostu dodaje złoto
+
 <br/>
-*możesz zmienić zasób, jaki jest dodawany: @set<span style="font-weight:bold">gold</span>(1,@gold(1)+<span style="font-weight:bold">10</span>) - zamiast gold, może być: food, wood, stone
+*możesz zmienić zasób, jaki jest dodawany: @set<span style="font-weight:bold">gold</span>(1,@gold(1)+<span style="font-weight:bold">10</span>) - zamiast gold, może być: food, wood, stone
+
 <br/>
 <br/>
-III. Sklepy
+III. Sklepy
+
 <br/>
 <br/>
-   Zakładam że wiesz, jak zrobić konwersację, oraz jak ujawniać obiekty, więc zajmiemy się samym płaceniem
+   Zakładam że wiesz, jak zrobić konwersację, oraz jak ujawniać obiekty, więc zajmiemy się samym płaceniem
+
 <br/>
 <br/>
-   *tworzysz frazę początkową konwersacji "Co chcesz kupić?"
+   *tworzysz frazę początkową konwersacji "Co chcesz kupić?"
+
 <br/>
-   *tworzysz frazę "wyjście"
+   *tworzysz frazę "wyjście"
+
 <br/>
-   *tworzysz frazę "miecz" - obie frazy są kontynuacją frazy 1
+   *tworzysz frazę "miecz" - obie frazy są kontynuacją frazy 1
+
 <br/>
-   *w frazie miecz wpisujesz w warunku "@gold(1) &gt;= 100"
+   *w frazie miecz wpisujesz w warunku "@gold(1) &gt;= 100"
+
 <br/>
-   * w wyniku tej samej frazy wpisujesz "@setgold(1,@gold(1)-100) ; $ujawnijmiecz = 1"
+   * w wyniku tej samej frazy wpisujesz "@setgold(1,@gold(1)-100) ; $ujawnijmiecz = 1"
+
 <br/>
 <br/>
-   *tworzysz regułę dla zmiennej ujawnijmiecz, i ujawniasz go, gotowe
+   *tworzysz regułę dla zmiennej ujawnijmiecz, i ujawniasz go, gotowe
+
 <br/>
 <br/>
-Jak to działa: warunek sprawdza, czy gracz ma conajmniej 100złota (cena miecza), warunek odejmuje 100złota, i ujawnia miecz. Fraza "wyjście" jest niezbędna: gdyby gracz miał mniej niż 100złota, konwersacja mogłaby się zaciąć, zostawiając gracza z zablokowanym widokiem. Warunek i wynik możesz edytować tak, jak to opisałem w punkcie II
+Jak to działa: warunek sprawdza, czy gracz ma conajmniej 100złota (cena miecza), warunek odejmuje 100złota, i ujawnia miecz. Fraza "wyjście" jest niezbędna: gdyby gracz miał mniej niż 100złota, konwersacja mogłaby się zaciąć, zostawiając gracza z zablokowanym widokiem. Warunek i wynik możesz edytować tak, jak to opisałem w punkcie II
+
 <br/>
 <br/>
 <br/>
@@ -298,7 +337,8 @@ Wto 20:10, 26 Sty 2010</td>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>firefly napisał:</strong></span></td> </tr> <tr> <td class="quote">Znak &amp;&amp; użyty może być tylko w warunkach.</td> </tr> </table>
 <br/>
 <br/>
-Gwoli ścisłości pozwolę sobie sprostować tą informację. Znak &amp;&amp; może być użyty w dowolnych wyrażeniach, aczkolwiek faktycznie nie jako łączenie niezależnych wyrażeń. W przypadku wyników konwersacji i wyrażeń w akcjach może on posłużyć do tworzenia wyrażeń warunkowych, co też pozwala zredukować ilość reguł w mapie. Na przykład:
+Gwoli ścisłości pozwolę sobie sprostować tą informację. Znak &amp;&amp; może być użyty w dowolnych wyrażeniach, aczkolwiek faktycznie nie jako łączenie niezależnych wyrażeń. W przypadku wyników konwersacji i wyrażeń w akcjach może on posłużyć do tworzenia wyrażeń warunkowych, co też pozwala zredukować ilość reguł w mapie. Na przykład:
+
 <br/>
 <table align="center" border="0" cellpadding="3" cellspacing="1" width="90%"> <tr> <td><span class="genmed"><strong>Kod:</strong></span></td> </tr> <tr> <td class="code">$zmienna = ($a&lt;1 &amp;&amp; $b==0)*1 + ($a&gt;=1 || $b!=0)*2</td> </tr> </table>
 <br/>
@@ -321,55 +361,7 @@ Powyższe wyrażenie przypisze do $zmienna wartość 1, jeśli $a jest mniejsze 
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-2">
-<tr>
-<td class="row1 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-2" name="optS-2"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row1 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/mapy-i-inne-do-sciagniecia,15/edytor-troche-porad-i-wskazowek,3252.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 21:48, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S1 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/7281933509" style="display:inline-block;width:336px;height:280px"></ins>
-
-<!-- op02-Fora.pl_S2 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/8758641389" style="display:inline-block;width:336px;height:280px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row1 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row1" rowspan="2" valign="top">
 <span class="name"><a id="58303" name="58303"></a><strong><span style="color: #009933">firefly</span></strong></span><br/>
@@ -398,165 +390,222 @@ Nie 14:28, 04 Lip 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Jako że pomagam użotkownikowi "Nathaniel125 " w robieniu reguł, do jego nowej mapy, postanowiłem popisać trochę w tym temacie, aby ułatwić innym tworzenie mapek na wysokim poziomie. Więc dzisiaj dodam kolejne kilka rozwiązań
+                Jako że pomagam użotkownikowi "Nathaniel125 " w robieniu reguł, do jego nowej mapy, postanowiłem popisać trochę w tym temacie, aby ułatwić innym tworzenie mapek na wysokim poziomie. Więc dzisiaj dodam kolejne kilka rozwiązań
+
 <br/>
 <br/>
 <br/>
-1. RESPAWN POTĘŻNIEJSZYCH JEDNOSTEK NIŻ NORMALNE--------
+1. RESPAWN POTĘŻNIEJSZYCH JEDNOSTEK NIŻ NORMALNE--------
+
 <br/>
 <br/>
-Np chcemy zrobić respawn orków, ale takich o mocniejszym ataku i obronie - jak to zrobić? 
+Np chcemy zrobić respawn orków, ale takich o mocniejszym ataku i obronie - jak to zrobić? 
+
 <br/>
-* Zaczynamy od wyznaczenia jednego królestwa, które będzie reprezentowało mocniejsze potwory (w Wings Of Darkness były trzy królestwa wroga: czarny - potwory normalne, pomarańczowy - potwory potężniejsze, fioletowy - najmocniejsze)
+* Zaczynamy od wyznaczenia jednego królestwa, które będzie reprezentowało mocniejsze potwory (w Wings Of Darkness były trzy królestwa wroga: czarny - potwory normalne, pomarańczowy - potwory potężniejsze, fioletowy - najmocniejsze)
+
 <br/>
-* Robimy respawn odpowiedniego potwora, odpowiedniego gracza (patrz mój pierwszy post w tym temacie)
+* Robimy respawn odpowiedniego potwora, odpowiedniego gracza (patrz mój pierwszy post w tym temacie)
+
 <br/>
-*robimy nową regułę
+*robimy nową regułę
+
 <br/>
 <br/>
-Warunek: 1
+Warunek: 1
+
 <br/>
 <br/>
-Akcja: Save, Ustaw właściwoście obiektu [wybieramy odpowiedniego potwora i gracza, w wyrażeniu wpisujemy $attack = xxx, $defence = xxx] W miejsca xxx wpisujemy jaki atak i obronę ma mieć nasz nowy potwór
+Akcja: Save, Ustaw właściwoście obiektu [wybieramy odpowiedniego potwora i gracza, w wyrażeniu wpisujemy $attack = xxx, $defence = xxx] W miejsca xxx wpisujemy jaki atak i obronę ma mieć nasz nowy potwór
+
 <br/>
 <br/>
 <br/>
 <br/>
-2. REGENERACJA POSTACI -----------------------------------------
+2. REGENERACJA POSTACI -----------------------------------------
+
 <br/>
 <br/>
- * Reguła I
+ * Reguła I
+
 <br/>
 <br/>
-   Warunek: Not_full_hp
+   Warunek: Not_full_hp
+
 <br/>
 <br/>
-   Akcja: Save, Op<span style="color:red">x</span>s, Regeneration
+   Akcja: Save, Op<span style="color:red">x</span>s, Regeneration
+
 <br/>
 <br/>
-  * Reguła II
+  * Reguła II
+
 <br/>
 <br/>
-   Warunek: Over_hp
+   Warunek: Over_hp
+
 <br/>
 <br/>
-   Akcja: save, Full_hp
+   Akcja: save, Full_hp
+
 <br/>
 <br/>
 <br/>
-Opis warunków:
+Opis warunków:
+
 <br/>
-Not_full_hp - wyrażenie do obiektu, zaznaczamy wszystkie postacie, które mają mieć zdolność regeneracji, i w okienku wyrażenie wpisujemy $health &lt;maxhealth&gt; $maxhealth
+Not_full_hp - wyrażenie do obiektu, zaznaczamy wszystkie postacie, które mają mieć zdolność regeneracji, i w okienku wyrażenie wpisujemy $health &lt;maxhealth&gt; $maxhealth
+
 <br/>
 <br/>
-W obu warunkach zaznaczamy "którykolwiek"
+W obu warunkach zaznaczamy "którykolwiek"
+
 <br/>
 <br/>
-Opis Akcji:
+Opis Akcji:
+
 <br/>
-   Save- zachowaj regułę
+   Save- zachowaj regułę
+
 <br/>
-   Op<span style="color:red">x</span>s - Opóźnij, ustawiamy tyle sekund, co ile postać ma się leczyć (i w nazwie zamiast czerwonego x wpisujemy ilość sekund)
+   Op<span style="color:red">x</span>s - Opóźnij, ustawiamy tyle sekund, co ile postać ma się leczyć (i w nazwie zamiast czerwonego x wpisujemy ilość sekund)
+
 <br/>
-   regeneration - ustaw właściwości obiektu, zaznaczamy wszystkie jednostki, których użyliśmy w naszych warunkach, w wyrażeniu wpisujemy $health = $health + <span style="color:red">x</span>     &lt;- w miejsce czerwonego x wpisujemy, ile życia ma przybywać postaci
+   regeneration - ustaw właściwości obiektu, zaznaczamy wszystkie jednostki, których użyliśmy w naszych warunkach, w wyrażeniu wpisujemy $health = $health + <span style="color:red">x</span>     &lt;- w miejsce czerwonego x wpisujemy, ile życia ma przybywać postaci
+
 <br/>
-   full_hp - tak jak powyżej, ale wpisujemy $health = $maxhealth
+   full_hp - tak jak powyżej, ale wpisujemy $health = $maxhealth
+
 <br/>
 <br/>
-W akcjach zaznaczamy "wszyscy"
+W akcjach zaznaczamy "wszyscy"
+
 <br/>
 <br/>
 <br/>
-UWAGA: Naraz powinna być aktywna tylko jedna postać, która się regeneruje. Ten podpunkt nie powinien tyczyć się większej ilości jednostek, gdyż po prostu nie będzie to dobrze działać. Te kilka jednostek w warunkach i akcjach dotyczy map z wyborem postaci, itd
+UWAGA: Naraz powinna być aktywna tylko jedna postać, która się regeneruje. Ten podpunkt nie powinien tyczyć się większej ilości jednostek, gdyż po prostu nie będzie to dobrze działać. Te kilka jednostek w warunkach i akcjach dotyczy map z wyborem postaci, itd
+
 <br/>
 <br/>
 <br/>
 <br/>
 <br/>
-3. UMIEJĘTNOŚĆ SPECJALNA ------------------------------------
+3. UMIEJĘTNOŚĆ SPECJALNA ------------------------------------
+
 <br/>
-   Czyli to, co było w WoD wyjątkowego:) Na początek polecam zrobić "przycisk" do umiejętności, tak jak to miało miejsce w WoD (chociaż umiejętności można również wywoływać konwersacją)
+   Czyli to, co było w WoD wyjątkowego:) Na początek polecam zrobić "przycisk" do umiejętności, tak jak to miało miejsce w WoD (chociaż umiejętności można również wywoływać konwersacją)
+
 <br/>
 <br/>
-   *Robimy regułę aktywującą umiejętność
+   *Robimy regułę aktywującą umiejętność
+
 <br/>
 <br/>
-Warunek: Click &amp;&amp; $skill == 1 &amp;&amp; $cooldown == 0
+Warunek: Click &amp;&amp; $skill == 1 &amp;&amp; $cooldown == 0
+
 <br/>
 <br/>
-Akcja: Save, Wyrażenie: $cooldown = 1 ; $skillison = 1, Clear_selection, msg1, skill_engine
+Akcja: Save, Wyrażenie: $cooldown = 1 ; $skillison = 1, Clear_selection, msg1, skill_engine
+
 <br/>
 <br/>
-   *Reguła II - to będzie reguła odpowiedzialna za "mijanie" naszej umiejętności
+   *Reguła II - to będzie reguła odpowiedzialna za "mijanie" naszej umiejętności
+
 <br/>
 <br/>
-   Warunek: $skillison == 1
+   Warunek: $skillison == 1
+
 <br/>
 <br/>
-   Akcja: Save, op<span style="color:red">x</span>s, skill_undo, msg2, wyrażenie: $skillison = 0
+   Akcja: Save, op<span style="color:red">x</span>s, skill_undo, msg2, wyrażenie: $skillison = 0
+
 <br/>
 <br/>
 <br/>
-  *Reguła III - ta reguła określa cooldown umiejętności, czyli ile czasu musi minąć przed jej ponownym użyciem
+  *Reguła III - ta reguła określa cooldown umiejętności, czyli ile czasu musi minąć przed jej ponownym użyciem
+
 <br/>
 <br/>
-     Warunek: $cooldown == 1
+     Warunek: $cooldown == 1
+
 <br/>
 <br/>
-    Akcja: Save, Op <span style="color:red">y</span>s, Wyrażenie: $cooldown = 0, msg3
+    Akcja: Save, Op <span style="color:red">y</span>s, Wyrażenie: $cooldown = 0, msg3
+
 <br/>
 <br/>
 <br/>
 <br/>
-Objaśnienie warunków:
+Objaśnienie warunków:
+
 <br/>
-  click - Wyrażenie do obiektu [ Zaznaczamy nasz przycisk, a w wyrażeniu wpisujemy $isselected == 1]
+  click - Wyrażenie do obiektu [ Zaznaczamy nasz przycisk, a w wyrażeniu wpisujemy $isselected == 1]
+
 <br/>
 <br/>
-Objaśnienie akcji:
+Objaśnienie akcji:
+
 <br/>
-  Clear_selection - wyrażenie: @clearselection()
+  Clear_selection - wyrażenie: @clearselection()
+
 <br/>
-  Skill_engine - ustaw właściwości obiektu, tutaj zaznaczamy jednostki, na które umiejętność działa. Co do wyrażenia: patrz punkt UWAGA (niżej)
+  Skill_engine - ustaw właściwości obiektu, tutaj zaznaczamy jednostki, na które umiejętność działa. Co do wyrażenia: patrz punkt UWAGA (niżej)
+
 <br/>
-  Skill_undo - JW
+  Skill_undo - JW
+
 <br/>
-  Msg1 - wyślij wiadomość - treść wiadomości informująca, że zdolność została uzyta
+  Msg1 - wyślij wiadomość - treść wiadomości informująca, że zdolność została uzyta
+
 <br/>
-  Msg2 - JW, treść wiadomości informująca, że umiejętność się wyczerpała
+  Msg2 - JW, treść wiadomości informująca, że umiejętność się wyczerpała
+
 <br/>
-  Msg3 - JW, treść informująca, że zdolność może być użyta ponownie
+  Msg3 - JW, treść informująca, że zdolność może być użyta ponownie
+
 <br/>
- OpXs - opóźnij, tutaj określamy czas działania naszej umiejętności
+ OpXs - opóźnij, tutaj określamy czas działania naszej umiejętności
+
 <br/>
- OpYs - JW, tutaj określamy czas cooldownu
+ OpYs - JW, tutaj określamy czas cooldownu
+
 <br/>
 <br/>
 <br/>
-UWAGA: To jest uniwersalny silnik wywołujący umiejętności, możemy na nim zbudować najróżniejsze skille. W wyrażeniu sklii_engine wpisujemy co ma dawać umiejętność, oto kilka przykładów:
+UWAGA: To jest uniwersalny silnik wywołujący umiejętności, możemy na nim zbudować najróżniejsze skille. W wyrażeniu sklii_engine wpisujemy co ma dawać umiejętność, oto kilka przykładów:
+
 <br/>
-$attack = $attack + x   Zwiększa atak o x
+$attack = $attack + x   Zwiększa atak o x
+
 <br/>
-$defence = $defence + x  Zwiększa obronę o x
+$defence = $defence + x  Zwiększa obronę o x
+
 <br/>
-$health = $health + x   Leczy nam x życia (może być leczone powyżej maksymalnego życia)
+$health = $health + x   Leczy nam x życia (może być leczone powyżej maksymalnego życia)
+
 <br/>
-$health = $maxhealth   Mamy pełne życie
+$health = $maxhealth   Mamy pełne życie
+
 <br/>
 <br/>
-W skill_undo określamy, co się dzieje, gdy umiejętność przemija. Więc jeżeli dodaliśmy np x ataku i obrony, to teraz nalezy je odjąć.
+W skill_undo określamy, co się dzieje, gdy umiejętność przemija. Więc jeżeli dodaliśmy np x ataku i obrony, to teraz nalezy je odjąć.
+
 <br/>
 <br/>
-Jeżeli chcemy zrobić zdolność leczenia, wtedy reguła II nas nie dotyczy (leczenie nie przemija), natomiast do warunku w regule I dodajemy "not_full_hp" (patrz punkt o regeneracji), przez co umiejętność się nie aktywuje przy pełnym życiu.
+Jeżeli chcemy zrobić zdolność leczenia, wtedy reguła II nas nie dotyczy (leczenie nie przemija), natomiast do warunku w regule I dodajemy "not_full_hp" (patrz punkt o regeneracji), przez co umiejętność się nie aktywuje przy pełnym życiu.
+
 <br/>
 <br/>
-Jeżeli nie chcemy aby leczenie mogło nas uleczyć powyżej max hp, robimy dodatkową regułę, taką jak Reguła II w punkcie o regeneracji. W następnym punkcie omówię tworzenie umiejętności przywołujących.
+Jeżeli nie chcemy aby leczenie mogło nas uleczyć powyżej max hp, robimy dodatkową regułę, taką jak Reguła II w punkcie o regeneracji. W następnym punkcie omówię tworzenie umiejętności przywołujących.
+
 <br/>
 <br/>
-Na bazie tego silnika możemy stworzyć umiejętność, która przez x sekund regeneruje nam życie. Wystarczy zrobić reguły z obu powyższych punktów, przy czym do warunku reguły I z punktu o regeneracji, dokleić warunek $skillison, wywalić akcje Skill_engine i skill_undo - wtedy regeneracja będzie działać tylko po aktywowaniu umiejętności, i przez czas ustawiony w regule II tego punktu
+Na bazie tego silnika możemy stworzyć umiejętność, która przez x sekund regeneruje nam życie. Wystarczy zrobić reguły z obu powyższych punktów, przy czym do warunku reguły I z punktu o regeneracji, dokleić warunek $skillison, wywalić akcje Skill_engine i skill_undo - wtedy regeneracja będzie działać tylko po aktywowaniu umiejętności, i przez czas ustawiony w regule II tego punktu
+
 <br/>
 <br/>
-Zmienna $skill == 1 to punkt nieobowiązkowy - jeżeli postać ma dostępną umiejętność od samego początku gry, wywalamy tą zmienną z warunku. Jeżeli zaś postać musi się w pewnym momencie nauczyć tej zdolności, wtedy w odpowiednim momencie wklejamy wyrażenie $skill = 1, i od tego momentu można używać zdolności
+Zmienna $skill == 1 to punkt nieobowiązkowy - jeżeli postać ma dostępną umiejętność od samego początku gry, wywalamy tą zmienną z warunku. Jeżeli zaś postać musi się w pewnym momencie nauczyć tej zdolności, wtedy w odpowiednim momencie wklejamy wyrażenie $skill = 1, i od tego momentu można używać zdolności
+
 <br/>
 <br/>
 <br/>
@@ -625,52 +674,7 @@ Nie 20:15, 04 Lip 2010</td>
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-4">
-<tr>
-<td class="row1 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-4" name="optS-4"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row1 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/mapy-i-inne-do-sciagniecia,15/edytor-troche-porad-i-wskazowek,3252.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 21:48, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S3 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/1235349269" style="display:inline-block;width:750px;height:200px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row1 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row1" rowspan="2" valign="top">
 <span class="name"><a id="58318" name="58318"></a><strong><span style="color: #009933">firefly</span></strong></span><br/>
@@ -698,92 +702,121 @@ Nie 22:47, 04 Lip 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Mi wymyślenie, przetestowanie i dopracowanie tych wszystkich rozwiązań zajęło naprawdę długo, dlatego zamieszczam je tutaj, aby umożliwić wam wszystkim zrobienie porządnej mapy (pod względem technicznym). Może ktoś to doceni:P Daję kolejne obiecane punkty
+                Mi wymyślenie, przetestowanie i dopracowanie tych wszystkich rozwiązań zajęło naprawdę długo, dlatego zamieszczam je tutaj, aby umożliwić wam wszystkim zrobienie porządnej mapy (pod względem technicznym). Może ktoś to doceni:P Daję kolejne obiecane punkty
+
 <br/>
 <br/>
 <br/>
-1. Mikstury--------------------------------------------------------------------
+1. Mikstury--------------------------------------------------------------------
+
 <br/>
 <br/>
-Robimy je analogicznie jak umiejętności (patrz powyżej), czyli robimy do nich przycisk. Aby ilość mikstur była graczowi znana, polecam oznaczenie ich przez jeden z zasobów (u mnie jest to żywność)
+Robimy je analogicznie jak umiejętności (patrz powyżej), czyli robimy do nich przycisk. Aby ilość mikstur była graczowi znana, polecam oznaczenie ich przez jeden z zasobów (u mnie jest to żywność)
+
 <br/>
 <br/>
-Reguła I
+Reguła I
+
 <br/>
 <br/>
-Warunek: Click (patrz powyżej) &amp;&amp; @food(1) &gt;= 1 &amp;&amp; $cooldown == 0
-<br/>
-<br/>
-<br/>
-Akcje: Heal, pay_1_food, Wyrażenie: $cooldown = 1, msg1, save, Clear_selection
-<br/>
-<br/>
-<br/>
-Reguła II
-<br/>
-<br/>
-Warunek: $cooldown == 1
-<br/>
-<br/>
-Akcje: OpXs, Wyrażenie: $cooldown = 0, save, msg2
+Warunek: Click (patrz powyżej) &amp;&amp; @food(1) &gt;= 1 &amp;&amp; $cooldown == 0
+
 <br/>
 <br/>
 <br/>
-<br/>
-Opis Akcji:
-<br/>
-heal - ustaw własciwości obiektu, zaznaczamy postać gracza, i wpisujemy $health = $health + xxx , lub $health = $maxhealth (gdy ma nas leczyć do 100%hp)
-<br/>
-pay_1_food - wyrażenie, @setfood(1,@food(1)-1)
-<br/>
-msg1 - wyślij wiadomość, treść informująca o użyciu mikstury
-<br/>
-msg2 - wyślij wiadomość, treść informująca o możliwości ponownego uzycia mikstury
-<br/>
-Opxs - opóźnij, tutaj określamy czas trwania cooldownu
+Akcje: Heal, pay_1_food, Wyrażenie: $cooldown = 1, msg1, save, Clear_selection
+
 <br/>
 <br/>
-Pozostałe akcje: patrz powyżej
+<br/>
+Reguła II
+
 <br/>
 <br/>
-Uwaga: Zalecam dorobić jeszcze regułę II z punktu o regeneracji
+Warunek: $cooldown == 1
+
+<br/>
+<br/>
+Akcje: OpXs, Wyrażenie: $cooldown = 0, save, msg2
+
 <br/>
 <br/>
 <br/>
 <br/>
-2. Skrzynki --------------------------------------------------------------
+Opis Akcji:
+
+<br/>
+heal - ustaw własciwości obiektu, zaznaczamy postać gracza, i wpisujemy $health = $health + xxx , lub $health = $maxhealth (gdy ma nas leczyć do 100%hp)
+
+<br/>
+pay_1_food - wyrażenie, @setfood(1,@food(1)-1)
+
+<br/>
+msg1 - wyślij wiadomość, treść informująca o użyciu mikstury
+
+<br/>
+msg2 - wyślij wiadomość, treść informująca o możliwości ponownego uzycia mikstury
+
+<br/>
+Opxs - opóźnij, tutaj określamy czas trwania cooldownu
+
 <br/>
 <br/>
-Skrzynki mogą być każdym przedmiotem, jaki postać może podnieść. Ja używałem kamieni. Kiedy ustawimy skrzynkę w odpowiednim miejscu, robimy następujące reguły
+Pozostałe akcje: patrz powyżej
+
 <br/>
 <br/>
-Reguła I
-<br/>
-<br/>
-Warunek: Chest1 
-<br/>
-<br/>
-Akcja: rewards, chest1, msg
-<br/>
-<br/>
-<br/>
-<br/>
-Opis warunków: 
-<br/>
-chest1 - obiekt w zasobniku, tutaj zaznaczamy skrzynkę, zasobnik ustalamy w zależności kto ma mieć możliwość podnoszenia skrzynek
-<br/>
-<br/>
-Opis AkcjiL
-<br/>
-Rewards - Patrz punkt Uwaga (poniżej)
-<br/>
-chest1 - usuń obiekt -&gt; skrzynka
-<br/>
-msg - wyślij wiadomość, treść informująca co znaleźliśmy
+Uwaga: Zalecam dorobić jeszcze regułę II z punktu o regeneracji
+
 <br/>
 <br/>
 <br/>
-UWAGA: Zawartość skrzynki może być naprawdę przeróżna. Może zawierać przedmioty, zasoby, oraz np bonusy do statystyk. W zależności od tego, co chcemy osiągnąć, używamy odpowiednich akcji (w przypadku bonusów, używamy akcji ustaw właściwości obiektu, i wpisujemy $attack = $ attack + xx ; $defence = $defence + xx itp), jeżeli chcemy dodawać zasoby, używamy akcji typu @setgold(1,@gold(1)+10) (patrz pierwszy post tego tematu). W przypadku przedmiotów, najlepiej użyć akcji ujawnij obiekt
+<br/>
+2. Skrzynki --------------------------------------------------------------
+
+<br/>
+<br/>
+Skrzynki mogą być każdym przedmiotem, jaki postać może podnieść. Ja używałem kamieni. Kiedy ustawimy skrzynkę w odpowiednim miejscu, robimy następujące reguły
+
+<br/>
+<br/>
+Reguła I
+
+<br/>
+<br/>
+Warunek: Chest1 
+
+<br/>
+<br/>
+Akcja: rewards, chest1, msg
+
+<br/>
+<br/>
+<br/>
+<br/>
+Opis warunków: 
+
+<br/>
+chest1 - obiekt w zasobniku, tutaj zaznaczamy skrzynkę, zasobnik ustalamy w zależności kto ma mieć możliwość podnoszenia skrzynek
+
+<br/>
+<br/>
+Opis AkcjiL
+
+<br/>
+Rewards - Patrz punkt Uwaga (poniżej)
+
+<br/>
+chest1 - usuń obiekt -&gt; skrzynka
+
+<br/>
+msg - wyślij wiadomość, treść informująca co znaleźliśmy
+
+<br/>
+<br/>
+<br/>
+UWAGA: Zawartość skrzynki może być naprawdę przeróżna. Może zawierać przedmioty, zasoby, oraz np bonusy do statystyk. W zależności od tego, co chcemy osiągnąć, używamy odpowiednich akcji (w przypadku bonusów, używamy akcji ustaw właściwości obiektu, i wpisujemy $attack = $ attack + xx ; $defence = $defence + xx itp), jeżeli chcemy dodawać zasoby, używamy akcji typu @setgold(1,@gold(1)+10) (patrz pierwszy post tego tematu). W przypadku przedmiotów, najlepiej użyć akcji ujawnij obiekt
+
 <br/>
 <br/>
 <br/>
@@ -878,38 +911,51 @@ Następnym razem: zdolności przywołujące, i nie wiem co jeszcze:p Może ktoś
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                podstawy edytora są bardzo łatwe (nie mówię o samym tworzeniu jednostek:P) Masz cztery podstawowe elementy: Reguły, Akcje, Warunki, Konwersacje
+                podstawy edytora są bardzo łatwe (nie mówię o samym tworzeniu jednostek:P) Masz cztery podstawowe elementy: Reguły, Akcje, Warunki, Konwersacje
+
 <br/>
 <br/>
-Na początek reguły - masz tam tylko trzy pola:
+Na początek reguły - masz tam tylko trzy pola:
+
 <br/>
-Nazwa - wiadomo:P
+Nazwa - wiadomo:P
+
 <br/>
-Akcje - czyli co się ma stać
+Akcje - czyli co się ma stać
+
 <br/>
-Warunek - tutaj należy wpisać nazwę warunku, jaki ma wywołać Akcje
-<br/>
-<br/>
-Warunki - nazwy mówią same za siebie. Warunek określa wydarzenia wywołujące różne akcje. Tutaj wszystko jest również dość proste - np mamy warunek obiekt w obszarze. Możemy określić kto ma być w obszarze na trzy sposoby - albo zaznaczamy jednostki, klikamy "dodaj", i ustawiamy:
-<br/>
-a) którykolwiek - czyli warunek będzie spełniony, gdy którakolwiek z podanych jednostek dotrze do obszaru
-<br/>
-b)wszyscy - czyli wszyscy naraz muszą być w obszarze
-<br/>
-I trzecia opcja, określamy typ jednostki, która musi być w obszarze. ustawiasz w jednym okienku rodzaj (np piechur europejski), następnie zaznaczasz którego gracza piechur ma być w obszarze, i wpisujesz ilość. W ilości masz dwie opcje: &gt;= oraz &lt;=, pierwsza określa że musi się znaleść conajmniej tyle jednostek, ile wpisałeś, a druga, że najwyżej tyle
+Warunek - tutaj należy wpisać nazwę warunku, jaki ma wywołać Akcje
+
 <br/>
 <br/>
-Obszar - tutaj albo określasz obszar poprzez jego zaznaczenie, albo zaznaczasz np jakąś jednostkę, i wpisujesz odległość. Wtedy gdy jednostka określona w pierwszym punkcie, zbliży się na konkretną odległość do jednostki zaznaczonej w obszarze, warunek zostanie spełniony.
+Warunki - nazwy mówią same za siebie. Warunek określa wydarzenia wywołujące różne akcje. Tutaj wszystko jest również dość proste - np mamy warunek obiekt w obszarze. Możemy określić kto ma być w obszarze na trzy sposoby - albo zaznaczamy jednostki, klikamy "dodaj", i ustawiamy:
+
+<br/>
+a) którykolwiek - czyli warunek będzie spełniony, gdy którakolwiek z podanych jednostek dotrze do obszaru
+
+<br/>
+b)wszyscy - czyli wszyscy naraz muszą być w obszarze
+
+<br/>
+I trzecia opcja, określamy typ jednostki, która musi być w obszarze. ustawiasz w jednym okienku rodzaj (np piechur europejski), następnie zaznaczasz którego gracza piechur ma być w obszarze, i wpisujesz ilość. W ilości masz dwie opcje: &gt;= oraz &lt;=, pierwsza określa że musi się znaleść conajmniej tyle jednostek, ile wpisałeś, a druga, że najwyżej tyle
+
 <br/>
 <br/>
-W akcjach wszystko jest podobne, wystarczy poświęcić godzinkę, żeby to dokładniej zrozumieć. 
+Obszar - tutaj albo określasz obszar poprzez jego zaznaczenie, albo zaznaczasz np jakąś jednostkę, i wpisujesz odległość. Wtedy gdy jednostka określona w pierwszym punkcie, zbliży się na konkretną odległość do jednostki zaznaczonej w obszarze, warunek zostanie spełniony.
+
 <br/>
 <br/>
-Teraz wracamy do reguł: jeżeli wymyśliłeś już jaki warunek ma wywoływać jakie akcje, pora to połączyć. W polu Warunek wpisujesz nazwę warunku (np E0001), następnie do reguły dodajesz akcje. Czyli zaznaczasz akcję, i dajesz dodaj. 
+W akcjach wszystko jest podobne, wystarczy poświęcić godzinkę, żeby to dokładniej zrozumieć. 
+
+<br/>
+<br/>
+Teraz wracamy do reguł: jeżeli wymyśliłeś już jaki warunek ma wywoływać jakie akcje, pora to połączyć. W polu Warunek wpisujesz nazwę warunku (np E0001), następnie do reguły dodajesz akcje. Czyli zaznaczasz akcję, i dajesz dodaj. 
+
 <br/>
 <br/>
 <br/>
-Konwersacje - tutaj wszystko jest równie proste. Tworzysz kilka fraz, zaznaczasz "ptaszkiem" która fraza rozpoczyna konwersację. Zaznaczasz również kto wypowiada który tekst, i łączysz wszystko. czyli wchodzisz w pierwszą frazę (zaznaczoną jako początek), wchodzisz w "kontynuacja", tam dodajesz kolejną frazę. Potem wchodzisz w tą kolejną, i dodajesz jeszcze następną, itd. Konwersacje zaczyna się akcją "konwersacja"
+Konwersacje - tutaj wszystko jest równie proste. Tworzysz kilka fraz, zaznaczasz "ptaszkiem" która fraza rozpoczyna konwersację. Zaznaczasz również kto wypowiada który tekst, i łączysz wszystko. czyli wchodzisz w pierwszą frazę (zaznaczoną jako początek), wchodzisz w "kontynuacja", tam dodajesz kolejną frazę. Potem wchodzisz w tą kolejną, i dodajesz jeszcze następną, itd. Konwersacje zaczyna się akcją "konwersacja"
+
 <br/>
 <br/>
 Mam nadzieje że Ci to nieco pomoże<img alt="Razz" border="0" src="/static/images/images/smiles/icon_razz.gif"/>
@@ -975,52 +1021,7 @@ Mam nadzieje że Ci to nieco pomoże<img alt="Razz" border="0" src="/static/imag
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-8">
-<tr>
-<td class="row1 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-8" name="optS-8"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row1 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/mapy-i-inne-do-sciagniecia,15/edytor-troche-porad-i-wskazowek,3252.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 21:48, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S4 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/2712057149" style="display:inline-block;width:970px;height:250px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row1 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row1" rowspan="2" valign="top">
 <span class="name"><a id="65104" name="65104"></a><strong>Haralazarad</strong></span><br/>
@@ -1048,7 +1049,8 @@ Pią 13:41, 17 Gru 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Małe pytanko u mnie w edytorze występuje błąd polegający na tym że księga niewidzialności po włączeniu gry okazuje się być magiczną wizją(księgą).
+                Małe pytanko u mnie w edytorze występuje błąd polegający na tym że księga niewidzialności po włączeniu gry okazuje się być magiczną wizją(księgą).
+
 <br/>
 Czy można zamiast dodawać księgę dodać jednostce (w tym wypadku dżinowi) czar niewidzialności?
             </td>
@@ -1140,13 +1142,16 @@ Pią 16:58, 17 Gru 2010</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Mam pytanie odnoście respawnu
+                Mam pytanie odnoście respawnu
+
 <br/>
 <br/>
-otóż na początku piszesz
+otóż na początku piszesz
+
 <br/>
 <br/>
-*tworzymy regułę respawn1
+*tworzymy regułę respawn1
+
 <br/>
 *tworzymy warunek respawn1 - to ma być akcja czy wydarzenie? bo warunek to można wpisać w polu warunek do reguły
             </td>
@@ -1301,52 +1306,7 @@ Pią 19:01, 17 Gru 2010</td>
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-14">
-<tr>
-<td class="row1 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-14" name="optS-14"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row1 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/mapy-i-inne-do-sciagniecia,15/edytor-troche-porad-i-wskazowek,3252.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 21:48, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S5 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/4188765029" style="display:inline-block;width:750px;height:300px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row1 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row1" rowspan="2" valign="top">
 <span class="name"><a id="65118" name="65118"></a><strong>Viltharis</strong></span><br/>
@@ -1452,7 +1412,6 @@ Pią 19:02, 17 Gru 2010</td>
 </tr>
 <tr>
 <td align="center" class="row1">
-
 <form action="https://tzar.fora.pl/posting.php" method="post" name="post" onsubmit="return checkForm(this)"><span class="genmed">
 <textarea class="post" cols="80" name="message" rows="8" wrap="virtual"></textarea><br/>
 <input name="attach_sig" type="hidden" value="1"/>
@@ -1479,9 +1438,6 @@ Wszystkie czasy w strefie EET (Europa)<br/>
 <div align="right" class="gensmall"><a href="http://www.fora.pl/?file=byelaw" target="_blank">Regulamin</a></div><div class="f__footer__shortcuts"><span class="shortcuts-title">Na skróty:</span><a class="shortcuts-link" href="/mapa-strony,c,21.html">GRAMY!!!</a><a class="shortcuts-link" href="/mapa-strony,c,6.html">Ogólne</a><a class="shortcuts-link" href="/mapa-strony,c,18.html">Jeden Gracz</a><a class="shortcuts-link" href="/mapa-strony,c,20.html">Wielu Graczy</a><a class="shortcuts-link" href="/mapa-strony,c,12.html">Off Topic</a><a class="shortcuts-link" href="/mapa-strony,c,16.html">Shout Box</a><a class="shortcuts-link" href="/mapa-strony,f,30.html">Archiwum</a><a class="shortcuts-link" href="/mapa-strony,f,25.html">Rozmowy na luzie</a><a class="shortcuts-link" href="/mapa-strony,f,124.html">Patch 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,33.html">Klany</a><a class="shortcuts-link" href="/mapa-strony,f,35.html">Kącik Fantasy</a><a class="shortcuts-link" href="/mapa-strony,f,29.html">Kampanie Użytkowników</a><a class="shortcuts-link" href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a><a class="shortcuts-link" href="/mapa-strony,f,74.html">Klany Nieaktywne</a><a class="shortcuts-link" href="/mapa-strony,f,102.html">Powtórki 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,163.html">Sesja 2</a><a class="shortcuts-link" href="/mapa-strony,f,173.html">Gra</a><a class="shortcuts-link" href="/mapa-strony,f,13.html">Informacje</a><a class="shortcuts-link" href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a><a class="shortcuts-link" href="/mapa-strony,f,156.html">Nacje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,185.html">Zakończone Turnieje 1.13b.</a><a class="shortcuts-link" href="/mapa-strony,f,2.html">Tzar: Ciężar Korony</a><a class="shortcuts-link" href="/mapa-strony,f,154.html">Turnieje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,71.html">Kampanie Nie Skończone</a><a class="shortcuts-link" href="/mapa-strony,f,77.html">Skargi, zażalenia i dyskusje odnośnie ostrzeżeń</a><a class="shortcuts-link" href="/mapa-strony,f,182.html">Vitnika</a><a class="shortcuts-link" href="/mapa-strony,f,97.html">1.13</a><a class="shortcuts-link" href="/mapa-strony,f,16.html">Dyskusje</a><a class="shortcuts-link" href="/mapa-strony,f,81.html">Dla Początkujących</a><a class="shortcuts-link" href="/mapa-strony,f,122.html">Patch 1.10 (1.11)</a></div>
 </td></tr></table></td></tr></table>
 <!-- google_ad_section_end -->
-
 <!-- Google tag (gtag.js) -->
-
-
 </body>
 </html>

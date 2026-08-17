@@ -9,14 +9,12 @@
 <meta content="tzar, ciezar korony, forum, gry strategiczne, rts" name="keywords"/>
 <meta content="INDEX,FOLLOW" name="robots"/>
 <meta content="2 days" name="revisit-after"/>
-
 <link href="/static/styles/fora.css" rel="stylesheet" type="text/css"/>
 <link href="/static/styles/cdn/tri/trizer-bnr.css" rel="stylesheet" type="text/css"/>
 <link href="/static/styles/cdn/tri/assets-trizer/css/style.css" rel="stylesheet"/>
 <link href="/static/styles/content/pl/gfx/favicon.ico" rel="shortcut icon"/>
 <meta content="text/css" http-equiv="Content-Style-Type"/>
 <link href="/static/styles/fiblack/fiblack.css" rel="stylesheet" type="text/css"/>
-
 </head>
 <body>
 <a id="top" name="top"></a>
@@ -25,7 +23,7 @@
 <td>
 <table border="0" cellpadding="0" cellspacing="0" class="topbkg" width="100%">
 <tr>
-<td><a href="/index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="110" src="default" title='Forum Karczma "U Cesarza" Strona Główna' width="600"/></a></td>
+<td><a href="/index.html"><img alt='Forum Karczma "U Cesarza" Strona Główna' border="0" height="97" src="/static/images/images/2025/01/21/logo_forum_o_tzarze_karczma_u_cesarsz.jpg" title='Forum Karczma "U Cesarza" Strona Główna' width="250"/></a></td>
 <td align="center" width="100%"> </td>
 </tr>
 </table>
@@ -42,10 +40,7 @@
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
 <tr>
 <td>
-<div align="center">
-<!-- op02-Fora.pl_970x250_bill -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/5805225629" style="display:inline-block;width:970px;height:300px"></ins>
-</div>
+
 <table border="0" cellpadding="2" cellspacing="0" width="100%">
 <tr>
 <td class="maintitle" valign="top"> <a href="/archiwum,30/gdyby-byla-nowa-liga,2893.html">Gdyby była nowa liga.</a></td>
@@ -92,84 +87,116 @@
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Witajcie, chciałem zaproponować nowy sposób naliczania punktów gdyby pojawiła się kiedyś nowa liga. Nie grałem w lidze, która teraz była, i dopiero jak wpadłem na pomysł jaki zrobić system punktowy dopiero przeczytałem system Li Mu Baia. A z jego systemu nie podobają mi się rzeczy:
+                Witajcie, chciałem zaproponować nowy sposób naliczania punktów gdyby pojawiła się kiedyś nowa liga. Nie grałem w lidze, która teraz była, i dopiero jak wpadłem na pomysł jaki zrobić system punktowy dopiero przeczytałem system Li Mu Baia. A z jego systemu nie podobają mi się rzeczy:
+
 <br/>
-- Wartość gry
+- Wartość gry
+
 <br/>
-- Fakt, iż w grze wieloosobowej po zwycięstwie więcej punktów dostają silniejsi gracze w sojuszu. 
+- Fakt, iż w grze wieloosobowej po zwycięstwie więcej punktów dostają silniejsi gracze w sojuszu. 
+
 <br/>
-- Fakt, że gra może być tylko z parzystą ilością graczy i po równej ilości w zespołach. 
-<br/>
-<br/>
-Wartość gry jest istotna ale chciałbym zastąpić ją po przez potęgowanie, zobaczycie gdy przeanalizujecie wzór. 
-<br/>
-<br/>
-System jaki proponuje:
+- Fakt, że gra może być tylko z parzystą ilością graczy i po równej ilości w zespołach. 
+
 <br/>
 <br/>
-Na początku wszyscy mają 100 pkt.
-<br/>
-P - łączna ilość punktów drużyny Przegranej
-<br/>
-Z - łączna ilość punktów drużyny Zwycięskiej
+Wartość gry jest istotna ale chciałbym zastąpić ją po przez potęgowanie, zobaczycie gdy przeanalizujecie wzór. 
+
 <br/>
 <br/>
-Z=&gt; Z+(P/Z)^3*10 + 2
-<br/>
-P=&gt; P -(P/Z)^3*10 - 2
-<br/>
-(punkty są dodawane lub odejmowane identycznie każdemu graczowi z drużyny)
+System jaki proponuje:
+
 <br/>
 <br/>
-PRZYKŁAD:
+Na początku wszyscy mają 100 pkt.
+
 <br/>
-Drużyna nr 1: 110, 127, 134 (371)
+P - łączna ilość punktów drużyny Przegranej
+
 <br/>
-Drużyna nr 2: 95, 135, 140 (370)
-<br/>
-<br/>
-Z=Z + (0,99)^3*10=2=Z+11,7  (każdy gracz z drużyny zwycięskiej otrzymuje po 11,7 pkt, a każdy gracz z drużyny przegranej traci tyle samo)
-<br/>
-<br/>
-<br/>
-W przypadku gdy w jednej drużynie jest więcej graczy, należy od jej sumy odjąć różnicę średniej arytmetycznej punktów drużyny, w której jest mniej graczy od średniej arytmetycznej punktów drużyny, w której jest więcej graczy.
-<br/>
-Przykład:
-<br/>
-Drużyna nr 1: 100, 100, 100, 100  (380*)
-<br/>
-Drużyna nr 2: 120, 120, 120  (360)
+Z - łączna ilość punktów drużyny Zwycięskiej
+
 <br/>
 <br/>
-* Średnia arytmetyczna Drużyny nr 1 = 100, Drużyny nr 2 = 120
+Z=&gt; Z+(P/Z)^3*10 + 2
+
 <br/>
-120 - 100 = 20   (stąd 400-20-380)
+P=&gt; P -(P/Z)^3*10 - 2
+
+<br/>
+(punkty są dodawane lub odejmowane identycznie każdemu graczowi z drużyny)
+
 <br/>
 <br/>
-Gdy graczy jest o 2 więcej to należy średnią odjąć dwukrotnie:
+PRZYKŁAD:
+
 <br/>
-Drużyna nr1: 100, 100, 100, 100 (320)
+Drużyna nr 1: 110, 127, 134 (371)
+
 <br/>
-Drużyna nr2:140, 140 (280)
+Drużyna nr 2: 95, 135, 140 (370)
+
+<br/>
+<br/>
+Z=Z + (0,99)^3*10=2=Z+11,7  (każdy gracz z drużyny zwycięskiej otrzymuje po 11,7 pkt, a każdy gracz z drużyny przegranej traci tyle samo)
+
 <br/>
 <br/>
 <br/>
-W przypadku remisu:
+W przypadku gdy w jednej drużynie jest więcej graczy, należy od jej sumy odjąć różnicę średniej arytmetycznej punktów drużyny, w której jest mniej graczy od średniej arytmetycznej punktów drużyny, w której jest więcej graczy.
+
 <br/>
-W- drużyna która ma więcej punktów
+Przykład:
+
 <br/>
-M - drużyna która ma mniej punktów
+Drużyna nr 1: 100, 100, 100, 100  (380*)
+
+<br/>
+Drużyna nr 2: 120, 120, 120  (360)
+
+<br/>
+<br/>
+* Średnia arytmetyczna Drużyny nr 1 = 100, Drużyny nr 2 = 120
+
+<br/>
+120 - 100 = 20   (stąd 400-20-380)
+
+<br/>
+<br/>
+Gdy graczy jest o 2 więcej to należy średnią odjąć dwukrotnie:
+
+<br/>
+Drużyna nr1: 100, 100, 100, 100 (320)
+
+<br/>
+Drużyna nr2:140, 140 (280)
+
 <br/>
 <br/>
 <br/>
-W=&gt; W-(W/M)^3*2
+W przypadku remisu:
+
 <br/>
-M=&gt; M+(W/M)^3*2 
+W- drużyna która ma więcej punktów
+
+<br/>
+M - drużyna która ma mniej punktów
+
 <br/>
 <br/>
-....
 <br/>
-Nie chciałbym karać graczy nieaktywnych, lecz nagradzać aktywnych, np dać za każdą grę każdemu 1 pkt po skończeniu wszystkich rozgrywek, ale tego nie jestem jeszcze pewny. 
+W=&gt; W-(W/M)^3*2
+
+<br/>
+M=&gt; M+(W/M)^3*2 
+
+<br/>
+<br/>
+....
+
+<br/>
+Nie chciałbym karać graczy nieaktywnych, lecz nagradzać aktywnych, np dać za każdą grę każdemu 1 pkt po skończeniu wszystkich rozgrywek, ale tego nie jestem jeszcze pewny. 
+
 <br/>
 <br/>
 Co o tym sądzicie?
@@ -226,23 +253,32 @@ Co o tym sądzicie?
 <tr>
 <td class="genmed" height="40" valign="bottom">
 <span style="display: block; width: 340px; float: right;"></span>
-<br/>_________________<br/>Z Łukaszem się kiedy razem grało, 
+<br/>_________________<br/>Z Łukaszem się kiedy razem grało, 
+
 <br/>
-panienki w sobie rozkochiwało. 
+panienki w sobie rozkochiwało. 
+
 <br/>
-Lecz Turbo Tzara na bok odstawił, 
+Lecz Turbo Tzara na bok odstawił, 
+
 <br/>
-wszystkim nam się przeciwstawił. 
+wszystkim nam się przeciwstawił. 
+
 <br/>
-Panienki w niebo głosy piszczały, 
+Panienki w niebo głosy piszczały, 
+
 <br/>
-gdy Turba samki wszystko rozwalały. 
+gdy Turba samki wszystko rozwalały. 
+
 <br/>
-Miałeś bracie kiedyś uwielbienie, 
+Miałeś bracie kiedyś uwielbienie, 
+
 <br/>
-gdy pojawiałeś się na scenie. 
+gdy pojawiałeś się na scenie. 
+
 <br/>
-Morał z tego wszystkim znamy, 
+Morał z tego wszystkim znamy, 
+
 <br/>
 z Tzar się nigdy nie żegnamy !!!
                 <span class="postdetails"><br/><br/>Post został pochwalony 0 razy (Jeśli uważasz, że ten post zasługuje na pochwałę, kliknij <a href="https://tzar.fora.pl/notice.php?m=approve&amp;u=1205&amp;p=47088">tutaj</a>)</span>
@@ -257,55 +293,7 @@ z Tzar się nigdy nie żegnamy !!!
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-2">
-<tr>
-<td class="row1 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-2" name="optS-2"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row1 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/liga,30/gdyby-byla-nowa-liga,2893.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 22:14, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S1 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/7281933509" style="display:inline-block;width:336px;height:280px"></ins>
-
-<!-- op02-Fora.pl_S2 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/8758641389" style="display:inline-block;width:336px;height:280px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row1 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row1" rowspan="2" valign="top">
 <span class="name"><a id="47093" name="47093"></a><strong>A.l.e.x</strong></span><br/>
@@ -378,12 +366,15 @@ Pią 22:14, 14 Sie 2026</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Liga potem, oczywiście. Tylko proponuję na "kiedyś tam".
+                Liga potem, oczywiście. Tylko proponuję na "kiedyś tam".
+
 <br/>
-Co do zespołów 2-osobowych nie jestem przekonany. Sądzę, że to mogło by utrudnić grę (dobór par, dostępność obu graczy w drużynie jednocześnie) ale to bardzo ciekawy pomysł. 
+Co do zespołów 2-osobowych nie jestem przekonany. Sądzę, że to mogło by utrudnić grę (dobór par, dostępność obu graczy w drużynie jednocześnie) ale to bardzo ciekawy pomysł. 
+
 <br/>
 <br/>
-A przez to co wyżej zaproponowałem chodzi mi o to, żeby takie normalne gry można było się klasyfikować. Żeby do drugiej ligi każdy mógł wstąpić w byle jakim momencie, zaczynając od swojej pierwszej gry rankingowej. 
+A przez to co wyżej zaproponowałem chodzi mi o to, żeby takie normalne gry można było się klasyfikować. Żeby do drugiej ligi każdy mógł wstąpić w byle jakim momencie, zaczynając od swojej pierwszej gry rankingowej. 
+
 <br/>
 <br/>
 Bo z tego co pamiętam ostatnio było dużo solówek, a nie o to chodzi, wszyscy wiemy <img alt="Smile" border="0" src="/static/images/images/smiles/icon_smile.gif"/>
@@ -404,52 +395,7 @@ Bo z tego co pamiętam ostatnio było dużo solówek, a nie o to chodzi, wszyscy
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-4">
-<tr>
-<td class="row1 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-4" name="optS-4"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row1 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/liga,30/gdyby-byla-nowa-liga,2893.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 22:14, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S3 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/1235349269" style="display:inline-block;width:750px;height:200px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row1 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row1" rowspan="2" valign="top">
 <span class="name"><a id="47099" name="47099"></a><strong>Li Mu Bai</strong></span><br/>
@@ -631,52 +577,7 @@ Czw 1:17, 09 Lip 2009</td>
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-8">
-<tr>
-<td class="row1 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-8" name="optS-8"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row1 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/liga,30/gdyby-byla-nowa-liga,2893.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 22:14, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S4 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/2712057149" style="display:inline-block;width:970px;height:250px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row1 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row1" rowspan="2" valign="top">
 <span class="name"><a id="47127" name="47127"></a><strong>Mazur3k</strong></span><br/>
@@ -815,52 +716,7 @@ Czw 10:38, 09 Lip 2009</td>
 <tr>
 <td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
 </tr>
-<tbody id="optS-11">
-<tr>
-<td class="row2 opt-block-s" rowspan="2" valign="top">
-<span class="name"><a id="optS-11" name="optS-11"></a><strong>Reklama</strong></span><br/>
-<span class="postdetails">
-<br/>
-<br/><br/>
-<br/>
-</span>
-<br/>
-<img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="150"/>
-</td>
-<td class="row2 opt-block-s" valign="top">
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postdetails"><a href="/liga,30/gdyby-byla-nowa-liga,2893.html"><img alt="" class="imgspace" height="9" src="/static/images/fiblack/images/icon_minipost.gif" title="" width="12"/></a>Wysłany:
-Pią 22:14, 14 Sie 2026</td>
-<td align="right" nowrap="nowrap" valign="top"><a href="#top"><img alt="Powrót do góry" class="imgtopic" height="18" src="/static/images/fiblack/images/icon_up.gif" title="Powrót do góry" width="16"/></a></td>
-</tr>
-</table>
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr>
-<td class="postbody" valign="top">
-<hr/>
 
-<!-- op02-Fora.pl_S5 -->
-<ins class="adsbygoogle" data-ad-client="ca-pub-5512390705137507" data-ad-slot="2851809869/4188765029" style="display:inline-block;width:750px;height:300px"></ins>
-
-</td>
-</tr>
-<tr>
-<td class="genmed" height="40" valign="bottom">
-<span style="display: block; width: 340px; float: right;"></span>
-<span class="postdetails"></span>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td class="row2 opt-block-s" nowrap="nowrap" valign="bottom"><a href="http://fora.pl/?file=ad" target="_userwww"><img alt="Odwiedź stronę autora" border="0" class="imgtopic" height="18" src="/static/images/fiblack/images/lang_polish/icon_www.gif" title="Odwiedź stronę autora" width="59"/></a></td>
-</tr>
-<tr>
-<td class="spacerow" colspan="2" height="1"><img alt="" height="1" src="/static/images/fiblack/images/spacer.gif" width="1"/></td>
-</tr>
-</tbody>
 <tr>
 <td class="row2" rowspan="2" valign="top">
 <span class="name"><a id="47145" name="47145"></a><strong>mizio</strong></span><br/>
@@ -887,27 +743,36 @@ Czw 12:38, 09 Lip 2009</td>
 <tr>
 <td class="postbody" valign="top">
 <hr/>
-                Taki program mogę napisać. Wydaje mi się, że najłatwiej w excelu choć dałbym radę i w c++. 
+                Taki program mogę napisać. Wydaje mi się, że najłatwiej w excelu choć dałbym radę i w c++. 
+
 <br/>
-Jak ustalimy system, który będzie nagradzał odpowiednio aktywnych graczy oraz, w którym nie będzie obawy przed porażką to się tego podejmę. 
-<br/>
-<br/>
-A o systemie ukrytym myślałem i to bardzo dobry pomysł. Można na forum wystawić co miesiąc (lub na koniec ligi) pierwszą 10 stkę a dokładnie miejsce będzie można się dowiedzieć prywatnie lub coś takiego.
-<br/>
-<br/>
-...
-<br/>
-We wzorze, w przegranej drużynie, której odejmujemy punkty możemy pomnożyć przez 3 a nie przez 10:
+Jak ustalimy system, który będzie nagradzał odpowiednio aktywnych graczy oraz, w którym nie będzie obawy przed porażką to się tego podejmę. 
+
 <br/>
 <br/>
-P=&gt; P-(P/Z)^3*3 - 2   
+A o systemie ukrytym myślałem i to bardzo dobry pomysł. Można na forum wystawić co miesiąc (lub na koniec ligi) pierwszą 10 stkę a dokładnie miejsce będzie można się dowiedzieć prywatnie lub coś takiego.
+
 <br/>
 <br/>
-To znacznie zminimalizuje straty przy porażce.
+...
+
 <br/>
-....
+We wzorze, w przegranej drużynie, której odejmujemy punkty możemy pomnożyć przez 3 a nie przez 10:
+
 <br/>
-A co do aktywnych graczy, to należy nie wszystkich nagrodzić, tylko sądzę, że tych najczęściej przegrywających, a czy karać nieaktywnych?
+<br/>
+P=&gt; P-(P/Z)^3*3 - 2   
+
+<br/>
+<br/>
+To znacznie zminimalizuje straty przy porażce.
+
+<br/>
+....
+
+<br/>
+A co do aktywnych graczy, to należy nie wszystkich nagrodzić, tylko sądzę, że tych najczęściej przegrywających, a czy karać nieaktywnych?
+
 <br/>
 <br/>
 Co o tym myślicie?
@@ -983,9 +848,6 @@ Wszystkie czasy w strefie EET (Europa)<br/>
 <div align="right" class="gensmall"><a href="http://www.fora.pl/?file=byelaw" target="_blank">Regulamin</a></div><div class="f__footer__shortcuts"><span class="shortcuts-title">Na skróty:</span><a class="shortcuts-link" href="/mapa-strony,c,21.html">GRAMY!!!</a><a class="shortcuts-link" href="/mapa-strony,c,6.html">Ogólne</a><a class="shortcuts-link" href="/mapa-strony,c,18.html">Jeden Gracz</a><a class="shortcuts-link" href="/mapa-strony,c,20.html">Wielu Graczy</a><a class="shortcuts-link" href="/mapa-strony,c,12.html">Off Topic</a><a class="shortcuts-link" href="/mapa-strony,c,16.html">Shout Box</a><a class="shortcuts-link" href="/mapa-strony,f,30.html">Archiwum</a><a class="shortcuts-link" href="/mapa-strony,f,25.html">Rozmowy na luzie</a><a class="shortcuts-link" href="/mapa-strony,f,124.html">Patch 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,33.html">Klany</a><a class="shortcuts-link" href="/mapa-strony,f,35.html">Kącik Fantasy</a><a class="shortcuts-link" href="/mapa-strony,f,29.html">Kampanie Użytkowników</a><a class="shortcuts-link" href="/mapa-strony,f,15.html">Mapy i inne do ściągnięcia</a><a class="shortcuts-link" href="/mapa-strony,f,74.html">Klany Nieaktywne</a><a class="shortcuts-link" href="/mapa-strony,f,102.html">Powtórki 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,163.html">Sesja 2</a><a class="shortcuts-link" href="/mapa-strony,f,173.html">Gra</a><a class="shortcuts-link" href="/mapa-strony,f,13.html">Informacje</a><a class="shortcuts-link" href="/mapa-strony,f,160.html">Pytania (Jeden Gracz)</a><a class="shortcuts-link" href="/mapa-strony,f,156.html">Nacje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,185.html">Zakończone Turnieje 1.13b.</a><a class="shortcuts-link" href="/mapa-strony,f,2.html">Tzar: Ciężar Korony</a><a class="shortcuts-link" href="/mapa-strony,f,154.html">Turnieje 1.13b</a><a class="shortcuts-link" href="/mapa-strony,f,71.html">Kampanie Nie Skończone</a><a class="shortcuts-link" href="/mapa-strony,f,77.html">Skargi, zażalenia i dyskusje odnośnie ostrzeżeń</a><a class="shortcuts-link" href="/mapa-strony,f,182.html">Vitnika</a><a class="shortcuts-link" href="/mapa-strony,f,97.html">1.13</a><a class="shortcuts-link" href="/mapa-strony,f,16.html">Dyskusje</a><a class="shortcuts-link" href="/mapa-strony,f,81.html">Dla Początkujących</a><a class="shortcuts-link" href="/mapa-strony,f,122.html">Patch 1.10 (1.11)</a></div>
 </td></tr></table></td></tr></table>
 <!-- google_ad_section_end -->
-
 <!-- Google tag (gtag.js) -->
-
-
 </body>
 </html>
